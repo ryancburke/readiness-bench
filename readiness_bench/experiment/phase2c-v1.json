@@ -1,0 +1,25 @@
+{
+  "version": "phase2c-v1",
+  "split": "development-only",
+  "seed": 23001,
+  "historical_manifest": "bbcfaebd1fa000544bd4206a610b9c6208efca8300f5caadee48ec452107c02e",
+  "digits": [2, 3, 4],
+  "gap_cutoffs_percent": [4, 18],
+  "targets": ["mean", "energy", "production"],
+  "max_attempts": 100000,
+  "levels": {
+    "R0": "opaque",
+    "R1": "units",
+    "R2": "coded-hidden-goal",
+    "R4": "coded-supplied-goal",
+    "R5": "coded-supplied-steps"
+  },
+  "bootstrap_seed": 23002,
+  "bootstrap_draws": 2000,
+  "review": {
+    "unavailable_max": 0.05,
+    "floor": 0.35,
+    "ceiling": 0.95,
+    "unsupported_max": 0.10
+  }
+}
