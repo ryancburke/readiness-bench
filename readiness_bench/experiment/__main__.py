@@ -8,8 +8,9 @@ from pathlib import Path
 from ..artifacts import json_bytes, write_new
 from .analysis import score
 from .execution import MOCKS, Config, Model, replay, run
+from .leakage import posthoc
 from .pilot import PANELS, PIN, create, verify
-from .sampling import historical_audit
+from .sampling import generate, historical_audit
 from .simulations import simulations
 
 
@@ -50,6 +51,7 @@ def main():
             info = verify(args.pilot)
             print(f"Verified {info['sites']} development sites and {info['worlds']} admissible worlds.")
             print("Panel sizes", json.dumps(info["counts"]))
+            print("Post-hoc cue checks", json.dumps(posthoc(generate())))
             print("Phase 2C SHA-256", PIN.read_text().strip())
             if args.command == "reproduce":
                 result = simulations(args.pilot)

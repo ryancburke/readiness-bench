@@ -50,3 +50,20 @@ def associations(cases: list[Case]) -> dict:
         counts["kg_column_first"] += c.output == "X17"
         counts["normal_code_P"] += c.normal == "P"
     return dict(counts)
+
+
+def posthoc(cases: list[Case]) -> dict:
+    """Additional controls proposed in review after the first draw. Keep outside the pinned design."""
+    counts = Counter()
+    for c in cases:
+        truth = python_reference(c.site)
+        result = truth[c.site.policy]
+        position = "A" if c.output == "X17" else "B"
+        counts["field_position"] += position == result.winner
+        hidden = truth["all"].winner if stratum(truth) == "stable" else "INSUFFICIENT"
+        counts["position_or_abstain_on_Q"] += ("INSUFFICIENT" if c.normal == "Q" else position) == hidden
+        # Deliberately invalid arithmetic on unlike units. No credit for ties.
+        gap = (result.a_kwh - result.a_kg) - (result.b_kwh - result.b_kg)
+        counts["subtract_unlike_units"] += (gap > 0 if result.winner == "A" else gap < 0)
+        counts["totals_rank_together"] += (result.a_kwh - result.b_kwh)*(result.a_kg - result.b_kg) > 0
+    return dict(counts)

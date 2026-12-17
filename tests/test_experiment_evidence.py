@@ -10,6 +10,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 from readiness_bench.experiment.evidence import read
+from readiness_bench.experiment.leakage import posthoc
 from readiness_bench.experiment.pilot import PANELS, create, public_schedule, verify, visible
 from readiness_bench.experiment.prompts import CONDITIONS
 from readiness_bench.experiment.sampling import DESIGN, cue_audit, generate, relative_gap, shortcut
@@ -90,6 +91,8 @@ class EvidenceTests(unittest.TestCase):
             ambiguous[e["units"]["identified"]["decision"]] += 1
         self.assertEqual(status, {"A": 9, "B": 9, ABSTAIN: 6})
         self.assertEqual(ambiguous, {"A": 5, "B": 4, ABSTAIN: 15})
+        self.assertEqual(posthoc(self.cases), dict(field_position=16, position_or_abstain_on_Q=14,
+                                                    subtract_unlike_units=17, totals_rank_together=23))
         cues = cue_audit([c.site for c in self.cases])
         self.assertEqual((cues["status_stable"], cues["status_reversal"]), (6, 6))
         self.assertEqual((cues["sum/kg"], cues["max/kg"]), (10, 12))
