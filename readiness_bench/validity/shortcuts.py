@@ -110,3 +110,12 @@ def predict(prompt: str) -> dict[str, str]:
         choices[f"{method}/abstain"] = abstain
         choices[f"{method}/agree"] = agree
     return choices
+
+
+if __name__ == "__main__":
+    # The isolated worker receives JSON strings only, in the shuffled prompt order.
+    import json
+    import sys
+
+    for line in sys.stdin:
+        print(json.dumps(predict(json.loads(line)), sort_keys=True))

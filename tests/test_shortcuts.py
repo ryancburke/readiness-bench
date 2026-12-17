@@ -44,7 +44,8 @@ class ShortcutTests(unittest.TestCase):
         tree = ast.parse(Path(shortcuts.__file__).read_text())
         self.assertEqual([n.module for n in ast.walk(tree) if isinstance(n, ast.ImportFrom)],
                          ["fractions", "typing"])
-        self.assertFalse(any(isinstance(n, ast.Import) for n in ast.walk(tree)))
+        self.assertEqual({alias.name for n in ast.walk(tree) if isinstance(n, ast.Import)
+                          for alias in n.names}, {"json", "sys"})
         prompt = render(ROWS, "coded", None, True)
         with patch("builtins.open", side_effect=AssertionError("unexpected file access")):
             before = predict(prompt)
