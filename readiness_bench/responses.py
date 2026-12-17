@@ -10,6 +10,7 @@ from .reference import ABSTAIN
 
 MOCKS = ("always-a", "always-abstain", "oracle")
 RECORDED = "RECORDED"
+SOURCES = (RECORDED, *(f"MOCK/{mode}" for mode in MOCKS))
 
 
 @dataclass(frozen=True)
@@ -42,7 +43,7 @@ def parse(data: bytes, ids: Collection[str]) -> Responses:
             if not isinstance(row, dict):
                 raise ValueError("expected an object")
             label = row.get("source", RECORDED)
-            if label not in (RECORDED, *(f"MOCK/{mode}" for mode in MOCKS)):
+            if label not in SOURCES:
                 raise ValueError("unknown source")
             if source is not None and label != source:
                 raise ValueError("mixed response sources")

@@ -137,23 +137,27 @@ class ReplayTests(unittest.TestCase):
         # First gains from guidance on reversals, second loses on stable cases.
         first, second = [], []
         lost_site = next(k.site for k in self.keys if k.stratum == "reversal")
+        missing_site = next(k.site for k in self.keys if k.stratum == "stable")
         for k in self.keys:
             if k.guided and k.supplied and k.site == lost_site:
                 first.append({"id": k.id, "error": "timeout"})
             else:
                 good = k.stratum == "stable" or k.guided
                 first.append({"id": k.id, "response": k.expected if good else "invalid"})
+            if not k.guided and k.supplied and k.site == missing_site:
+                continue
             good = k.stratum == "reversal" or not k.guided
             second.append({"id": k.id, "response": k.expected if good else "invalid"})
         report = score(self.root, self.recording("one", first), self.recording("two", reversed(second)))
         delta = report["guidance_supplied_first_minus_second"]
         self.assertEqual(delta["all"]["scheduled_pairs"], 60)
-        self.assertEqual(delta["all"]["complete_pairs"], 58)
-        self.assertAlmostEqual(delta["all"]["all_scheduled"]["difference_pp"], 100 * 29 / 30, places=5)
-        self.assertEqual(delta["all"]["completed_only"]["sites"], 29)
+        self.assertEqual(delta["all"]["complete_pairs"], 56)
+        self.assertAlmostEqual(delta["all"]["all_scheduled"]["difference_pp"], 100 * 28 / 30, places=5)
+        self.assertEqual(delta["all"]["completed_only"]["sites"], 28)
         self.assertEqual(delta["all"]["completed_only"]["difference_pp"], 100)
         self.assertEqual(delta["reversal"]["completed_only"]["first_gain_pp"], 100)
-        self.assertEqual(delta["stable"]["all_scheduled"]["second_gain_pp"], -100)
+        self.assertEqual(delta["stable"]["all_scheduled"]["second_gain_pp"], -90)
+        self.assertEqual(delta["stable"]["completed_only"]["second_gain_pp"], -100)
 
     def test_effect_directions_are_explicit(self):
         rows = [{"id": k.id, "response": k.expected if k.layout == "descriptive" and k.supplied
