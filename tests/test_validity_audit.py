@@ -105,7 +105,7 @@ class ReproductionTests(unittest.TestCase):
         self.assertEqual(manifest["design"], DESIGN)
         self.assertEqual(manifest["sha256"]["phase1/manifest.json"], DESIGN["phase1_manifest_sha256"])
         self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),
-                         "16287d3c71229461ad95967f15ed4c1093504c7a71503d88dc0164ffc9892789")
+                         "759de56489539ca05ad420898bbce6b53e9eb59dd2180f04f4f4c62b1a077ba5")
         for name, digest in manifest["sha256"].items():
             self.assertEqual(hashlib.sha256((self.root / name).read_bytes()).hexdigest(), digest)
         for arm in ("reference", "challenge"):
@@ -130,6 +130,19 @@ class ReproductionTests(unittest.TestCase):
         self.assertEqual(review["supplied_policy"]["mean"]["positive_seeds"], 5)
         self.assertEqual(review["supplied_policy"]["energy"]["positive_seeds"], 4)
         self.assertEqual(len(review["nuisance_flags"]), 3)
+        self.assertEqual(review["minimum_strict_errors_per_12_site_challenge_block"],
+                         {"energy": 1, "mean": 1, "peak": 3, "lowest-production": 2})
+
+    def test_margin_decomposition_counts_each_site_once(self):
+        counts = Counter()
+        for r in self.report("margins.csv"):
+            self.assertEqual(int(r["sites"]), sum(int(r[k]) for k in ("correct", "wrong", "abstain")))
+            if r["stratum"] == "all" and r["method"] == "lowest-production":
+                counts[r["distribution"], r["gap"]] = (int(r["correct"]), int(r["sites"]))
+        self.assertEqual(counts["reference", "close"], (27, 64))
+        self.assertEqual(counts["reference", "wider"], (255, 416))
+        self.assertEqual(counts["challenge", "close"], (63, 135))
+        self.assertEqual(counts["challenge", "wider"], (216, 345))
 
     def test_control_cues_and_reshuffle_share_the_original_schedule(self):
         cues = {(r["distribution"], r["task"], r["feature"]): r

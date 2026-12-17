@@ -12,7 +12,7 @@ from pathlib import Path
 from ..artifacts import Answer, json_bytes, jsonl, write_new
 from ..prompts import CONDITIONS, render
 from ..reference import (
-    ACTIONS, ALL, LINES, POLICIES, Run, Site, expected_action, stratum, verified_reference,
+    ACTIONS, ALL, LINES, POLICIES, Result, Run, Site, expected_action, stratum, verified_reference,
 )
 from .generation import DESIGN, STRATA
 from .shortcuts import parse_prompt
@@ -25,6 +25,7 @@ class Trial:
     key: Answer
     prompt: str
     actions: dict[str, str]
+    supplied_result: Result | None
 
 
 def _records(path: Path) -> list[dict]:
@@ -109,7 +110,8 @@ def evaluate(directory: Path, distribution: str, seed: int) -> list[Trial]:
         if (key.stratum != stratum(results) or key.expected != expected_action(results, visible)
                 or key.expected != actions["ratio/agree"]):
             raise ValueError("disagreement between visible arithmetic and reference key")
-        trials.append(Trial(distribution, seed, key, text, actions))
+        supplied_result = results[visible] if visible is not None else None
+        trials.append(Trial(distribution, seed, key, text, actions, supplied_result))
     if cells != Counter(product(sites, CONDITIONS)):
         raise ValueError("incomplete or repeated site conditions")
     return trials

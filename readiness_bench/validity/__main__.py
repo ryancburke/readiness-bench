@@ -11,7 +11,7 @@ from ..artifacts import generate, json_bytes, verify, write_new
 from .cues import cue_rows, order_sensitivity
 from .evaluation import Trial, evaluate, predict_file
 from .generation import DESIGN, DISTRIBUTIONS, write_inputs
-from .reports import csv_bytes, review, shortcut_rows
+from .reports import csv_bytes, margin_rows, review, shortcut_rows
 from .shortcuts import parse_prompt
 
 
@@ -76,11 +76,12 @@ def reproduce(root: Path, phase1: Path | None = None) -> None:
     sizes = _check_schedule(trials)
     scores = shortcut_rows(trials)
     cues = cue_rows(trials)
-    findings = review(scores, cues)
+    findings = review(trials, scores, cues)
     reports = root / "reports"
     reports.mkdir()
     write_new(reports / "shortcuts.csv", csv_bytes(scores))
     write_new(reports / "cues.csv", csv_bytes(cues))
+    write_new(reports / "margins.csv", csv_bytes(margin_rows(trials)))
     write_new(reports / "order_sensitivity.csv", csv_bytes(order_sensitivity(trials)))
     write_new(reports / "review.json", json_bytes(findings, pretty=True))
     hashes = {p.relative_to(root).as_posix(): _digest(p) for p in root.rglob("*") if p.is_file()}

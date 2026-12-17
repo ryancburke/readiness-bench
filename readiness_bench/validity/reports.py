@@ -3,11 +3,16 @@
 import csv
 import io
 from collections import Counter, defaultdict
+from fractions import Fraction
 from itertools import product
 
+from ..reference import ABSTAIN
 from ..scoring import CORRECT, OUTCOMES, classify
 from .evaluation import Trial
 from .generation import DESIGN, DISTRIBUTIONS
+from .shortcuts import parse_prompt
+
+TARGETED = ("mean", "energy", "lowest-production", "peak")
 
 
 def csv_bytes(rows: list[dict]) -> bytes:
@@ -46,7 +51,43 @@ def shortcut_rows(trials: list[Trial]) -> list[dict]:
     return rows
 
 
-def review(shortcuts: list[dict], cues: list[dict]) -> dict:
+def margin_rows(trials: list[Trial]) -> list[dict]:
+    """Once per supplied-policy site. The gap screen is an exploratory decomposition."""
+    counts = defaultdict(Counter)
+    for t in trials:
+        r = t.supplied_result
+        if r is None or t.key.layout != "coded" or t.key.guided:
+            continue
+        gap = abs(Fraction(r.a_kwh, r.a_kg) - Fraction(r.b_kwh, r.b_kg))
+        band = "close" if gap <= Fraction(DESIGN["close_gap_hundredths"], 100) else "wider"
+        for group, method in product(("all", t.key.stratum), TARGETED):
+            decision = t.actions[f"{method}/abstain"]
+            counts[t.distribution, group, band, method][classify(r.winner, {"response": decision})] += 1
+    return [
+        {"distribution": arm, "stratum": group, "gap": band, "method": method,
+         "sites": c.total(), "correct": c["correct_choice"], "wrong": c["wrong_choice"],
+         "abstain": c["unnecessary_abstention"], "success_pct": round(100 * c["correct_choice"] / c.total(), 6)}
+        for (arm, group, band, method), c in sorted(counts.items())
+    ]
+
+
+def _coverage(trials: list[Trial]) -> dict[str, int]:
+    """Require actual wrong line choices in each challenge block. Ties do not count."""
+    blocks = defaultdict(Counter)
+    for t in trials:
+        k = t.key
+        if t.distribution == "challenge" and k.supplied and k.layout == "coded" and not k.guided:
+            rule = parse_prompt(t.prompt).rule
+            c = blocks[t.seed, k.stratum, rule, k.expected]
+            for method in TARGETED:
+                c[method] += t.actions[f"{method}/abstain"] not in (k.expected, ABSTAIN)
+    minima = {m: min(c[m] for c in blocks.values()) for m in TARGETED}
+    if len(blocks) != 8 * len(DESIGN["development_seeds"]) or min(minima.values()) < 1:
+        raise ValueError("insufficient strict counterexamples per challenge block")
+    return minima
+
+
+def review(trials: list[Trial], shortcuts: list[dict], cues: list[dict]) -> dict:
     summary = {(r["distribution"], r["seed"], r["policy"], r["strategy"]): r
                for r in shortcuts if r["stratum"] == r["layout"] == r["guidance"] == "all"}
     for method, count in (("mean/abstain", 184), ("energy/abstain", 172), ("ratio/agree", 240)):
@@ -55,7 +96,7 @@ def review(shortcuts: list[dict], cues: list[dict]) -> dict:
             raise ValueError(f"Phase 1 regression for {method}")
     differences = {}
     seeds = [str(seed) for seed in DESIGN["development_seeds"]]
-    for name in ("mean", "energy", "lowest-production", "peak"):
+    for name in TARGETED:
         deltas = {}
         for seed in seeds + ["pooled"]:
             a, b = [summary[arm, seed, "supplied", f"{name}/abstain"] for arm in DISTRIBUTIONS]
@@ -67,6 +108,7 @@ def review(shortcuts: list[dict], cues: list[dict]) -> dict:
     flags = [r for r in cues if r["seed"] == "pooled" and r["flag"]]
     return {
         "source": "deterministic strategies on synthetic prompts only",
+        "minimum_strict_errors_per_12_site_challenge_block": _coverage(trials),
         "supplied_policy": differences,
         "discrimination_pass": all(differences[m]["reference_minus_challenge_pp"]["pooled"] >= 5
                                    and differences[m]["positive_seeds"] >= 4 for m in ("mean", "energy")),
