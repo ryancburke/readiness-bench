@@ -12,6 +12,37 @@ MOCK controls. We have no model performance, cost or capability results.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 2C · Offline experimental design
+
+**Independent review before inference.** The 24-site development pilot has
+552 distinct prompts and 1,008 checked interpretations. The new
+[sampling audit](docs/phase2c-results.md) shows that the selection rules
+alone can identify every hidden policy. Keep these cases for diagnostics.
+There are no model results or real inference providers in this branch.
+
+Start with the [research programme](docs/research-programme.md),
+[sampling plan](docs/phase2c-plan.md), [readiness and evidence specification](docs/phase2c-readiness.md)
+and [statistical analysis plan](docs/statistical-analysis-plan.md).
+The [offline runbook](docs/phase2c-operations.md) covers the budget,
+recovery, historical checks, human review and proposed local pilot.
+
+From a fresh checkout on macOS or Linux with Python 3.11+ and SQLite,
+generate the pilot and a blinded worksheet, then exercise the 96-call
+minimal schedule with a deliberate mix of mock replies and failures.
+
+```sh
+python3 -m unittest -v
+python3 -m readiness_bench.experiment reproduce runs/phase2c
+python3 -m readiness_bench.experiment packet runs/phase2c --out runs/phase2c-blind.md
+python3 -m readiness_bench.experiment run runs/phase2c runs/quick --mock mixed --budget 96
+python3 -m readiness_bench.experiment score runs/phase2c runs/quick --out runs/quick-score.json
+```
+
+Give human reviewers only the generated worksheet before discussing the
+results. The experiment runner needs just the pinned manifest, schedule
+and prompts. Only the prompt string reaches a mock. Scoring separately
+requires the private files. Previous versions and commands follow.
+
 ## Phase 2B · Measurement validation
 
 The [frozen plan](docs/phase2b-plan.md) and [findings](docs/phase2b-results.md)
