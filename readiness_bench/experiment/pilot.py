@@ -181,6 +181,10 @@ def public_schedule(root: Path, panel: str) -> list[dict]:
     manifest = (root / "manifest.json").read_bytes()
     _check_pin(manifest)
     info = json.loads(manifest)
+    if (json_bytes(info["design"]) != json_bytes(DESIGN)
+            or info["conditions"] != {k: asdict(c) for k, c in CONDITIONS.items()}
+            or info["panels"] != {k: sorted(v) for k, v in PANELS.items()}):
+        raise ValueError("experiment design drift")
     records = []
     for name in ("schedule.jsonl", "prompts.jsonl"):
         data = (root / name).read_bytes()
