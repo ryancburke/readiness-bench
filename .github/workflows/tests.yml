@@ -18,3 +18,4 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python3 -m unittest -v
       - run: python3 -m readiness_bench reproduce
+      - run: python3 -m readiness_bench.validity reproduce

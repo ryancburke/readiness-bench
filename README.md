@@ -12,9 +12,45 @@ MOCK controls. We have no model performance, cost or capability results.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
-## Reproduce the pilot
+## Phase 2A · Benchmark validity
 
-From a clean checkout of `codex/phase-1-offline-pilot`, use Python 3.11+ with
+The [audit findings](docs/phase2a-results.md) compare deterministic strategies
+on the original pilot, a reference distribution and a separate challenge set.
+Read the [selection and review criteria](docs/phase2a-design.md) and the
+[optional totals contract](docs/totals-contract.md) alongside them. All results
+describe synthetic inputs and programmed strategies. No model was run.
+
+From a clean checkout of this branch, reproduce the entire audit with
+Python 3.11+ and standard-library SQLite.
+
+```sh
+python3 -m readiness_bench.validity reproduce
+```
+
+The command announces and constructs an isolated copy of the original Phase 1
+inputs in a fresh `runs/phase2a/` tree and checks its pinned manifest. Existing
+outputs are never overwritten. To reuse an existing pilot read-only, run
+`python3 -m readiness_bench.validity reproduce runs/review-2a --phase1 runs/phase1`.
+Use `python3 -m unittest -v` for all regression tests.
+
+| Output in `runs/phase2a/` | Contents |
+| --- | --- |
+| `phase1/`, `reference/<seed>/`, `challenge/<seed>/` | Separate prompt, prediction, private answer and site files |
+| `reports/shortcuts.csv` | 26 strategy labels, error counts and success by seed, distribution, stratum and condition |
+| `reports/cues.csv` | Held-out-seed checks for order, formatting, lengths, labels, policy statements and magnitudes |
+| `reports/order_sensitivity.csv` | Original order and 50 exploratory reshuffles, one observation per site |
+| `reports/margins.csv` | Supplied-policy performance by official intensity gap |
+| `reports/review.json` | Strict counterexample coverage, discrimination checks and flagged associations |
+| `manifest.json` | Versioned design, counts and SHA-256 fingerprints of every other output file |
+
+For a single result per strategy in `shortcuts.csv`, filter `seed=pooled`
+and `stratum=layout=policy=guidance=all` for one distribution. For the 16
+stratum-by-condition cells, keep `seed=pooled` and exclude `all` from those four
+columns. Aggregate rows overlap. Summing the entire file double counts requests.
+
+## Reproduce the Phase 1 pilot separately
+
+From a clean checkout containing Phase 1, use Python 3.11+ with
 standard-library SQLite support. No installation, network, keys or weights are
 needed. Run this one command from the repository root.
 
