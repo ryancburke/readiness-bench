@@ -1,27 +1,172 @@
 # Readiness Bench
 
-A Decision Layer experiment on how much guidance different models need to make the same business decision.
+Do more capable foundation models need less data preparation, semantic enrichment
+and procedural guidance to make equally good business decisions? This independent
+Decision Layer project starts with a controlled synthetic decision.
 
-## Start here
+**Phase 1 is offline.** The pilot generates evidence, verifies reference answers,
+replays JSONL recordings and scores paired decisions. All included responses are
+MOCK controls. We have no model performance, cost or capability results.
 
-Open this folder in Codex. Ask it to follow FIRST_TASK.md. Python 3.11+ is sufficient for the starter. From this directory run
+[Protocol v0.1](PROTOCOL.md) defines the primary comparison.
+[Design review](docs/design-review.md) examines validity, economic evaluation and
+the proposed path from coded fields to knowledge graphs.
 
-    python3 -m unittest -v
-    python3 benchmark.py
+## Reproduce the pilot
 
-The second command prints eight synthetic model inputs. No model is called. The tests validate the fixture and scoring logic only.
+From a clean checkout of `codex/phase-1-offline-pilot`, use Python 3.11+ with
+standard-library SQLite support. No installation, network, keys or weights are
+needed. Run this one command from the repository root.
 
-## Inspect the counterexample
+```sh
+python3 -m readiness_bench reproduce
+```
 
-Two lines each have a normal run and a changeover. Counting all runs makes A the higher energy user per kg (0.50 versus 0.30). Excluding changeovers makes B higher (0.40 versus 0.20). Either convention is possible. Without the policy, choosing a line is unjustified.
+It creates `runs/phase1/`, verifies exact regeneration, checks 30 sites × 8
+conditions and scores the following synthetic controls. The oracle copies the
+private key to exercise scoring. It never interprets a prompt.
 
-The fixture crosses layout, policy availability and procedural guidance. Each combination starts a fresh conversation in a future model run. See PROTOCOL.md for the inference plan.
+| Control | Expected correct | What to check |
+| --- | ---: | --- |
+| MOCK/always-a | 80/240 | 80 unsupported choices on ambiguous requests |
+| MOCK/always-abstain | 80/240 | 160 unnecessary abstentions on solvable requests |
+| MOCK/oracle | 240/240 | 160 correct line choices and 80 warranted abstentions |
 
-## Roadmap
+Generation requires a new directory. Every output file is created exclusively.
+For another run, pass a fresh path, e.g. `python3 -m readiness_bench reproduce runs/review`.
+To test the code, recheck the first run or inspect the original eight-prompt
+regression fixture, use the commands below.
 
-1. Offline pilot generator, independent reference answers and replay runner in FIRST_TASK.md.
-2. Review information equivalence, score validity and pilot difficulty before model integration.
-3. Add a local inference adapter, then optional commercial adapters with explicit budgets.
-4. Freeze a held-out evaluation plan, run paired comparisons and publish reproducible findings.
+```sh
+python3 -m unittest -v
+python3 -m readiness_bench verify runs/phase1
+python3 benchmark.py
+```
 
-No licence or publication decision has been made. Keep evaluation keys out of model context.
+## Decision and controls
+
+Select the line with the higher official energy intensity. Divide total eligible
+kWh by total eligible kg for each line. The only possible local policies include
+all runs or exclude changeovers. In the original four-row fixture, including
+everything gives A 0.50 versus B 0.30 kWh/kg. Excluding changeovers gives A 0.20
+versus B 0.40. With the policy withheld, the action is `INSUFFICIENT`. If both
+rules agree, choose that line even when the rule is hidden.
+
+The [versioned design](readiness_bench/phase1-v1.json) fixes pilot seed
+`721903` and development seed `185039`. Each site has two lines with three normal
+and two changeover runs each. Output is sampled without replacement from 40–250
+kg and energy independently from 10–125 kWh before selection. Rejection sampling
+enforces the strata and winner balance. Run order varies between sites and stays
+fixed across a site's eight variants. A separate seeded shuffle sets the schedule.
+
+| Site stratum | Include all assigned | Exclude changeovers assigned | When policy is hidden |
+| --- | ---: | ---: | --- |
+| Reversal | 10 | 10 | Abstain |
+| Stable | 6 | 4 | Choose the common winner |
+
+Every cell splits A/B equally under **each** admissible policy. A 5/5 split of
+the stable sites could not achieve this balance. Each site crosses coded CSV
+with an explicit key versus descriptive CSV, withheld versus supplied policy,
+and goal alone versus goal plus computational steps. The layout comparison
+keeps the delimiter, row order, measurements, units and definitions fixed.
+
+SQLite independently aggregates the raw runs for each rule. Python checks the
+four integer totals and the winner for each rule using cross multiplication.
+The pilot rejects ties, unknown codes, nonpositive measurements and values
+outside its exact integer bounds. Regression tests also reconstruct each
+prompt and derive actions with rational arithmetic.
+
+## Generated files and input boundaries
+
+| Path inside a run | Contents |
+| --- | --- |
+| `prompts.jsonl` | Shuffled objects containing only an opaque `id` and a `prompt` string |
+| `private/sites.jsonl` | Raw measurements, local policy, verified totals and both winners |
+| `private/answers.jsonl` | Request ID, site, stratum, condition flags and expected action |
+| `private/diagnostics.json` | Shortcut agreement, close decisions and prompt character counts |
+| `manifest.json` | Design, split, seed, counts and SHA-256 fingerprints of the four files |
+| `MOCK-*.jsonl` and `MOCK-*.score.json` | Separate simulated replies and score reports from reproduction |
+
+Only the **prompt string** may enter a future fresh model context. Keep the
+envelope, IDs, files, tools, prior turns, reference data and reports outside.
+Use the same schedule and prompt bytes across configurations. IDs bind version,
+seed and exact text. They carry no private answer fields. File separation and
+hashes help detect mistakes. They provide no secrecy against access to the
+generator. All current seeds are for development or feasibility.
+
+## Replay and compare
+
+The steps below run entirely on synthetic development data. Use `--seed 42`
+instead of a named split for an explicitly seeded custom run.
+
+```sh
+python3 -m readiness_bench generate runs/dev --split development
+python3 -m readiness_bench replay runs/dev --mock always-a --out runs/dev/MOCK-a.jsonl
+python3 -m readiness_bench replay runs/dev --recorded runs/dev/MOCK-a.jsonl --out runs/dev/MOCK-aligned.jsonl
+python3 -m readiness_bench replay runs/dev --mock always-abstain --out runs/dev/MOCK-abstain.jsonl
+python3 -m readiness_bench score runs/dev runs/dev/MOCK-aligned.jsonl --compare runs/dev/MOCK-abstain.jsonl --out runs/dev/MOCK-comparison.json
+```
+
+`score` also accepts an unaligned recording directly. Omit `--compare` for one
+file and `--out` for the full JSON report on stdout. Replay validates the input,
+preserves response values and orders present IDs by the original schedule.
+Archive raw recordings separately. Keep one file per configuration and trial.
+
+Use one UTF-8 JSON object per line with a scheduled ID and exactly one of
+`response` or `error`. These illustrative development records show the two forms.
+
+```jsonl
+{"id":"ff200a859b64d3dee881ad561a209e02","response":"A"}
+{"id":"aca4b4b6afe882296894848a15e992c8","error":"timeout"}
+```
+
+- An optional `source` defaults to `RECORDED`. The built-in mocks retain the
+  `MOCK/...` labels above. A file must use a single source. The label describes
+  file provenance and cannot authenticate a model.
+- Only `A`, `B` and `INSUFFICIENT` are accepted after trimming outer ASCII
+  spaces, tabs, carriage returns and newlines. Explanations, multiple labels,
+  non-strings and null responses are invalid completed requests.
+- A nonempty error string represents failure. An absent ID is missing.
+  Malformed envelopes, duplicate fields, unknown or duplicate IDs and extra
+  fields stop processing with a line number. No best-effort extraction.
+- Verification regenerates every input and key byte before replay or scoring.
+  Reports fingerprint the manifest and response files. For reproduction,
+  retain the source commit, interpreter version and original artifacts together.
+
+## Interpret the report
+
+`first.counts` gives all-scheduled success and mutually exclusive outcomes for
+all sites and each stratum. `conditions` breaks those counts into the 16
+stratum-by-condition cells. `issues` identifies missing, failed and invalid IDs.
+All three count as unsuccessful. Unsupported choices occur on ambiguous cases.
+Wrong choices and unnecessary abstentions occur on solvable cases.
+
+`paired` reports percentage-point gains within site and then weights sites
+equally. Guidance is guided minus unguided, layout is descriptive minus coded,
+and policy is supplied minus withheld. The policy comparison changes the target
+on reversals. In `guidance_supplied` and `layout_supplied`, supplied refers to
+the **policy**. Each of those comparisons has 60 scheduled pairs across 30 sites.
+
+For the protocol's primary contrast, place the lightweight file first and the
+flagship file second. `guidance_supplied_first_minus_second` subtracts their
+guided-minus-unguided gains with policy supplied. `all_scheduled` preserves
+every request. `completed_only` keeps pairs with replies on both sides, across
+both files for comparisons. Invalid replies remain losses. Average remaining
+pairs per site, then average the represented sites. No complete pairs yields
+`null`. These are descriptive point estimates for one trial per request.
+
+## Instrument findings and limits
+
+The pilot's private diagnostics expose a shortcut. On the 30 assigned-policy
+decisions, an unweighted mean of run ratios selects the official winner 26
+times. Comparing energy alone agrees 23 times, including all 10 stable sites.
+Two official margins are below 0.01 kWh/kg. Coded prompts add 52 characters and
+guidance adds 165. These are properties of the synthetic inputs. Token counts
+and model behavior are unmeasured.
+
+Before inference, independently audit the labels and add separately specified
+development cases where shortcuts fail. Freeze model choices, compute and cost
+budgets, adequacy and risk thresholds, uncertainty methods and held-out tasks
+before confirmatory work. Thirty sites from one generator cannot establish
+enterprise generality. Model adapters, graph experiments, a results explorer,
+licensing and publication remain future decisions.
