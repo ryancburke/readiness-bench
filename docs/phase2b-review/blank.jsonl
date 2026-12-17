@@ -1,0 +1,16 @@
+{"id": "e01eb3754e9981154bc5bf117f8a7d96", "response": {"action": "", "totals": {"all": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}}}}
+{"id": "69206f61b74490141b8eecbd860dc936", "response": {"action": "", "totals": {"all": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}, "exclude": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}}}}
+{"id": "4c27df69f5684aa756033ca18f7400c9", "response": {"action": "", "totals": {"all": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}, "exclude": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}}}}
+{"id": "79db3a7e8dc6063cf271d59ae99a67d2", "response": {"action": "", "totals": {"all": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}}}}
+{"id": "e08527ac12b02d9e507a68d94097eff9", "response": {"action": "", "totals": {"all": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}}}}
+{"id": "b6de784007e4e193c730c2df9ebb520e", "response": {"action": "", "totals": {"all": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}, "exclude": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}}}}
+{"id": "0d7263269e88648c3d5199ea36200351", "response": {"action": "", "totals": {"all": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}, "exclude": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}}}}
+{"id": "2c0210e496053c7c731a705e71035a1e", "response": {"action": "", "totals": {"all": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}}}}
+{"id": "33b4465d018efd90fd56a81349efdee9", "response": {"action": "", "totals": {"exclude": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}}}}
+{"id": "e7d1406d2f9d3b261dc4983971024ac0", "response": {"action": "", "totals": {"all": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}, "exclude": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}}}}
+{"id": "238e7735d1933623bdeb88c3e59cea56", "response": {"action": "", "totals": {"all": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}}}}
+{"id": "b695d03bbbaf67cfe3866f7a75e4e66f", "response": {"action": "", "totals": {"exclude": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}}}}
+{"id": "440af5648ca011913098a671ed72a1c9", "response": {"action": "", "totals": {"exclude": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}}}}
+{"id": "bfb3a94f0d4755745429bda650497448", "response": {"action": "", "totals": {"all": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}}}}
+{"id": "31d48d708c0b7f6486388c6eae01b7e2", "response": {"action": "", "totals": {"all": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}, "exclude": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}}}}
+{"id": "58f5d3f829e6042266c7c97e29143e76", "response": {"action": "", "totals": {"all": {"A": {"kg": null, "kwh": null}, "B": {"kg": null, "kwh": null}}}}}

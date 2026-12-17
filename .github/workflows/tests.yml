@@ -19,3 +19,6 @@ jobs:
       - run: python3 -m unittest -v
       - run: python3 -m readiness_bench reproduce
       - run: python3 -m readiness_bench.validity reproduce
+      - run: python3 -m readiness_bench.validation reproduce --baseline runs/phase2a
+      - run: cmp docs/phase2b-review/worksheet.md runs/phase2b/review/worksheet.md
+      - run: cmp docs/phase2b-review/blank.jsonl runs/phase2b/review/blank.jsonl

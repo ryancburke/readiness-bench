@@ -12,6 +12,48 @@ MOCK controls. We have no model performance, cost or capability results.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 2B · Measurement validation
+
+The [frozen plan](docs/phase2b-plan.md) and [findings](docs/phase2b-results.md)
+cover matched decision margins, order and label controls, numeric shortcuts,
+structured answer verification and proposed decision thresholds. These are
+synthetic measurement checks. The study has no model or deployment results.
+
+**Independent reviewers** should first work from the [blinded worksheet](docs/phase2b-review/worksheet.md)
+and a copy of the [blank response sheet](docs/phase2b-review/blank.jsonl).
+See [review instructions](docs/phase2b-review/README.md) for how to check the sheet.
+
+From a clean checkout, use Python 3.11+ with standard-library SQLite. Allow
+about 350 MB of free space. One offline command rebuilds both earlier studies
+in temporary storage, verifies their pinned files and reproduces Phase 2B.
+
+```sh
+python3 -m readiness_bench.validation reproduce
+```
+
+The default destination is a new `runs/phase2b/`. A repeat needs a new path.
+To reuse the earlier verified audit read-only, run
+`python3 -m readiness_bench.validation reproduce runs/another-2b --baseline runs/phase2a`.
+Use `python3 -m readiness_bench.validation verify runs/phase2b` to check all
+listed artifacts against the frozen manifest. Run `python3 -m unittest -v`
+for regression tests across all phases.
+
+| Output in `runs/phase2b/` | Contents |
+| --- | --- |
+| `22001/` through `22005/` | Separate exact and totals prompts, deterministic controls and private schedules per seed |
+| `review/` | Blinded worksheet, prompt-only records and a blank JSONL sheet |
+| `reports/matches.csv` | Both exact policy gaps, paired bin assignments and absolute differences |
+| `reports/shortcuts.csv` | Error counts by method, seed, stratum and policy visibility in the original presentation |
+| `reports/comparisons.csv` | Matched pairs, discordant counts and accuracy differences by subset |
+| `reports/presentations.csv` | Changes in physical choices under permutations and label exchanges |
+| `reports/cues.csv`, `type_order.csv`, `tie_sensitivity.csv` | Held-out cue associations and exploratory sensitivity analyses |
+| `reports/grading_controls.csv`, `mock_screens.json` | Injected grading faults and provisional risk and cost checks for simulated strategies |
+| `reports/findings.json`, `manifest.json` | Discrimination checks, flagged cues, study configuration and file fingerprints |
+
+Use the [recording instructions](docs/phase2b-review/README.md) for offline
+scoring. Never forward a folder, record envelope, run metadata or answer key
+to a model. Phase 2B provides no inference adapter.
+
 ## Phase 2A · Benchmark validity
 
 The [audit findings](docs/phase2a-results.md) compare deterministic strategies
