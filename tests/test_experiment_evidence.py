@@ -4,6 +4,7 @@ import json
 import unittest
 from dataclasses import replace
 from collections import Counter
+from itertools import product
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
@@ -53,6 +54,28 @@ class EvidenceTests(unittest.TestCase):
             hidden = next(iter(pair)) if len(pair) == 1 else ABSTAIN
             for name in ("coded-hidden-goal", "conflict", "descriptive-hidden-steps"):
                 self.assertEqual(evidence[name]["identified"]["decision"], hidden)
+
+    def test_world_projection_is_identical_exactly_when_changes_are_hidden(self):
+        same = different = 0
+        for case in self.cases:
+            for swap_measure, swap_type, swap_policy in product((False, True), repeat=3):
+                runs = case.site.runs
+                output, normal, policy = case.output, case.normal, case.site.policy
+                if swap_measure:
+                    runs = tuple(r._replace(kg=r.kwh, kwh=r.kg) for r in runs)
+                    output = "X17" if output == "X42" else "X42"
+                if swap_type:
+                    runs = tuple(r._replace(kind="C" if r.kind == "N" else "N") for r in runs)
+                    normal = "Q" if normal == "P" else "P"
+                if swap_policy:
+                    policy = "exclude" if policy == "all" else "all"
+                twin = replace(case, site=Site(runs, policy), output=output, normal=normal)
+                for c in CONDITIONS.values():
+                    changed = (swap_measure and c.numbers) or (swap_type and c.status) or (swap_policy and c.supplied)
+                    self.assertEqual(visible(case, c) != visible(twin, c), changed)
+                    same += not changed
+                    different += changed
+        self.assertEqual((same, different), (1008, 3408))
 
     def test_mappings_and_witnesses(self):
         status, ambiguous = Counter(), Counter()
