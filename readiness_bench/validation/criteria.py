@@ -123,7 +123,12 @@ class Screen:
         return {
             "status": "fail" if point_failures else "inconclusive" if uncertain else "clears_assumptions",
             "point_failures": point_failures, "uncertain": uncertain,
-            "counts": counts, "rates": points, "one_sided_bounds": bounds,
-            "loss_in_review_units": scenarios, "family_alpha": thresholds["family_alpha"],
+            "counts": counts, "rates": points, "one_sided_bounds": _rounded(bounds),
+            "loss_in_review_units": _rounded(scenarios), "family_alpha": thresholds["family_alpha"],
             "checks": CHECKS,
         }
+
+
+def _rounded(table: dict) -> dict:
+    """Avoid platform-specific last-bit differences in reports after all decisions."""
+    return {key: {k: round(v, 12) for k, v in values.items()} for key, values in table.items()}
