@@ -113,6 +113,7 @@ class ArtifactTests(unittest.TestCase):
             "prompts.jsonl": "418b28f829ae5db348c70470386b090c901ea7da26310647ad5ab74193cd0565",
             "private/answers.jsonl": "d2e7b02f3b8557b8bba40fe2c655092dd85a3e134724f99ae8ca69c5b0be6449",
             "private/sites.jsonl": "f4c4d5a0e272136d210ec42ba85b465a4a9ef58decb8446b525040a6406ca9d9",
+            "private/diagnostics.json": "827467c6aa1bac4bf04c50cab6ed9e8e349cce9a76b84facd0765a829f2d8da9",
         })
         other = self.root.parent / "other"
         generate(other)
@@ -129,7 +130,8 @@ class ArtifactTests(unittest.TestCase):
     def test_tampering_and_overwrite_refused(self):
         other = self.root.parent / "changed"
         generate(other)
-        for name in ("prompts.jsonl", "private/answers.jsonl", "private/sites.jsonl", "manifest.json"):
+        for name in ("prompts.jsonl", "private/answers.jsonl", "private/sites.jsonl",
+                     "private/diagnostics.json", "manifest.json"):
             file = other / name
             original = file.read_bytes()
             file.write_bytes(original + b" ")
@@ -139,6 +141,20 @@ class ArtifactTests(unittest.TestCase):
                 generate(other)
             self.assertEqual(file.read_bytes(), original + b" ")
             file.write_bytes(original)
+
+    def test_private_difficulty_and_length_checks(self):
+        data = json.loads((self.root / "private/diagnostics.json").read_bytes())
+        checks = data["assigned_policy_checks"]
+        self.assertEqual(checks["all"]["unweighted_mean_agrees"], 26)
+        self.assertEqual(checks["all"]["energy_total_agrees"], 23)
+        for name, count in checks["all"].items():
+            self.assertEqual(count, checks["stable"][name] + checks["reversal"][name])
+        sizes = {(c["layout"], c["supplied"], c["guided"]): c["mean"]
+                 for c in data["prompt_characters"]}
+        self.assertEqual(set(sizes), set(CONDITIONS))
+        for layout, supplied, guided in CONDITIONS:
+            self.assertAlmostEqual(sizes[layout, supplied, True] - sizes[layout, supplied, False], 165)
+            self.assertAlmostEqual(sizes["coded", supplied, guided] - sizes["descriptive", supplied, guided], 52)
 
     def test_duplicate_prompt_id_stops_generation(self):
         with patch("readiness_bench.artifacts.render", return_value="duplicated"):

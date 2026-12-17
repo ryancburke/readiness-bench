@@ -7,6 +7,7 @@ from pathlib import Path
 from random import Random
 from typing import Iterable
 
+from .diagnostics import diagnostics
 from .generation import DESIGN, generate_sites
 from .prompts import CONDITIONS, render
 from .reference import expected_action, stratum, verified_reference
@@ -43,8 +44,9 @@ def _build(split: str, seed: int) -> dict[str, bytes]:
     prompts = []
     answers = {}
     audit = []
-    for number, site in enumerate(generate_sites(seed), start=1):
-        results = verified_reference(site)
+    lengths = {cell: [] for cell in CONDITIONS}
+    cases = [(site, verified_reference(site)) for site in generate_sites(seed)]
+    for number, (site, results) in enumerate(cases, start=1):
         audit.append({
             "site": number,
             "policy": site.policy,
@@ -54,6 +56,7 @@ def _build(split: str, seed: int) -> dict[str, bytes]:
         for layout, supplied, guided in CONDITIONS:
             visible = site.policy if supplied else None
             prompt = render(site.runs, layout, visible, guided)
+            lengths[layout, supplied, guided].append(len(prompt))
             # Bind a response to these exact prompt bytes, never to the hidden key.
             identity = f"{DESIGN['version']}\n{seed}\n{prompt}".encode("utf-8")
             request_id = hashlib.sha256(identity).hexdigest()[:32]
@@ -70,6 +73,7 @@ def _build(split: str, seed: int) -> dict[str, bytes]:
         "prompts.jsonl": jsonl(prompts),
         "private/answers.jsonl": jsonl(asdict(answer) for answer in answers.values()),
         "private/sites.jsonl": jsonl(audit),
+        "private/diagnostics.json": json_bytes(diagnostics(cases, lengths), pretty=True),
     }
     manifest = {
         "design": DESIGN,
