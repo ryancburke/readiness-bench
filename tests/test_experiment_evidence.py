@@ -1,6 +1,7 @@
 """Visible-only checks, controlled mutations and the selection contract."""
 
 import json
+import re
 import unittest
 from dataclasses import replace
 from collections import Counter
@@ -13,6 +14,7 @@ from readiness_bench.experiment.evidence import read
 from readiness_bench.experiment.leakage import posthoc
 from readiness_bench.experiment.pilot import PANELS, create, public_schedule, verify, visible
 from readiness_bench.experiment.prompts import CONDITIONS
+from readiness_bench.experiment.review import packet
 from readiness_bench.experiment.sampling import DESIGN, cue_audit, generate, relative_gap, shortcut
 from readiness_bench.reference import ABSTAIN, Site, stratum, verified_reference
 
@@ -120,6 +122,23 @@ class EvidenceTests(unittest.TestCase):
                     if "000\n" in text else text.replace("000,", "001,", 1)):
             with self.assertRaises(ValueError):
                 read(bad)
+
+    def test_blind_packet_has_disjoint_exact_prompts_and_no_answers(self):
+        with TemporaryDirectory() as temp:
+            path = Path(temp) / "pilot"
+            create(path)
+            sheet = packet(path).decode()
+            answers = {k["id"]: k for k in map(json.loads, (path / "private/answers.jsonl").read_bytes().splitlines())}
+            prompts = {p["id"]: p["prompt"] for p in public_schedule(path, "full")}
+            ids = re.findall(r"`([a-f0-9]{32})`", sheet)
+            self.assertEqual(len(ids), 18)
+            self.assertEqual(len({answers[i]["site"] for i in ids}), 18)
+            self.assertEqual(sheet.count("Answer ______"), len(ids))
+            self.assertEqual(re.findall(r"```text\n(.*?)\n```", sheet, re.S), [prompts[i] for i in ids])
+            self.assertEqual({answers[i]["expected"] == ABSTAIN for i in ids
+                              if answers[i]["condition"] == "conflict"}, {True, False})
+            for word in ("expected", "stratum", "winner=", "target", "site_id", "private/"):
+                self.assertNotIn(word, sheet)
 
     def test_pinned_design_and_separation(self):
         with TemporaryDirectory() as temp:

@@ -10,6 +10,7 @@ from .analysis import score
 from .execution import MOCKS, Config, Model, replay, run
 from .leakage import posthoc
 from .pilot import PANELS, PIN, create, verify
+from .review import packet
 from .sampling import generate, historical_audit
 from .simulations import simulations
 
@@ -21,6 +22,9 @@ def main():
         task = commands.add_parser(name, help="build and verify" if name == "reproduce" else "verify read-only")
         task.add_argument("pilot", type=Path, nargs="?", default=Path("runs/phase2c"))
         task.add_argument("--history", type=Path, help="also verify frozen Phase 2B and audit hidden cues")
+    review = commands.add_parser("packet", help="write a blinded human worksheet")
+    review.add_argument("pilot", type=Path)
+    review.add_argument("--out", type=Path, required=True)
     mock = commands.add_parser("run", help="schedule only the requested panel with a local MOCK")
     mock.add_argument("pilot", type=Path)
     mock.add_argument("directory", type=Path)
@@ -57,6 +61,10 @@ def main():
                 result = simulations(args.pilot)
                 print("MOCK scenarios verified", ", ".join(result["scenarios"]))
             print("No inference. Review private/audit.json for sampling leakage before proceeding.")
+            return
+        if args.command == "packet":
+            write_new(args.out, packet(args.pilot))
+            print(f"Wrote blinded prompts to {args.out}. No answers included.")
             return
         if args.command == "run":
             config = Config(Model(args.mock), args.panel, args.budget, args.repeats, args.staged)
