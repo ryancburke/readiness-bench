@@ -1,0 +1,11 @@
+{
+  "version": "phase1-v1",
+  "seeds": {"pilot": 721903, "development": 185039},
+  "winner_pairs": {
+    "reversal": {"all": 5, "exclude": 5},
+    "stable": {"all": 3, "exclude": 2}
+  },
+  "runs_per_line": {"N": 3, "C": 2},
+  "kg_range": [40, 250],
+  "kwh_range": [10, 125]
+}
