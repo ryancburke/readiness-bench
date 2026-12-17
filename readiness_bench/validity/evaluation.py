@@ -90,6 +90,7 @@ def evaluate(directory: Path, distribution: str, seed: int) -> list[Trial]:
 
     trials = []
     cells = Counter()
+    paired_actions = {}
     strategy_names = None
     for rid, row in answers.items():
         key = Answer(**row)
@@ -107,6 +108,10 @@ def evaluate(directory: Path, distribution: str, seed: int) -> list[Trial]:
         if (len(actions) != 26 or set(actions) != strategy_names
                 or any(action not in ACTIONS for action in actions.values())):
             raise ValueError("incomplete or invalid strategy output")
+        # These deterministic baselines use identical measurements and rules in
+        # all four representations. Never impose this restriction on model replies.
+        if paired_actions.setdefault((key.site, key.supplied), actions) != actions:
+            raise ValueError("strategy changed across layout or guidance")
         if (key.stratum != stratum(results) or key.expected != expected_action(results, visible)
                 or key.expected != actions["ratio/agree"]):
             raise ValueError("disagreement between visible arithmetic and reference key")

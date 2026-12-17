@@ -26,7 +26,7 @@ class IsolationTests(unittest.TestCase):
         self.batch = self.root / "sample"
         write_inputs(self.batch, "challenge", 21001)
 
-    def test_worker_sees_only_text_before_keys_exist(self):
+    def test_worker_pipe_carries_only_prompt_strings(self):
         rows = [json.loads(line) for line in (self.batch / "prompts.jsonl").read_bytes().splitlines()[:3]]
         inputs = self.root / "public"
         inputs.write_bytes(jsonl(rows))
@@ -51,6 +51,11 @@ class IsolationTests(unittest.TestCase):
             predictions.write_bytes(jsonl(altered))
             with self.assertRaisesRegex(ValueError, "ID"):
                 evaluate(self.batch, "challenge", 21001)
+        rows[0]["actions"]["always-a"] = "B"
+        predictions.write_bytes(jsonl(rows))
+        with self.assertRaisesRegex(ValueError, "layout or guidance"):
+            evaluate(self.batch, "challenge", 21001)
+        rows[0]["actions"]["always-a"] = "A"
         rows[0]["actions"]["first/agree"] = "A or B"
         predictions.write_bytes(jsonl(rows))
         with self.assertRaisesRegex(ValueError, "invalid"):

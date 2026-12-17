@@ -83,3 +83,95 @@ also gives a check on difficulty outside the four named mechanisms.
 These criteria concern necessary coverage and the sensitivity of the instrument
 to specified errors. They assign no desired score to any future model. A new
 distribution would require another version, justification and fresh seeds.
+
+## Prediction and audit boundaries
+
+The new runner either copies a verified original pilot read-only or explicitly
+reconstructs the pinned inputs in a fresh directory. Phase 1's code, tests,
+prompts, seeds and endpoint remain intact. The approved manifest hash binds
+all original input files. Opaque IDs for new samples incorporate version,
+distribution, seed and visible prompt bytes. Never put the envelope in context.
+
+The [predictor](../readiness_bench/validity/shortcuts.py) runs in a separate
+Python interpreter with isolated imports and an empty working directory. Its
+standard input consists solely of shuffled JSON strings. Each invocation of
+`predict` parses one prompt. It has no project imports, file lookups, memory
+of prior examples or access to a fixture via its interface. The parent attaches
+IDs by position with strict cardinality, writes predictions, then opens keys for
+evaluation. This separates trusted code paths. It provides no operating system
+sandbox for untrusted software.
+
+Renderers and reference calculations stay outside the predictor. The visible
+parser checks both headers, the coded legend, policy wording and absence of
+extra content. It computes a positive control from the rows using exact
+fractions. For every prompt the parent checks visible recovery against the site,
+independent SQLite and Python totals, the appropriate reference action, the
+positive control and the complete schedule. Corrupt records or missing
+predictions fail the audit. Ties in a shortcut explicitly yield
+`INSUFFICIENT`. Coverage counts only strictly wrong line choices.
+
+The shorthand in the score table describes the following strategies.
+
+- `first` and `last` use the first or last eligible line in table order.
+  `energy` maximizes total energy. `lowest-production` and `highest-production`
+  minimize or maximize total kg. `mean` averages individual ratios equally.
+  `peak` selects the largest individual ratio. `ratio` uses the official
+  ratio of sums.
+- Each method has two hidden-policy behaviors. With the rule supplied,
+  both apply it. With the rule hidden, `/abstain` always declines and
+  `/agree` applies the same method to each possible rule, selecting a line
+  only when both give that line. `ratio/abstain` isolates blanket abstention
+  with otherwise correct arithmetic. `ratio/agree` is the positive control.
+- `ignore-exclusions`, `normal-only` and `changeover-only` use the ratio of
+  sums on fixed subsets regardless of the visible rule. Their `/abstain`
+  variants decline on hidden cases. `always-exclude` explicitly aliases
+  `normal-only` because both use exactly the same rows here. The three
+  constant strategies complete the 26 labels. Aliases do not add evidence.
+
+## Audit of unintended cues
+
+After scoring, tabulate a separate association audit within each new
+distribution. For each of five folds, take the most frequent label for each
+feature value and policy presence in the other four seeds. Resolve ties
+lexicographically. For an unseen value use the training majority for the same
+visibility. Report unseen counts. Also evaluate availability alone and the
+unconditional majority. Keep all variants of a site in the same fold. The
+original pilot is a single locked seed, so it has shortcut scores only.
+
+Use exact actions overall, supplied, withheld and on the stable withheld
+subset. Also test whether a hidden case needs abstention as a binary target.
+The stable subset uses private labels solely to define a diagnostic slice.
+Its conditional accuracy assumes membership in that subset. No shortcut sees
+the subset, training labels or audit results. Each feature is tested alone
+with availability except the explicitly unconditional control.
+
+Features cover the first and last raw and normal line, line and type sequences,
+line names, counts, character length, layout and guidance, the literal local
+rule, and which line has the larger maximum, minimum or digit count for each
+numeric column. Numeric checks use all rows and encode equality separately.
+Character length measures text size only. The table cannot rule out combined
+cues, tokenizer effects, model familiarity with labels or inference-time bias.
+A fixed identifier vocabulary or row count cannot test changes to that feature.
+
+## Validity limits
+
+- **Construct.** Correct action, calculation validity and safe uncertainty
+  management differ. Report unsupported choices and unnecessary abstentions
+  separately. A tie in the wrong calculation can produce a lucky abstention.
+  Test the [totals proposal](totals-contract.md) in a separate arm before
+  using it to diagnose reasoning. Avoid claims about private reasoning.
+- **Internal.** Selection changes margins and correlations as well as trap
+  frequency. The 50/50 stratum mix and new numerical envelope differ from
+  Phase 1. Compare the two new distributions for discrimination and break
+  down visibility and stratum. Each distribution contains 480 sites, with
+  eight dependent versions each. Preserve within-site pairing for any future
+  model contrast. Never pair unrelated sites just because their seed or site
+  number matches. Treat multiple cue checks and follow-up diagnostics as
+  exploratory. Keep all seeds, including unfavorable ones.
+- **External.** Both distributions are synthetic, use a single decision,
+  integer measurements, an exhaustive pair of rules and complete records.
+  The reference controls the selection mechanism. The challenge stresses
+  preselected failure modes. Neither estimates operational prevalence or
+  business loss. Repeating a template across seeds cannot establish transfer
+  to independent tasks. The frozen data and published keys are unsuitable as
+  a hidden confirmatory set.
