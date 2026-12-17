@@ -1,0 +1,11 @@
+{
+  "version": "phase2a-v1",
+  "phase1_manifest_sha256": "5537e860fa57167bb5e573e06ef5ab7e0f0121b92d316c36b44fafc6656f8b83",
+  "development_seeds": [21001, 21002, 21003, 21004, 21005],
+  "focuses": ["unfiltered", "close", "mean", "energy", "production", "peak"],
+  "kg_range": [40, 250],
+  "kwh_range": [10, 125],
+  "intensity_hundredths": [10, 120],
+  "close_gap_hundredths": 2,
+  "max_attempts": 10000
+}
