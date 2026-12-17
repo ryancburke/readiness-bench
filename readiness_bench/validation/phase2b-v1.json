@@ -1,0 +1,30 @@
+{
+  "version": "phase2b-v1",
+  "phase1_manifest": "5537e860fa57167bb5e573e06ef5ab7e0f0121b92d316c36b44fafc6656f8b83",
+  "phase2a_manifest": "759de56489539ca05ad420898bbce6b53e9eb59dd2180f04f4f4c62b1a077ba5",
+  "seeds": [22001, 22002, 22003, 22004, 22005],
+  "focuses": ["energy-digits", "production-digits", "maximum-energy", "minimum-production",
+              "lowest-production", "energy", "mean", "peak"],
+  "gap_bins_per_unit": 100,
+  "max_gap_bins": 20,
+  "reversal_max_sum_bins": 22,
+  "draw_limit_per_stream": 1000000,
+  "primary_checks": ["energy-digits", "lowest-production", "energy", "mean"],
+  "minimum_difference_pp": 5,
+  "minimum_positive_seeds": 4,
+  "thresholds": {
+    "family_alpha": 0.05,
+    "success_min": 0.90,
+    "wrong_max": 0.05,
+    "unnecessary_max": 0.05,
+    "unsupported_max": 0.02,
+    "abstention_min": 0.95,
+    "unavailable_max": 0.02,
+    "cost_max": 0.80
+  },
+  "scenarios": {
+    "base": {"wrong": 10, "unsupported": 25, "unavailable": 2, "overhead": 0.05},
+    "low": {"wrong": 5, "unsupported": 10, "unavailable": 1, "overhead": 0.01},
+    "high": {"wrong": 20, "unsupported": 100, "unavailable": 3, "overhead": 0.20}
+  }
+}
