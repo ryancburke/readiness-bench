@@ -12,6 +12,28 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 4A · Offline readiness instrument for review
+
+The [development instrument](docs/phase4a-instrument.md) compares a coded
+export, descriptive fields, a dictionary, explicit joins, a governed metric
+and a typed knowledge graph. A seventh view exposes the graph as an
+equivalent edge table. Two independent evaluators reproduce the applicable
+rules, exact totals and supported action from the visible evidence.
+
+Version 2 has 96 development factories and 8,064 prompt texts. A first
+draft let presentation and authority predict whether to defer in every
+conflict case. The revised design balances those features. No inference
+or human performance data are included.
+
+Use the [offline runbook](docs/phase4a-replay.md) to reproduce the panel,
+compare two views in a local inspection page and generate the
+[blinded volunteer forms](docs/phase4a-review.md). Only the volunteer
+files should go to readers. The inspector contains reference answers.
+
+[Verified counts](docs/phase4a-evidence/v2/manifest.json) ·
+[Token measurements](docs/phase4a-evidence/v2/budget.json) ·
+[Design](readiness_bench/phase4a/design.json)
+
 ## Phase 3G · Qwen 14B and the direction of comparison
 
 The [576-call local diagnostic](docs/phase3g-results.md) crossed the
