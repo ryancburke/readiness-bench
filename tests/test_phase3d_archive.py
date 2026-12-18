@@ -8,7 +8,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from readiness_bench.comparison.archive import digest
-from readiness_bench.phase3d.archive import audit
+from readiness_bench.phase3d.archive import audit, compare_archives
 from readiness_bench.phase3d.panel import PUBLIC, verify_panel
 from tests.test_phase3d_evidence import read
 
@@ -59,6 +59,33 @@ class FixedDecisionArchives(unittest.TestCase):
         for schema in ("coded", "named"):
             risk = stats["worlds"][schema + ".rates"]["reversal"]["unknown"]["outcomes"]
             self.assertEqual(risk, {"unsupported_choice": 24})
+
+    def test_larger_configuration(self):
+        stats = self.verify_recording("14b", "6d92fb1eccc33fbd76e655ab089c7d47488f2c06da76d8efb0b8ccdbf609ecc5")
+        for rule in ("ALL", "NORMAL", "UNKNOWN"):
+            self.assertEqual(stats["base"][f"coded.raw.{rule}"]["actions"], {"A": 48})
+        for world in stats["worlds"].values():
+            self.assertEqual(world["reversal"]["unknown"]["outcomes"], {"unsupported_choice": 24})
+        self.assertEqual(sum(w["reversal"]["both_known_correct"] for w in stats["worlds"].values()), 5)
+
+    def test_paired_contrasts(self):
+        small, large = (json.loads((EVIDENCE / m / "run.json").read_bytes()) for m in ("4b", "14b"))
+        for k in ("schedule_sha256", "budget", "retries", "seed", "code_sha256", "context_limit"):
+            self.assertEqual(small[k], large[k])
+        for a, b in zip(small["inputs"], large["inputs"], strict=True):
+            self.assertEqual(a["prompt_sha256"], b["prompt_sha256"])
+            self.assertEqual(a["input_tokens"] + 4, b["input_tokens"])
+        result = compare_archives(self.root, EVIDENCE)
+        self.assertEqual(result, json.loads((EVIDENCE / "comparison.json").read_bytes()))
+        cols = result["contrasts_pp"]
+        self.assertEqual(len(cols), 43)
+        self.assertEqual(cols["rates-raw.4b"]["estimate"], 29.6875)
+        self.assertEqual(cols["rates-raw.14b"]["estimate"], -0.520833)
+        self.assertEqual(cols["rates-raw.interaction"]["estimate"], 30.208333)
+        self.assertEqual(cols["substitution"]["pairs"]["gain"], 22)
+        self.assertEqual(cols["substitution"]["pairs"]["loss"], 31)
+        self.assertTrue(cols["substitution"]["spans_both_signs"])
+        self.assertEqual(cols["substitution"]["site_bootstrap_95"], [-23.958333, 5.208333])
 
     def test_reject_modified_responses(self):
         with TemporaryDirectory() as temp:
