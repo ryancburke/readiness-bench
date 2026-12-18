@@ -14,6 +14,14 @@ the proposed path from coded fields to knowledge graphs.
 
 ## Phase 3B · Counterbalanced study
 
+The [paired local results](docs/phase3b-comparison-results.md) compare
+Qwen3-4B-Instruct-2507 with Qwen3-14B in non-thinking mode, both at
+4 bits. On the 192 supplied-policy decisions, 4B got 93 right and 14B
+got 90 right. Choosing a fixed letter would get 96 right. The results
+do not establish that a larger model can replace semantic preparation.
+See the [paired estimates](docs/phase3b-evidence/comparison.json) and
+[uncertainty chart](docs/phase3b-contrasts.svg).
+
 The [frozen study design](docs/phase3b-comparison-plan.md) crosses four
 data representations with two guidance levels on 24 new sites. The
 [4B baseline](docs/phase3b-baseline-results.md) covers 192 main decisions,
@@ -25,6 +33,7 @@ verification from live inference.
 ```sh
 python3 -m readiness_bench.comparison create runs/review-3b
 python3 -m readiness_bench.comparison audit runs/review-3b 4b docs/phase3b-evidence/4b
+python3 -m readiness_bench.comparison compare runs/review-3b docs/phase3b-evidence
 ```
 
 ### Phase 3B · Earlier label-swap check
