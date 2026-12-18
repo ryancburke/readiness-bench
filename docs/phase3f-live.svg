@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="542" viewBox="0 0 1140 813" role="img" aria-labelledby="heading summary">
+<title id="heading">How each model used prepared rates and guidance</title>
+<desc id="summary">Gemma got 90 of 96 decisions right when given the official rates, and 65 when given both candidate columns. On 24 factories where the line must change with policy, it got both decisions right on 21 with the official rates and 2 with both columns.</desc>
+<rect width="1140" height="813" fill="white"/><g font-family="Helvetica Neue,Helvetica,Arial,sans-serif">
+<text x="26" y="44" text-anchor="start" font-size="34" font-weight="700" fill="#142d43">How each model used prepared rates and guidance</text>
+<text x="26" y="81" text-anchor="start" font-size="21" font-weight="400" fill="#425e73">Same 48 factories and two supplied rules. Only the decision tasks ask for the winning line.</text>
+<rect x="20" y="107" width="1100.000" height="46" rx="2" fill="#e9f1f3"/>
+<text x="35" y="138" text-anchor="start" font-size="24" font-weight="700" fill="#142d43">Correct responses out of 96</text>
+<text x="1103" y="137" text-anchor="end" font-size="18" font-weight="500" fill="#425e73">Dashed mark = 48 from a fixed letter</text>
+<text x="326" y="190" text-anchor="start" font-size="21" font-weight="700" fill="#426998">Qwen 4B</text>
+<text x="590" y="190" text-anchor="start" font-size="21" font-weight="700" fill="#704f83">Qwen 14B</text>
+<text x="854" y="190" text-anchor="start" font-size="21" font-weight="700" fill="#007663">Gemma 12B</text>
+<text x="27" y="232" text-anchor="start" font-size="20" font-weight="500" fill="#142d43">Look up the policy column</text>
+<rect x="326" y="211" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="326" y="211" width="163.760" height="26" rx="2" fill="#426998"/>
+<path d="M425.5 209 v30" stroke="#19303f" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.8"/>
+<text x="565" y="232" text-anchor="end" font-size="22" font-weight="700" fill="#426998">79</text>
+<rect x="590" y="211" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="590" y="211" width="194.854" height="26" rx="2" fill="#704f83"/>
+<path d="M689.5 209 v30" stroke="#19303f" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.8"/>
+<text x="829" y="232" text-anchor="end" font-size="22" font-weight="700" fill="#704f83">94</text>
+<rect x="854" y="211" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="854" y="211" width="199.000" height="26" rx="2" fill="#007663"/>
+<path d="M953.5 209 v30" stroke="#19303f" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.8"/>
+<text x="1093" y="232" text-anchor="end" font-size="22" font-weight="700" fill="#007663">96</text>
+<rect x="27" y="254" width="1082.000" height="1" rx="2" fill="#b7c8d3"/>
+<text x="27" y="296" text-anchor="start" font-size="20" font-weight="500" fill="#142d43">Eligible totals</text>
+<rect x="326" y="275" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="326" y="275" width="109.865" height="26" rx="2" fill="#426998"/>
+<path d="M425.5 273 v30" stroke="#19303f" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.8"/>
+<text x="565" y="296" text-anchor="end" font-size="22" font-weight="700" fill="#426998">53</text>
+<rect x="590" y="275" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="590" y="275" width="109.865" height="26" rx="2" fill="#704f83"/>
+<path d="M689.5 273 v30" stroke="#19303f" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.8"/>
+<text x="829" y="296" text-anchor="end" font-size="22" font-weight="700" fill="#704f83">53</text>
+<rect x="854" y="275" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="854" y="275" width="103.646" height="26" rx="2" fill="#007663"/>
+<path d="M953.5 273 v30" stroke="#19303f" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.8"/>
+<text x="1093" y="296" text-anchor="end" font-size="22" font-weight="700" fill="#007663">50</text>
+<text x="27" y="343" text-anchor="start" font-size="20" font-weight="500" fill="#142d43">Official rates only</text>
+<rect x="326" y="322" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="326" y="322" width="101.573" height="26" rx="2" fill="#426998"/>
+<path d="M425.5 320 v30" stroke="#19303f" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.8"/>
+<text x="565" y="343" text-anchor="end" font-size="22" font-weight="700" fill="#426998">49</text>
+<rect x="590" y="322" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="590" y="322" width="45.604" height="26" rx="2" fill="#704f83"/>
+<path d="M689.5 320 v30" stroke="#19303f" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.8"/>
+<text x="829" y="343" text-anchor="end" font-size="22" font-weight="700" fill="#704f83">22</text>
+<rect x="854" y="322" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="854" y="322" width="186.562" height="26" rx="2" fill="#007663"/>
+<path d="M953.5 320 v30" stroke="#19303f" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.8"/>
+<text x="1093" y="343" text-anchor="end" font-size="22" font-weight="700" fill="#007663">90</text>
+<text x="27" y="390" text-anchor="start" font-size="20" font-weight="500" fill="#142d43">Both rate columns</text>
+<rect x="326" y="369" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="326" y="369" width="93.281" height="26" rx="2" fill="#426998"/>
+<path d="M425.5 367 v30" stroke="#19303f" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.8"/>
+<text x="565" y="390" text-anchor="end" font-size="22" font-weight="700" fill="#426998">45</text>
+<rect x="590" y="369" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="590" y="369" width="101.573" height="26" rx="2" fill="#704f83"/>
+<path d="M689.5 367 v30" stroke="#19303f" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.8"/>
+<text x="829" y="390" text-anchor="end" font-size="22" font-weight="700" fill="#704f83">49</text>
+<rect x="854" y="369" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="854" y="369" width="134.740" height="26" rx="2" fill="#007663"/>
+<path d="M953.5 367 v30" stroke="#19303f" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.8"/>
+<text x="1093" y="390" text-anchor="end" font-size="22" font-weight="700" fill="#007663">65</text>
+<text x="27" y="437" text-anchor="start" font-size="20" font-weight="500" fill="#142d43">Both columns with steps</text>
+<rect x="326" y="416" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="326" y="416" width="91.208" height="26" rx="2" fill="#426998"/>
+<path d="M425.5 414 v30" stroke="#19303f" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.8"/>
+<text x="565" y="437" text-anchor="end" font-size="22" font-weight="700" fill="#426998">44</text>
+<rect x="590" y="416" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="590" y="416" width="91.208" height="26" rx="2" fill="#704f83"/>
+<path d="M689.5 414 v30" stroke="#19303f" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.8"/>
+<text x="829" y="437" text-anchor="end" font-size="22" font-weight="700" fill="#704f83">44</text>
+<rect x="854" y="416" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="854" y="416" width="116.083" height="26" rx="2" fill="#007663"/>
+<path d="M953.5 414 v30" stroke="#19303f" stroke-width="1.5" stroke-dasharray="3,3" opacity="0.8"/>
+<text x="1093" y="437" text-anchor="end" font-size="22" font-weight="700" fill="#007663">56</text>
+<rect x="20" y="471" width="1100.000" height="46" rx="2" fill="#e9f1f3"/>
+<text x="35" y="502" text-anchor="start" font-size="24" font-weight="700" fill="#142d43">Both decisions correct at factories where the winner must switch</text>
+<text x="1103" y="502" text-anchor="end" font-size="18" font-weight="500" fill="#425e73">Out of 24 factories</text>
+<text x="326" y="553" text-anchor="start" font-size="21" font-weight="700" fill="#426998">Qwen 4B</text>
+<text x="590" y="553" text-anchor="start" font-size="21" font-weight="700" fill="#704f83">Qwen 14B</text>
+<text x="854" y="553" text-anchor="start" font-size="21" font-weight="700" fill="#007663">Gemma 12B</text>
+<text x="27" y="595" text-anchor="start" font-size="20" font-weight="500" fill="#142d43">Eligible totals</text>
+<rect x="326" y="574" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="326" y="574" width="24.875" height="26" rx="2" fill="#426998"/>
+<text x="565" y="595" text-anchor="end" font-size="22" font-weight="700" fill="#426998">3</text>
+<rect x="590" y="574" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="590" y="574" width="49.750" height="26" rx="2" fill="#704f83"/>
+<text x="829" y="595" text-anchor="end" font-size="22" font-weight="700" fill="#704f83">6</text>
+<rect x="854" y="574" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="854" y="574" width="41.458" height="26" rx="2" fill="#007663"/>
+<text x="1093" y="595" text-anchor="end" font-size="22" font-weight="700" fill="#007663">5</text>
+<text x="27" y="639" text-anchor="start" font-size="20" font-weight="500" fill="#142d43">Official rates only</text>
+<rect x="326" y="618" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="326" y="618" width="8.292" height="26" rx="2" fill="#426998"/>
+<text x="565" y="639" text-anchor="end" font-size="22" font-weight="700" fill="#426998">1</text>
+<rect x="590" y="618" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<text x="829" y="639" text-anchor="end" font-size="22" font-weight="700" fill="#704f83">0</text>
+<rect x="854" y="618" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="854" y="618" width="174.125" height="26" rx="2" fill="#007663"/>
+<text x="1093" y="639" text-anchor="end" font-size="22" font-weight="700" fill="#007663">21</text>
+<text x="27" y="683" text-anchor="start" font-size="20" font-weight="500" fill="#142d43">Both rate columns</text>
+<rect x="326" y="662" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<text x="565" y="683" text-anchor="end" font-size="22" font-weight="700" fill="#426998">0</text>
+<rect x="590" y="662" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="590" y="662" width="66.333" height="26" rx="2" fill="#704f83"/>
+<text x="829" y="683" text-anchor="end" font-size="22" font-weight="700" fill="#704f83">8</text>
+<rect x="854" y="662" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="854" y="662" width="16.583" height="26" rx="2" fill="#007663"/>
+<text x="1093" y="683" text-anchor="end" font-size="22" font-weight="700" fill="#007663">2</text>
+<text x="27" y="727" text-anchor="start" font-size="20" font-weight="500" fill="#142d43">Both columns with steps</text>
+<rect x="326" y="706" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="326" y="706" width="16.583" height="26" rx="2" fill="#426998"/>
+<text x="565" y="727" text-anchor="end" font-size="22" font-weight="700" fill="#426998">2</text>
+<rect x="590" y="706" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="590" y="706" width="49.750" height="26" rx="2" fill="#704f83"/>
+<text x="829" y="727" text-anchor="end" font-size="22" font-weight="700" fill="#704f83">6</text>
+<rect x="854" y="706" width="199.000" height="26" rx="2" fill="#eaf0f4"/>
+<rect x="854" y="706" width="16.583" height="26" rx="2" fill="#007663"/>
+<text x="1093" y="727" text-anchor="end" font-size="22" font-weight="700" fill="#007663">2</text>
+<rect x="26" y="758" width="1084.000" height="1" rx="2" fill="#bccfd6"/>
+<text x="27" y="790" text-anchor="start" font-size="19" font-weight="400" fill="#425e73">Each factory appears under both rules. Label and order checks are scored separately.</text>
+</g></svg>

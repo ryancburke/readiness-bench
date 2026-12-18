@@ -12,7 +12,21 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
-## Phase 3F · Knowing when to defer
+## Phase 3F · Local diagnostics on three models
+
+The [2,592-call study](docs/phase3f-live-results.md) tests how a model
+uses an official metric, selects a policy and responds to explicit
+steps. Gemma 12B got 90/96 decisions right when supplied the official
+rates, 65/96 with both candidate columns and 50/96 with eligible totals.
+Qwen 14B selected the lower value on 46/48 single-rate NORMAL cases.
+These results leave the general model substitution question open.
+
+[Results chart](docs/phase3f-live.svg) ·
+[Paired estimates](docs/phase3f-evidence/comparison.json) ·
+[Supplementary comparisons](docs/phase3f-substitution.md) ·
+[Offline replay](docs/phase3f-live-replay.md)
+
+### Phase 3F · Earlier audit of when to defer
 
 The [retrospective audit](docs/phase3f-results.md) separates deciding
 whether to answer from picking the correct line. On the existing
