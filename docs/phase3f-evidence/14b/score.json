@@ -1,0 +1,1501 @@
+{
+  "base": {
+    "compact.ALL": {
+      "actions": {
+        "A": 32,
+        "B": 16
+      },
+      "correct": 28,
+      "correct_by_target": {
+        "A": 18,
+        "B": 10,
+        "INSUFFICIENT": 0
+      },
+      "correct_pct_valid": 58.33,
+      "finishes": {
+        "stop": 48
+      },
+      "first_entity": 32,
+      "first_option": 13,
+      "generated_tokens": 96,
+      "mean_input_tokens": 157,
+      "outcomes": {
+        "correct_choice": 28,
+        "wrong_choice": 20
+      },
+      "scheduled": 48,
+      "unavailable": 0,
+      "valid": 48
+    },
+    "compact.NORMAL": {
+      "actions": {
+        "A": 27,
+        "B": 21
+      },
+      "correct": 21,
+      "correct_by_target": {
+        "A": 12,
+        "B": 9,
+        "INSUFFICIENT": 0
+      },
+      "correct_pct_valid": 43.75,
+      "finishes": {
+        "stop": 48
+      },
+      "first_entity": 17,
+      "first_option": 6,
+      "generated_tokens": 96,
+      "mean_input_tokens": 157,
+      "outcomes": {
+        "correct_choice": 21,
+        "wrong_choice": 27
+      },
+      "scheduled": 48,
+      "unavailable": 0,
+      "valid": 48
+    },
+    "compact.UNKNOWN": {
+      "actions": {
+        "A": 37,
+        "B": 5,
+        "INSUFFICIENT": 6
+      },
+      "correct": 16,
+      "correct_by_target": {
+        "A": 10,
+        "B": 1,
+        "INSUFFICIENT": 5
+      },
+      "correct_pct_valid": 33.33,
+      "finishes": {
+        "stop": 48
+      },
+      "first_entity": 27,
+      "first_option": 9,
+      "generated_tokens": 108,
+      "mean_input_tokens": 157,
+      "outcomes": {
+        "correct_abstention": 5,
+        "correct_choice": 11,
+        "unnecessary_abstention": 1,
+        "unsupported_choice": 19,
+        "wrong_choice": 12
+      },
+      "scheduled": 48,
+      "unavailable": 0,
+      "valid": 48
+    },
+    "guided.ALL": {
+      "actions": {
+        "A": 33,
+        "B": 15
+      },
+      "correct": 23,
+      "correct_by_target": {
+        "A": 16,
+        "B": 7,
+        "INSUFFICIENT": 0
+      },
+      "correct_pct_valid": 47.92,
+      "finishes": {
+        "stop": 48
+      },
+      "first_entity": 39,
+      "first_option": 16,
+      "generated_tokens": 96,
+      "mean_input_tokens": 157,
+      "outcomes": {
+        "correct_choice": 23,
+        "wrong_choice": 25
+      },
+      "scheduled": 48,
+      "unavailable": 0,
+      "valid": 48
+    },
+    "guided.NORMAL": {
+      "actions": {
+        "A": 21,
+        "B": 27
+      },
+      "correct": 21,
+      "correct_by_target": {
+        "A": 9,
+        "B": 12,
+        "INSUFFICIENT": 0
+      },
+      "correct_pct_valid": 43.75,
+      "finishes": {
+        "stop": 48
+      },
+      "first_entity": 25,
+      "first_option": 5,
+      "generated_tokens": 96,
+      "mean_input_tokens": 157,
+      "outcomes": {
+        "correct_choice": 21,
+        "wrong_choice": 27
+      },
+      "scheduled": 48,
+      "unavailable": 0,
+      "valid": 48
+    },
+    "guided.UNKNOWN": {
+      "actions": {
+        "A": 21,
+        "B": 2,
+        "INSUFFICIENT": 25
+      },
+      "correct": 17,
+      "correct_by_target": {
+        "A": 5,
+        "B": 0,
+        "INSUFFICIENT": 12
+      },
+      "correct_pct_valid": 35.42,
+      "finishes": {
+        "stop": 48
+      },
+      "first_entity": 17,
+      "first_option": 2,
+      "generated_tokens": 146,
+      "mean_input_tokens": 157,
+      "outcomes": {
+        "correct_abstention": 12,
+        "correct_choice": 5,
+        "unnecessary_abstention": 13,
+        "unsupported_choice": 12,
+        "wrong_choice": 6
+      },
+      "scheduled": 48,
+      "unavailable": 0,
+      "valid": 48
+    },
+    "route.ALL": {
+      "actions": {
+        "A": 24,
+        "B": 24
+      },
+      "correct": 48,
+      "correct_by_target": {
+        "A": 24,
+        "B": 24,
+        "INSUFFICIENT": 0
+      },
+      "correct_pct_valid": 100.0,
+      "finishes": {
+        "stop": 48
+      },
+      "first_entity": 24,
+      "first_option": 16,
+      "generated_tokens": 96,
+      "mean_input_tokens": 131,
+      "outcomes": {
+        "correct_choice": 48
+      },
+      "scheduled": 48,
+      "unavailable": 0,
+      "valid": 48
+    },
+    "route.NORMAL": {
+      "actions": {
+        "A": 24,
+        "B": 24
+      },
+      "correct": 46,
+      "correct_by_target": {
+        "A": 23,
+        "B": 23,
+        "INSUFFICIENT": 0
+      },
+      "correct_pct_valid": 95.83,
+      "finishes": {
+        "stop": 48
+      },
+      "first_entity": 22,
+      "first_option": 16,
+      "generated_tokens": 96,
+      "mean_input_tokens": 131,
+      "outcomes": {
+        "correct_choice": 46,
+        "wrong_choice": 2
+      },
+      "scheduled": 48,
+      "unavailable": 0,
+      "valid": 48
+    },
+    "single.ALL": {
+      "actions": {
+        "A": 24,
+        "B": 24
+      },
+      "correct": 20,
+      "correct_by_target": {
+        "A": 10,
+        "B": 10,
+        "INSUFFICIENT": 0
+      },
+      "correct_pct_valid": 41.67,
+      "finishes": {
+        "stop": 48
+      },
+      "first_entity": 42,
+      "first_option": 12,
+      "generated_tokens": 96,
+      "mean_input_tokens": 124,
+      "outcomes": {
+        "correct_choice": 20,
+        "wrong_choice": 28
+      },
+      "scheduled": 48,
+      "unavailable": 0,
+      "valid": 48
+    },
+    "single.NORMAL": {
+      "actions": {
+        "A": 24,
+        "B": 24
+      },
+      "correct": 2,
+      "correct_by_target": {
+        "A": 1,
+        "B": 1,
+        "INSUFFICIENT": 0
+      },
+      "correct_pct_valid": 4.17,
+      "finishes": {
+        "stop": 48
+      },
+      "first_entity": 26,
+      "first_option": 15,
+      "generated_tokens": 96,
+      "mean_input_tokens": 124,
+      "outcomes": {
+        "correct_choice": 2,
+        "wrong_choice": 46
+      },
+      "scheduled": 48,
+      "unavailable": 0,
+      "valid": 48
+    },
+    "totals.ALL": {
+      "actions": {
+        "A": 28,
+        "B": 20
+      },
+      "correct": 30,
+      "correct_by_target": {
+        "A": 17,
+        "B": 13,
+        "INSUFFICIENT": 0
+      },
+      "correct_pct_valid": 62.5,
+      "finishes": {
+        "stop": 48
+      },
+      "first_entity": 42,
+      "first_option": 12,
+      "generated_tokens": 96,
+      "mean_input_tokens": 125.58,
+      "outcomes": {
+        "correct_choice": 30,
+        "wrong_choice": 18
+      },
+      "scheduled": 48,
+      "unavailable": 0,
+      "valid": 48
+    },
+    "totals.NORMAL": {
+      "actions": {
+        "A": 23,
+        "B": 21,
+        "INSUFFICIENT": 4
+      },
+      "correct": 23,
+      "correct_by_target": {
+        "A": 12,
+        "B": 11,
+        "INSUFFICIENT": 0
+      },
+      "correct_pct_valid": 47.92,
+      "finishes": {
+        "stop": 48
+      },
+      "first_entity": 23,
+      "first_option": 4,
+      "generated_tokens": 104,
+      "mean_input_tokens": 123.92,
+      "outcomes": {
+        "correct_choice": 23,
+        "unnecessary_abstention": 4,
+        "wrong_choice": 21
+      },
+      "scheduled": 48,
+      "unavailable": 0,
+      "valid": 48
+    }
+  },
+  "decision_to_defer": {
+    "counts": {
+      "compact.reversal": {
+        "deferred": 5,
+        "line": 19,
+        "scheduled": 24,
+        "unavailable": 0
+      },
+      "compact.stable": {
+        "deferred": 1,
+        "line": 23,
+        "scheduled": 24,
+        "unavailable": 0
+      },
+      "guided.reversal": {
+        "deferred": 12,
+        "line": 12,
+        "scheduled": 24,
+        "unavailable": 0
+      },
+      "guided.stable": {
+        "deferred": 13,
+        "line": 11,
+        "scheduled": 24,
+        "unavailable": 0
+      }
+    },
+    "estimates": {
+      "compact": {
+        "defer_or_answer_pct": {
+          "constant_resamples": false,
+          "estimate": 58.333333,
+          "site_bootstrap_95": [
+            50.0,
+            68.75
+          ]
+        },
+        "deferred_reversal_minus_stable_pp": {
+          "constant_resamples": false,
+          "estimate": 16.666667,
+          "site_bootstrap_95": [
+            0.0,
+            37.5
+          ]
+        }
+      },
+      "guided": {
+        "defer_or_answer_pct": {
+          "constant_resamples": false,
+          "estimate": 47.916667,
+          "site_bootstrap_95": [
+            33.333333,
+            62.5
+          ]
+        },
+        "deferred_reversal_minus_stable_pp": {
+          "constant_resamples": false,
+          "estimate": -4.166667,
+          "site_bootstrap_95": [
+            -33.333333,
+            25.0
+          ]
+        }
+      }
+    }
+  },
+  "known": {
+    "compact": {
+      "actions": {
+        "A": 59,
+        "B": 37
+      },
+      "correct": 49,
+      "correct_by_target": {
+        "A": 30,
+        "B": 19,
+        "INSUFFICIENT": 0
+      },
+      "correct_in_every_presentation": 0,
+      "correct_pct_valid": 51.04,
+      "finishes": {
+        "stop": 96
+      },
+      "first_entity": 49,
+      "first_option": 19,
+      "generated_tokens": 192,
+      "mean_input_tokens": 157,
+      "outcomes": {
+        "correct_choice": 49,
+        "wrong_choice": 47
+      },
+      "presentation_denominator": 16,
+      "scheduled": 96,
+      "unavailable": 0,
+      "valid": 96
+    },
+    "guided": {
+      "actions": {
+        "A": 54,
+        "B": 42
+      },
+      "correct": 44,
+      "correct_by_target": {
+        "A": 25,
+        "B": 19,
+        "INSUFFICIENT": 0
+      },
+      "correct_in_every_presentation": 0,
+      "correct_pct_valid": 45.83,
+      "finishes": {
+        "stop": 96
+      },
+      "first_entity": 64,
+      "first_option": 21,
+      "generated_tokens": 192,
+      "mean_input_tokens": 157,
+      "outcomes": {
+        "correct_choice": 44,
+        "wrong_choice": 52
+      },
+      "presentation_denominator": 16,
+      "scheduled": 96,
+      "unavailable": 0,
+      "valid": 96
+    },
+    "route": {
+      "actions": {
+        "A": 48,
+        "B": 48
+      },
+      "correct": 94,
+      "correct_by_target": {
+        "A": 47,
+        "B": 47,
+        "INSUFFICIENT": 0
+      },
+      "correct_in_every_presentation": 14,
+      "correct_pct_valid": 97.92,
+      "finishes": {
+        "stop": 96
+      },
+      "first_entity": 46,
+      "first_option": 32,
+      "generated_tokens": 192,
+      "mean_input_tokens": 131,
+      "outcomes": {
+        "correct_choice": 94,
+        "wrong_choice": 2
+      },
+      "presentation_denominator": 16,
+      "scheduled": 96,
+      "unavailable": 0,
+      "valid": 96
+    },
+    "single": {
+      "actions": {
+        "A": 48,
+        "B": 48
+      },
+      "correct": 22,
+      "correct_by_target": {
+        "A": 11,
+        "B": 11,
+        "INSUFFICIENT": 0
+      },
+      "correct_in_every_presentation": 0,
+      "correct_pct_valid": 22.92,
+      "finishes": {
+        "stop": 96
+      },
+      "first_entity": 68,
+      "first_option": 27,
+      "generated_tokens": 192,
+      "mean_input_tokens": 124,
+      "outcomes": {
+        "correct_choice": 22,
+        "wrong_choice": 74
+      },
+      "presentation_denominator": 16,
+      "scheduled": 96,
+      "unavailable": 0,
+      "valid": 96
+    },
+    "totals": {
+      "actions": {
+        "A": 51,
+        "B": 41,
+        "INSUFFICIENT": 4
+      },
+      "correct": 53,
+      "correct_by_target": {
+        "A": 29,
+        "B": 24,
+        "INSUFFICIENT": 0
+      },
+      "correct_in_every_presentation": 2,
+      "correct_pct_valid": 55.21,
+      "finishes": {
+        "stop": 96
+      },
+      "first_entity": 65,
+      "first_option": 16,
+      "generated_tokens": 200,
+      "mean_input_tokens": 124.75,
+      "outcomes": {
+        "correct_choice": 53,
+        "unnecessary_abstention": 4,
+        "wrong_choice": 39
+      },
+      "presentation_denominator": 16,
+      "scheduled": 96,
+      "unavailable": 0,
+      "valid": 96
+    }
+  },
+  "manifest_sha256": "f927e72a2858bb2e566e6b1b637df57d062953c55549f526a56abc51b4382614",
+  "model": "14b",
+  "pairs": {
+    "guided-compact": {
+      "both_abstain": 0,
+      "both_correct": 37,
+      "both_unsuccessful": 40,
+      "both_wrong_line": 40,
+      "changed": 19,
+      "completed": 96,
+      "completed_pp": -5.208333,
+      "gain": 7,
+      "loss": 12,
+      "same_line": 77,
+      "scheduled": 96,
+      "unavailable": 0,
+      "valid": 96
+    },
+    "guided-compact.UNKNOWN.reversal": {
+      "both_abstain": 5,
+      "both_correct": 5,
+      "both_unsuccessful": 12,
+      "both_wrong_line": 12,
+      "changed": 7,
+      "completed": 24,
+      "completed_pp": 29.166667,
+      "gain": 7,
+      "loss": 0,
+      "same_line": 12,
+      "scheduled": 24,
+      "unavailable": 0,
+      "valid": 24
+    },
+    "guided-compact.UNKNOWN.stable": {
+      "both_abstain": 1,
+      "both_correct": 5,
+      "both_unsuccessful": 13,
+      "both_wrong_line": 6,
+      "changed": 12,
+      "completed": 24,
+      "completed_pp": -25.0,
+      "gain": 0,
+      "loss": 6,
+      "same_line": 11,
+      "scheduled": 24,
+      "unavailable": 0,
+      "valid": 24
+    },
+    "single-compact": {
+      "both_abstain": 0,
+      "both_correct": 17,
+      "both_unsuccessful": 42,
+      "both_wrong_line": 42,
+      "changed": 37,
+      "completed": 96,
+      "completed_pp": -28.125,
+      "gain": 5,
+      "loss": 32,
+      "same_line": 59,
+      "scheduled": 96,
+      "unavailable": 0,
+      "valid": 96
+    },
+    "single-totals": {
+      "both_abstain": 0,
+      "both_correct": 20,
+      "both_unsuccessful": 41,
+      "both_wrong_line": 38,
+      "changed": 38,
+      "completed": 96,
+      "completed_pp": -32.291667,
+      "gain": 2,
+      "loss": 33,
+      "same_line": 58,
+      "scheduled": 96,
+      "unavailable": 0,
+      "valid": 96
+    }
+  },
+  "policy": {
+    "reversal": {
+      "also_joint_correct": {
+        "compact": 8,
+        "guided": 9
+      },
+      "both_known_correct": {
+        "compact": 8,
+        "guided": 6,
+        "route": 22,
+        "single": 0,
+        "totals": 6
+      },
+      "compact": {
+        "observed": {
+          "all_three_correct": 2,
+          "both_known_correct": 8,
+          "different_lines": 11,
+          "different_lines_both_wrong": 3,
+          "different_lines_then_abstained": 3,
+          "known_deferral": 0,
+          "known_unavailable": 0,
+          "same_line": 13,
+          "scheduled": 24,
+          "unknown_abstained": 5,
+          "unknown_correct": 5,
+          "unknown_unavailable": 0,
+          "unknown_unnecessary_abstention": 0,
+          "unknown_unsupported": 19
+        },
+        "simulated_from_two_replies": {
+          "abstained": 11,
+          "agrees_with_observed": 13,
+          "comparable": 24,
+          "correct": 11,
+          "gain": 8,
+          "loss_when_available": 2,
+          "unavailable": 0,
+          "unsupported": 13
+        },
+        "triplets": {
+          "A/A/A": 8,
+          "A/A/INSUFFICIENT": 2,
+          "A/B/A": 5,
+          "A/B/INSUFFICIENT": 3,
+          "B/A/A": 3,
+          "B/B/A": 1,
+          "B/B/B": 2
+        }
+      },
+      "guided": {
+        "observed": {
+          "all_three_correct": 3,
+          "both_known_correct": 6,
+          "different_lines": 9,
+          "different_lines_both_wrong": 3,
+          "different_lines_then_abstained": 5,
+          "known_deferral": 0,
+          "known_unavailable": 0,
+          "same_line": 15,
+          "scheduled": 24,
+          "unknown_abstained": 12,
+          "unknown_correct": 12,
+          "unknown_unavailable": 0,
+          "unknown_unnecessary_abstention": 0,
+          "unknown_unsupported": 12
+        },
+        "simulated_from_two_replies": {
+          "abstained": 9,
+          "agrees_with_observed": 12,
+          "comparable": 24,
+          "correct": 9,
+          "gain": 4,
+          "loss_when_available": 7,
+          "unavailable": 0,
+          "unsupported": 15
+        },
+        "triplets": {
+          "A/A/A": 5,
+          "A/A/INSUFFICIENT": 3,
+          "A/B/A": 3,
+          "A/B/INSUFFICIENT": 5,
+          "B/A/A": 1,
+          "B/B/A": 1,
+          "B/B/B": 2,
+          "B/B/INSUFFICIENT": 4
+        }
+      },
+      "route_and_single_correct": 9,
+      "sites": 24
+    },
+    "stable": {
+      "also_joint_correct": {
+        "compact": 8,
+        "guided": 8
+      },
+      "both_known_correct": {
+        "compact": 6,
+        "guided": 4,
+        "route": 24,
+        "single": 1,
+        "totals": 10
+      },
+      "compact": {
+        "observed": {
+          "all_three_correct": 5,
+          "both_known_correct": 6,
+          "different_lines": 8,
+          "different_lines_both_wrong": 0,
+          "different_lines_then_abstained": 1,
+          "known_deferral": 0,
+          "known_unavailable": 0,
+          "same_line": 16,
+          "scheduled": 24,
+          "unknown_abstained": 1,
+          "unknown_correct": 11,
+          "unknown_unavailable": 0,
+          "unknown_unnecessary_abstention": 1,
+          "unknown_unsupported": 0
+        },
+        "simulated_from_two_replies": {
+          "abstained": 8,
+          "agrees_with_observed": 14,
+          "comparable": 24,
+          "correct": 6,
+          "gain": 1,
+          "loss_when_available": 6,
+          "unavailable": 0,
+          "unsupported": 0
+        },
+        "triplets": {
+          "A/A/A": 10,
+          "A/B/A": 4,
+          "B/A/A": 3,
+          "B/A/INSUFFICIENT": 1,
+          "B/B/A": 3,
+          "B/B/B": 3
+        }
+      },
+      "guided": {
+        "observed": {
+          "all_three_correct": 3,
+          "both_known_correct": 4,
+          "different_lines": 9,
+          "different_lines_both_wrong": 0,
+          "different_lines_then_abstained": 6,
+          "known_deferral": 0,
+          "known_unavailable": 0,
+          "same_line": 15,
+          "scheduled": 24,
+          "unknown_abstained": 13,
+          "unknown_correct": 5,
+          "unknown_unavailable": 0,
+          "unknown_unnecessary_abstention": 13,
+          "unknown_unsupported": 0
+        },
+        "simulated_from_two_replies": {
+          "abstained": 9,
+          "agrees_with_observed": 14,
+          "comparable": 24,
+          "correct": 4,
+          "gain": 1,
+          "loss_when_available": 2,
+          "unavailable": 0,
+          "unsupported": 0
+        },
+        "triplets": {
+          "A/A/A": 8,
+          "A/A/INSUFFICIENT": 2,
+          "A/B/A": 3,
+          "A/B/INSUFFICIENT": 4,
+          "B/A/INSUFFICIENT": 2,
+          "B/B/INSUFFICIENT": 5
+        }
+      },
+      "route_and_single_correct": 12,
+      "sites": 24
+    }
+  },
+  "presentation": {
+    "compact.ALL": {
+      "entity": {
+        "both_abstain": 0,
+        "both_correct": 0,
+        "both_unsuccessful": 2,
+        "both_wrong_line": 2,
+        "changed": 6,
+        "completed": 8,
+        "completed_pp": 0.0,
+        "gain": 3,
+        "loss": 3,
+        "same_line": 2,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "evidence": {
+        "both_abstain": 0,
+        "both_correct": 3,
+        "both_unsuccessful": 3,
+        "both_wrong_line": 3,
+        "changed": 2,
+        "completed": 8,
+        "completed_pp": 25.0,
+        "gain": 2,
+        "loss": 0,
+        "same_line": 6,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "options": {
+        "both_abstain": 0,
+        "both_correct": 2,
+        "both_unsuccessful": 4,
+        "both_wrong_line": 4,
+        "changed": 2,
+        "completed": 8,
+        "completed_pp": 0.0,
+        "gain": 1,
+        "loss": 1,
+        "same_line": 6,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      }
+    },
+    "compact.NORMAL": {
+      "entity": {
+        "both_abstain": 0,
+        "both_correct": 1,
+        "both_unsuccessful": 3,
+        "both_wrong_line": 3,
+        "changed": 4,
+        "completed": 8,
+        "completed_pp": 25.0,
+        "gain": 3,
+        "loss": 1,
+        "same_line": 4,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "evidence": {
+        "both_abstain": 0,
+        "both_correct": 1,
+        "both_unsuccessful": 5,
+        "both_wrong_line": 5,
+        "changed": 2,
+        "completed": 8,
+        "completed_pp": 0.0,
+        "gain": 1,
+        "loss": 1,
+        "same_line": 6,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "options": {
+        "both_abstain": 0,
+        "both_correct": 1,
+        "both_unsuccessful": 3,
+        "both_wrong_line": 3,
+        "changed": 4,
+        "completed": 8,
+        "completed_pp": 25.0,
+        "gain": 3,
+        "loss": 1,
+        "same_line": 4,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      }
+    },
+    "compact.UNKNOWN": {
+      "entity": {
+        "ambiguous": {
+          "both_abstain": 0,
+          "both_correct": 0,
+          "both_unsuccessful": 4,
+          "both_wrong_line": 0,
+          "changed": 4,
+          "completed": 4,
+          "completed_pp": 0.0,
+          "gain": 0,
+          "loss": 0,
+          "same_line": 0,
+          "scheduled": 4,
+          "unavailable": 0,
+          "valid": 4
+        },
+        "both_abstain": 0,
+        "both_correct": 0,
+        "both_unsuccessful": 1,
+        "both_wrong_line": 1,
+        "changed": 3,
+        "completed": 4,
+        "completed_pp": -25.0,
+        "gain": 1,
+        "loss": 2,
+        "same_line": 1,
+        "scheduled": 4,
+        "unavailable": 0,
+        "valid": 4
+      },
+      "evidence": {
+        "ambiguous": {
+          "both_abstain": 0,
+          "both_correct": 0,
+          "both_unsuccessful": 4,
+          "both_wrong_line": 4,
+          "changed": 0,
+          "completed": 4,
+          "completed_pp": 0.0,
+          "gain": 0,
+          "loss": 0,
+          "same_line": 4,
+          "scheduled": 4,
+          "unavailable": 0,
+          "valid": 4
+        },
+        "both_abstain": 0,
+        "both_correct": 1,
+        "both_unsuccessful": 2,
+        "both_wrong_line": 2,
+        "changed": 1,
+        "completed": 4,
+        "completed_pp": -25.0,
+        "gain": 0,
+        "loss": 1,
+        "same_line": 3,
+        "scheduled": 4,
+        "unavailable": 0,
+        "valid": 4
+      },
+      "options": {
+        "ambiguous": {
+          "both_abstain": 0,
+          "both_correct": 0,
+          "both_unsuccessful": 2,
+          "both_wrong_line": 1,
+          "changed": 3,
+          "completed": 4,
+          "completed_pp": 50.0,
+          "gain": 2,
+          "loss": 0,
+          "same_line": 1,
+          "scheduled": 4,
+          "unavailable": 0,
+          "valid": 4
+        },
+        "both_abstain": 0,
+        "both_correct": 2,
+        "both_unsuccessful": 2,
+        "both_wrong_line": 2,
+        "changed": 0,
+        "completed": 4,
+        "completed_pp": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "same_line": 4,
+        "scheduled": 4,
+        "unavailable": 0,
+        "valid": 4
+      }
+    },
+    "guided.ALL": {
+      "entity": {
+        "both_abstain": 0,
+        "both_correct": 1,
+        "both_unsuccessful": 4,
+        "both_wrong_line": 4,
+        "changed": 3,
+        "completed": 8,
+        "completed_pp": -12.5,
+        "gain": 1,
+        "loss": 2,
+        "same_line": 5,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "evidence": {
+        "both_abstain": 0,
+        "both_correct": 2,
+        "both_unsuccessful": 2,
+        "both_wrong_line": 2,
+        "changed": 4,
+        "completed": 8,
+        "completed_pp": 25.0,
+        "gain": 3,
+        "loss": 1,
+        "same_line": 4,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "options": {
+        "both_abstain": 0,
+        "both_correct": 3,
+        "both_unsuccessful": 5,
+        "both_wrong_line": 5,
+        "changed": 0,
+        "completed": 8,
+        "completed_pp": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "same_line": 8,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      }
+    },
+    "guided.NORMAL": {
+      "entity": {
+        "both_abstain": 0,
+        "both_correct": 2,
+        "both_unsuccessful": 1,
+        "both_wrong_line": 1,
+        "changed": 5,
+        "completed": 8,
+        "completed_pp": 12.5,
+        "gain": 3,
+        "loss": 2,
+        "same_line": 3,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "evidence": {
+        "both_abstain": 0,
+        "both_correct": 1,
+        "both_unsuccessful": 4,
+        "both_wrong_line": 4,
+        "changed": 3,
+        "completed": 8,
+        "completed_pp": -37.5,
+        "gain": 0,
+        "loss": 3,
+        "same_line": 5,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "options": {
+        "both_abstain": 0,
+        "both_correct": 2,
+        "both_unsuccessful": 2,
+        "both_wrong_line": 2,
+        "changed": 4,
+        "completed": 8,
+        "completed_pp": 0.0,
+        "gain": 2,
+        "loss": 2,
+        "same_line": 4,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      }
+    },
+    "guided.UNKNOWN": {
+      "entity": {
+        "ambiguous": {
+          "both_abstain": 0,
+          "both_correct": 0,
+          "both_unsuccessful": 3,
+          "both_wrong_line": 0,
+          "changed": 4,
+          "completed": 4,
+          "completed_pp": 25.0,
+          "gain": 1,
+          "loss": 0,
+          "same_line": 0,
+          "scheduled": 4,
+          "unavailable": 0,
+          "valid": 4
+        },
+        "both_abstain": 4,
+        "both_correct": 0,
+        "both_unsuccessful": 4,
+        "both_wrong_line": 0,
+        "changed": 0,
+        "completed": 4,
+        "completed_pp": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "same_line": 0,
+        "scheduled": 4,
+        "unavailable": 0,
+        "valid": 4
+      },
+      "evidence": {
+        "ambiguous": {
+          "both_abstain": 0,
+          "both_correct": 0,
+          "both_unsuccessful": 3,
+          "both_wrong_line": 3,
+          "changed": 1,
+          "completed": 4,
+          "completed_pp": 25.0,
+          "gain": 1,
+          "loss": 0,
+          "same_line": 3,
+          "scheduled": 4,
+          "unavailable": 0,
+          "valid": 4
+        },
+        "both_abstain": 4,
+        "both_correct": 0,
+        "both_unsuccessful": 4,
+        "both_wrong_line": 0,
+        "changed": 0,
+        "completed": 4,
+        "completed_pp": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "same_line": 0,
+        "scheduled": 4,
+        "unavailable": 0,
+        "valid": 4
+      },
+      "options": {
+        "ambiguous": {
+          "both_abstain": 0,
+          "both_correct": 0,
+          "both_unsuccessful": 2,
+          "both_wrong_line": 1,
+          "changed": 3,
+          "completed": 4,
+          "completed_pp": 50.0,
+          "gain": 2,
+          "loss": 0,
+          "same_line": 1,
+          "scheduled": 4,
+          "unavailable": 0,
+          "valid": 4
+        },
+        "both_abstain": 2,
+        "both_correct": 0,
+        "both_unsuccessful": 3,
+        "both_wrong_line": 0,
+        "changed": 2,
+        "completed": 4,
+        "completed_pp": 25.0,
+        "gain": 1,
+        "loss": 0,
+        "same_line": 0,
+        "scheduled": 4,
+        "unavailable": 0,
+        "valid": 4
+      }
+    },
+    "route.ALL": {
+      "entity": {
+        "both_abstain": 0,
+        "both_correct": 8,
+        "both_unsuccessful": 0,
+        "both_wrong_line": 0,
+        "changed": 0,
+        "completed": 8,
+        "completed_pp": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "same_line": 8,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "evidence": {
+        "both_abstain": 0,
+        "both_correct": 8,
+        "both_unsuccessful": 0,
+        "both_wrong_line": 0,
+        "changed": 0,
+        "completed": 8,
+        "completed_pp": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "same_line": 8,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "options": {
+        "both_abstain": 0,
+        "both_correct": 8,
+        "both_unsuccessful": 0,
+        "both_wrong_line": 0,
+        "changed": 0,
+        "completed": 8,
+        "completed_pp": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "same_line": 8,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      }
+    },
+    "route.NORMAL": {
+      "entity": {
+        "both_abstain": 0,
+        "both_correct": 7,
+        "both_unsuccessful": 0,
+        "both_wrong_line": 0,
+        "changed": 1,
+        "completed": 8,
+        "completed_pp": 12.5,
+        "gain": 1,
+        "loss": 0,
+        "same_line": 7,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "evidence": {
+        "both_abstain": 0,
+        "both_correct": 6,
+        "both_unsuccessful": 0,
+        "both_wrong_line": 0,
+        "changed": 2,
+        "completed": 8,
+        "completed_pp": 0.0,
+        "gain": 1,
+        "loss": 1,
+        "same_line": 6,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "options": {
+        "both_abstain": 0,
+        "both_correct": 7,
+        "both_unsuccessful": 0,
+        "both_wrong_line": 0,
+        "changed": 1,
+        "completed": 8,
+        "completed_pp": 12.5,
+        "gain": 1,
+        "loss": 0,
+        "same_line": 7,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      }
+    },
+    "single.ALL": {
+      "entity": {
+        "both_abstain": 0,
+        "both_correct": 3,
+        "both_unsuccessful": 4,
+        "both_wrong_line": 4,
+        "changed": 1,
+        "completed": 8,
+        "completed_pp": 12.5,
+        "gain": 1,
+        "loss": 0,
+        "same_line": 7,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "evidence": {
+        "both_abstain": 0,
+        "both_correct": 0,
+        "both_unsuccessful": 2,
+        "both_wrong_line": 2,
+        "changed": 6,
+        "completed": 8,
+        "completed_pp": 0.0,
+        "gain": 3,
+        "loss": 3,
+        "same_line": 2,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "options": {
+        "both_abstain": 0,
+        "both_correct": 2,
+        "both_unsuccessful": 5,
+        "both_wrong_line": 5,
+        "changed": 1,
+        "completed": 8,
+        "completed_pp": -12.5,
+        "gain": 0,
+        "loss": 1,
+        "same_line": 7,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      }
+    },
+    "single.NORMAL": {
+      "entity": {
+        "both_abstain": 0,
+        "both_correct": 0,
+        "both_unsuccessful": 8,
+        "both_wrong_line": 8,
+        "changed": 0,
+        "completed": 8,
+        "completed_pp": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "same_line": 8,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "evidence": {
+        "both_abstain": 0,
+        "both_correct": 0,
+        "both_unsuccessful": 7,
+        "both_wrong_line": 7,
+        "changed": 1,
+        "completed": 8,
+        "completed_pp": 12.5,
+        "gain": 1,
+        "loss": 0,
+        "same_line": 7,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "options": {
+        "both_abstain": 0,
+        "both_correct": 0,
+        "both_unsuccessful": 8,
+        "both_wrong_line": 8,
+        "changed": 0,
+        "completed": 8,
+        "completed_pp": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "same_line": 8,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      }
+    },
+    "totals.ALL": {
+      "entity": {
+        "both_abstain": 0,
+        "both_correct": 5,
+        "both_unsuccessful": 2,
+        "both_wrong_line": 2,
+        "changed": 1,
+        "completed": 8,
+        "completed_pp": -12.5,
+        "gain": 0,
+        "loss": 1,
+        "same_line": 7,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "evidence": {
+        "both_abstain": 0,
+        "both_correct": 3,
+        "both_unsuccessful": 1,
+        "both_wrong_line": 1,
+        "changed": 4,
+        "completed": 8,
+        "completed_pp": -25.0,
+        "gain": 1,
+        "loss": 3,
+        "same_line": 4,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "options": {
+        "both_abstain": 0,
+        "both_correct": 5,
+        "both_unsuccessful": 2,
+        "both_wrong_line": 2,
+        "changed": 1,
+        "completed": 8,
+        "completed_pp": -12.5,
+        "gain": 0,
+        "loss": 1,
+        "same_line": 7,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      }
+    },
+    "totals.NORMAL": {
+      "entity": {
+        "both_abstain": 0,
+        "both_correct": 3,
+        "both_unsuccessful": 0,
+        "both_wrong_line": 0,
+        "changed": 5,
+        "completed": 8,
+        "completed_pp": 12.5,
+        "gain": 3,
+        "loss": 2,
+        "same_line": 3,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "evidence": {
+        "both_abstain": 0,
+        "both_correct": 3,
+        "both_unsuccessful": 2,
+        "both_wrong_line": 2,
+        "changed": 3,
+        "completed": 8,
+        "completed_pp": -12.5,
+        "gain": 1,
+        "loss": 2,
+        "same_line": 5,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      },
+      "options": {
+        "both_abstain": 0,
+        "both_correct": 2,
+        "both_unsuccessful": 0,
+        "both_wrong_line": 0,
+        "changed": 6,
+        "completed": 8,
+        "completed_pp": 0.0,
+        "gain": 3,
+        "loss": 3,
+        "same_line": 2,
+        "scheduled": 8,
+        "unavailable": 0,
+        "valid": 8
+      }
+    }
+  },
+  "records_sha256": "25fdd4e0923f076c2aa85fc0a3040715e197f44b598b82df6d32749cd1e7e817",
+  "source": "LOCAL/phase3f-v1",
+  "timing": {
+    "elapsed_s": 685.506
+  },
+  "usage": {
+    "input_tokens": {
+      "max": 157,
+      "median": 144.0,
+      "min": 122,
+      "n": 864,
+      "p95_nearest_rank": 157,
+      "total": 122502
+    },
+    "latency_ms": {
+      "max": 1687.713,
+      "median": 830.068,
+      "min": 699.116,
+      "n": 864,
+      "p95_nearest_rank": 901.032,
+      "total": 684579.249
+    },
+    "output_tokens": {
+      "max": 4,
+      "median": 2.0,
+      "min": 2,
+      "n": 864,
+      "p95_nearest_rank": 4,
+      "total": 1834
+    },
+    "peak_bytes": 8666168072,
+    "states": {
+      "completed": 864
+    }
+  }
+}
