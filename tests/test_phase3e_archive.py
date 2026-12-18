@@ -101,6 +101,34 @@ class GemmaArchives(unittest.TestCase):
             rates = sum(other[f"named.rates.{r}"]["correct"] for r in ("ALL", "NORMAL"))
             self.assertEqual(cols["substitution"]["estimate"], round(100 * (raw - rates) / 96, 6))
 
+    def test_where_the_gains_came_from(self):
+        keys = map(json.loads, (self.root / "private/key.jsonl").read_bytes().splitlines())
+        replies = map(json.loads, (GEMMA / "panel/responses.jsonl").read_bytes().splitlines())
+        outcomes = {}
+        for key, row in zip(keys, replies, strict=True):
+            if key["variant"] != "base" or key["rule"] == "UNKNOWN":
+                continue
+            action = row["raw"]["response"]["text"].strip(" \t\r\n")
+            self.assertIn(action, ("A", "B", "INSUFFICIENT"))
+            state = "correct" if action == key["expected"] else "defer" if action == "INSUFFICIENT" else "wrong"
+            outcomes[key["site"], key["rule"], key["schema"], key["compute"]] = state
+        self.assertEqual(len(outcomes), 576)
+        rates = Counter((state, outcomes[i, rule, sc, "rates"])
+                        for (i, rule, sc, c), state in outcomes.items() if c == "raw")
+        self.assertEqual(rates, {("correct", "correct"): 71, ("correct", "wrong"): 14,
+                                 ("wrong", "correct"): 21, ("wrong", "wrong"): 43,
+                                 ("defer", "correct"): 25, ("defer", "wrong"): 18})
+        named = Counter((state, outcomes[i, rule, "named", c])
+                        for (i, rule, sc, c), state in outcomes.items() if sc == "coded")
+        self.assertEqual(named["defer", "correct"], 30)
+        self.assertEqual(named["defer", "wrong"], 22)
+        self.assertEqual(named["wrong", "correct"] - named["correct", "wrong"], 6)
+        score = load(GEMMA / "panel/score.json")
+        worlds = [w["reversal"] for w in score["worlds"].values()]
+        self.assertEqual(sum(w["both_known_correct"] for w in worlds), 7)
+        self.assertEqual(sum(w["all_three_correct"] for w in worlds), 1)
+        self.assertEqual(sum(w["unknown"]["outcomes"]["unsupported_choice"] for w in worlds), 99)
+
     def test_reject_modified_recording(self):
         with TemporaryDirectory() as temp:
             path = shutil.copytree(GEMMA / "interface", Path(temp) / "archive")

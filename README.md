@@ -12,6 +12,20 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 3E · Gemma on the frozen Phase 3D panel
+
+The [local Gemma 3 12B study](docs/phase3e-results.md) compares a third
+configuration with both preserved Qwen runs. With the local rule supplied,
+Gemma got 37/96 decisions right on coded raw data and 62/96 with named
+columns, resolved lines and calculated rates. Prepared Qwen 4B got 57/96.
+When the rule was missing and could change the winner, all three models
+made unsupported choices on 48/48 presentations with rates. The study
+shows why the cost of errors and deferrals matters to the investment question.
+
+[Frozen plan](docs/phase3e-plan.md) · [Outcomes chart](docs/phase3e-outcomes.svg)
+· [Paired comparisons](docs/phase3e-evidence/comparison.json)
+· [Offline replay](docs/phase3e-operations.md)
+
 ## Phase 3D · One decision across three readiness factors
 
 The [fixed-question study](docs/phase3d-results.md) crosses header
