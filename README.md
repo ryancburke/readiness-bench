@@ -12,6 +12,21 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 3C · Component diagnostics
+
+The [two-model results](docs/phase3c-results.md) cover 24 fresh synthetic
+factories. Both models scored 13/24 on dated lookups. Providing the
+assignment for the requested day raised 4B to 22/24 and 14B to 24/24.
+Both scored 11/24 on the complete typed task. See the [task chart](docs/phase3c-diagnostics.svg),
+[frozen design](docs/phase3c-plan.md), [paired estimates](docs/phase3c-evidence/comparison.json)
+and [replay guide](docs/phase3c-operations.md). The following commands
+replay both recorded configurations offline using a new output directory.
+
+```sh
+python3 -m readiness_bench.phase3c create runs/review-3c
+python3 -m readiness_bench.phase3c compare runs/review-3c docs/phase3c-evidence
+```
+
 ## Phase 3B · Counterbalanced study
 
 The [paired local results](docs/phase3b-comparison-results.md) compare
