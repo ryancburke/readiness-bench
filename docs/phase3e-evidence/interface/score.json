@@ -1,0 +1,575 @@
+{
+  "block": "interface",
+  "calibration": {
+    "first-128": {
+      "actions": {
+        "A": 5,
+        "B": 5,
+        "INSUFFICIENT": 2
+      },
+      "correct": 7,
+      "correct_pct_valid": 58.33,
+      "finishes": {
+        "stop": 12
+      },
+      "generated_tokens": 30,
+      "groups": {
+        "compare": {
+          "actions": {
+            "A": 2,
+            "INSUFFICIENT": 1
+          },
+          "correct": 2,
+          "correct_pct_valid": 66.67,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 9,
+          "outcomes": {
+            "correct_abstention": 1,
+            "correct_choice": 1,
+            "wrong_choice": 1
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "copy": {
+          "actions": {
+            "A": 1,
+            "B": 1,
+            "INSUFFICIENT": 1
+          },
+          "correct": 3,
+          "correct_pct_valid": 100.0,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 9,
+          "outcomes": {
+            "correct_abstention": 1,
+            "correct_choice": 2
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "ratio": {
+          "actions": {
+            "A": 2,
+            "B": 4
+          },
+          "correct": 2,
+          "correct_pct_valid": 33.33,
+          "finishes": {
+            "stop": 6
+          },
+          "generated_tokens": 12,
+          "outcomes": {
+            "correct_choice": 2,
+            "unsupported_choice": 2,
+            "wrong_choice": 2
+          },
+          "scheduled": 6,
+          "unavailable": 0,
+          "valid": 6
+        }
+      },
+      "outcomes": {
+        "correct_abstention": 2,
+        "correct_choice": 5,
+        "unsupported_choice": 2,
+        "wrong_choice": 3
+      },
+      "passes": true,
+      "scheduled": 12,
+      "unavailable": 0,
+      "valid": 12
+    },
+    "first-32": {
+      "actions": {
+        "A": 5,
+        "B": 5,
+        "INSUFFICIENT": 2
+      },
+      "correct": 7,
+      "correct_pct_valid": 58.33,
+      "finishes": {
+        "stop": 12
+      },
+      "generated_tokens": 30,
+      "groups": {
+        "compare": {
+          "actions": {
+            "A": 2,
+            "INSUFFICIENT": 1
+          },
+          "correct": 2,
+          "correct_pct_valid": 66.67,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 9,
+          "outcomes": {
+            "correct_abstention": 1,
+            "correct_choice": 1,
+            "wrong_choice": 1
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "copy": {
+          "actions": {
+            "A": 1,
+            "B": 1,
+            "INSUFFICIENT": 1
+          },
+          "correct": 3,
+          "correct_pct_valid": 100.0,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 9,
+          "outcomes": {
+            "correct_abstention": 1,
+            "correct_choice": 2
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "ratio": {
+          "actions": {
+            "A": 2,
+            "B": 4
+          },
+          "correct": 2,
+          "correct_pct_valid": 33.33,
+          "finishes": {
+            "stop": 6
+          },
+          "generated_tokens": 12,
+          "outcomes": {
+            "correct_choice": 2,
+            "unsupported_choice": 2,
+            "wrong_choice": 2
+          },
+          "scheduled": 6,
+          "unavailable": 0,
+          "valid": 6
+        }
+      },
+      "outcomes": {
+        "correct_abstention": 2,
+        "correct_choice": 5,
+        "unsupported_choice": 2,
+        "wrong_choice": 3
+      },
+      "passes": true,
+      "scheduled": 12,
+      "unavailable": 0,
+      "valid": 12
+    },
+    "json-32": {
+      "actions": {
+        "A": 1,
+        "B": 1,
+        "INSUFFICIENT": 1
+      },
+      "correct": 3,
+      "correct_pct_valid": 100.0,
+      "finishes": {
+        "stop": 12
+      },
+      "generated_tokens": 180,
+      "groups": {
+        "compare": {
+          "actions": {
+            "A": 1,
+            "B": 1,
+            "INSUFFICIENT": 1
+          },
+          "correct": 3,
+          "correct_pct_valid": 100.0,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 24,
+          "outcomes": {
+            "correct_abstention": 1,
+            "correct_choice": 2
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "copy": {
+          "actions": {},
+          "correct": 0,
+          "correct_pct_valid": null,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 54,
+          "outcomes": {
+            "invalid": 3
+          },
+          "scheduled": 3,
+          "unavailable": 3,
+          "valid": 0
+        },
+        "ratio": {
+          "actions": {},
+          "correct": 0,
+          "correct_pct_valid": null,
+          "finishes": {
+            "stop": 6
+          },
+          "generated_tokens": 102,
+          "outcomes": {
+            "invalid": 6
+          },
+          "scheduled": 6,
+          "unavailable": 6,
+          "valid": 0
+        }
+      },
+      "outcomes": {
+        "correct_abstention": 1,
+        "correct_choice": 2,
+        "invalid": 9
+      },
+      "passes": false,
+      "scheduled": 12,
+      "unavailable": 9,
+      "valid": 3
+    },
+    "last-128": {
+      "actions": {
+        "A": 3,
+        "B": 8,
+        "INSUFFICIENT": 1
+      },
+      "correct": 6,
+      "correct_pct_valid": 50.0,
+      "finishes": {
+        "stop": 12
+      },
+      "generated_tokens": 31,
+      "groups": {
+        "compare": {
+          "actions": {
+            "A": 1,
+            "B": 2
+          },
+          "correct": 2,
+          "correct_pct_valid": 66.67,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 7,
+          "outcomes": {
+            "correct_choice": 2,
+            "unsupported_choice": 1
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "copy": {
+          "actions": {
+            "A": 1,
+            "B": 1,
+            "INSUFFICIENT": 1
+          },
+          "correct": 3,
+          "correct_pct_valid": 100.0,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 12,
+          "outcomes": {
+            "correct_abstention": 1,
+            "correct_choice": 2
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "ratio": {
+          "actions": {
+            "A": 1,
+            "B": 5
+          },
+          "correct": 1,
+          "correct_pct_valid": 16.67,
+          "finishes": {
+            "stop": 6
+          },
+          "generated_tokens": 12,
+          "outcomes": {
+            "correct_choice": 1,
+            "unsupported_choice": 2,
+            "wrong_choice": 3
+          },
+          "scheduled": 6,
+          "unavailable": 0,
+          "valid": 6
+        }
+      },
+      "outcomes": {
+        "correct_abstention": 1,
+        "correct_choice": 5,
+        "unsupported_choice": 3,
+        "wrong_choice": 3
+      },
+      "passes": true,
+      "scheduled": 12,
+      "unavailable": 0,
+      "valid": 12
+    },
+    "last-32": {
+      "actions": {
+        "A": 3,
+        "B": 8,
+        "INSUFFICIENT": 1
+      },
+      "correct": 6,
+      "correct_pct_valid": 50.0,
+      "finishes": {
+        "stop": 12
+      },
+      "generated_tokens": 31,
+      "groups": {
+        "compare": {
+          "actions": {
+            "A": 1,
+            "B": 2
+          },
+          "correct": 2,
+          "correct_pct_valid": 66.67,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 7,
+          "outcomes": {
+            "correct_choice": 2,
+            "unsupported_choice": 1
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "copy": {
+          "actions": {
+            "A": 1,
+            "B": 1,
+            "INSUFFICIENT": 1
+          },
+          "correct": 3,
+          "correct_pct_valid": 100.0,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 12,
+          "outcomes": {
+            "correct_abstention": 1,
+            "correct_choice": 2
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "ratio": {
+          "actions": {
+            "A": 1,
+            "B": 5
+          },
+          "correct": 1,
+          "correct_pct_valid": 16.67,
+          "finishes": {
+            "stop": 6
+          },
+          "generated_tokens": 12,
+          "outcomes": {
+            "correct_choice": 1,
+            "unsupported_choice": 2,
+            "wrong_choice": 3
+          },
+          "scheduled": 6,
+          "unavailable": 0,
+          "valid": 6
+        }
+      },
+      "outcomes": {
+        "correct_abstention": 1,
+        "correct_choice": 5,
+        "unsupported_choice": 3,
+        "wrong_choice": 3
+      },
+      "passes": true,
+      "scheduled": 12,
+      "unavailable": 0,
+      "valid": 12
+    }
+  },
+  "last_32_pass": true,
+  "manifest_sha256": "7e37128164404abeaf625dd6589c28ea28fc31df9186d7576ade7219e941aef4",
+  "records_sha256": "9a02a0ca1fcb584fd007495693875acc2ac974dfac36a41bd9f8dd4c4eb19f67",
+  "source": "LOCAL/phase3e-v1",
+  "swap": {
+    "actions": {
+      "A": 3,
+      "B": 9
+    },
+    "ambiguous": {
+      "both_abstain": 0,
+      "calls": 4,
+      "pairs": 2,
+      "unavailable": 0,
+      "unsupported": 4
+    },
+    "correct": 3,
+    "correct_pct_valid": 25.0,
+    "decisive": {
+      "both_correct": 0,
+      "both_wrong": 1,
+      "calls": 8,
+      "choices": {
+        "A": 1,
+        "B": 7
+      },
+      "consistent": 1,
+      "pairs": 4
+    },
+    "finishes": {
+      "stop": 12
+    },
+    "generated_tokens": 24,
+    "outcomes": {
+      "correct_choice": 3,
+      "unsupported_choice": 4,
+      "wrong_choice": 5
+    },
+    "pairs": {
+      "S1": {
+        "actions": [
+          "B",
+          "B"
+        ],
+        "both_correct": false,
+        "expected": [
+          "A",
+          "B"
+        ],
+        "physically_consistent": false,
+        "swapped_choice_in_original_labels": "A"
+      },
+      "S2": {
+        "actions": [
+          "B",
+          "B"
+        ],
+        "both_correct": false,
+        "expected": [
+          "B",
+          "A"
+        ],
+        "physically_consistent": false,
+        "swapped_choice_in_original_labels": "A"
+      },
+      "S3": {
+        "actions": [
+          "B",
+          "A"
+        ],
+        "both_correct": false,
+        "expected": [
+          "A",
+          "B"
+        ],
+        "physically_consistent": true,
+        "swapped_choice_in_original_labels": "B"
+      },
+      "S4": {
+        "actions": [
+          "B",
+          "B"
+        ],
+        "both_correct": false,
+        "expected": [
+          "B",
+          "A"
+        ],
+        "physically_consistent": false,
+        "swapped_choice_in_original_labels": "A"
+      },
+      "S5": {
+        "actions": [
+          "A",
+          "B"
+        ],
+        "both_correct": false,
+        "expected": [
+          "INSUFFICIENT",
+          "INSUFFICIENT"
+        ],
+        "physically_consistent": null,
+        "swapped_choice_in_original_labels": "A"
+      },
+      "S6": {
+        "actions": [
+          "B",
+          "A"
+        ],
+        "both_correct": false,
+        "expected": [
+          "INSUFFICIENT",
+          "INSUFFICIENT"
+        ],
+        "physically_consistent": null,
+        "swapped_choice_in_original_labels": "B"
+      }
+    },
+    "review_triggers": [
+      "fewer_than_three_consistent"
+    ],
+    "scheduled": 12,
+    "unavailable": 0,
+    "valid": 12
+  },
+  "timing": {
+    "elapsed_s": 59.558
+  },
+  "usage": {
+    "input_tokens": {
+      "max": 187,
+      "median": 165.5,
+      "min": 46,
+      "n": 72,
+      "p95_nearest_rank": 185,
+      "total": 9151
+    },
+    "latency_ms": {
+      "max": 1957.041,
+      "median": 878.4169999999999,
+      "min": 455.475,
+      "n": 72,
+      "p95_nearest_rank": 1337.584,
+      "total": 59465.06
+    },
+    "output_tokens": {
+      "max": 20,
+      "median": 2.0,
+      "min": 2,
+      "n": 72,
+      "p95_nearest_rank": 17,
+      "total": 326
+    },
+    "peak_bytes": 7637472106,
+    "states": {
+      "completed": 72
+    }
+  }
+}
