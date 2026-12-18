@@ -12,6 +12,25 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 3G · Qwen 14B and the direction of comparison
+
+The [576-call local diagnostic](docs/phase3g-results.md) crossed the
+requested direction and displayed policy while holding each table fixed.
+Qwen 14B answered both directions correctly on 28/96 tables with ALL
+and 3/96 with NORMAL. With ALL, reversing rows changed 14/16 higher
+choices on the matched subset, even though accuracy stayed the same.
+All 144 exact repeats matched Phase 3F.
+
+The [proposed L0–L5 experiment](docs/phase3g-readiness-map.md) maps
+coded columns through governed definitions to an ontology and knowledge
+graph. It separates presenting the same facts from adding knowledge
+and performing calculations upstream. The proposal awaits review.
+
+[Chart](docs/phase3g-direction.svg) ·
+[Frozen design](docs/phase3g-plan.md) ·
+[Paired estimates](docs/phase3g-evidence/14b/score.json) ·
+[Offline replay](docs/phase3g-replay.md)
+
 ## Phase 3F · Local diagnostics on three models
 
 The [2,592-call study](docs/phase3f-live-results.md) tests how a model
