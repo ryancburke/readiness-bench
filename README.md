@@ -5,13 +5,29 @@ and procedural guidance to make equally good business decisions? This independen
 Decision Layer project starts with a controlled synthetic decision.
 
 Phases 1 to 2C use synthetic evidence, deterministic checks and MOCK controls.
-Phase 3A and 3A.1 add a local inference pilot and a separate format
-calibration. All recorded stages can be checked offline without installing
-a model.
+Phases 3A, 3A.1 and the first Phase 3B check use one local model.
+All recorded stages can be checked offline without installing a model.
 
 [Protocol v0.1](PROTOCOL.md) defines the primary comparison.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
+
+## Phase 3B · Label-swap check paused for review
+
+The [first 12 calls](docs/phase3b-swap-results.md) tested six fresh
+shipping decisions under two labelings. All replies were valid. Qwen
+followed the same depot in only one of four decisive pairs and chose
+the wrong depot twice in that pair. This triggered the [prespecified
+review rule](docs/phase3b-swap-plan.md). No second model was introduced.
+
+```sh
+python3 -m readiness_bench.label_swap plan
+python3 -m readiness_bench.label_swap audit
+```
+
+The [original Phase 3B proposal](docs/phase3b-plan.md) describes the
+planned comparison across coded tables, descriptive fields, a semantic
+layer and graph representations. That comparison remains pending.
 
 ## Phase 3A.1 · Response format calibration
 
@@ -25,11 +41,6 @@ separates format compliance from decision quality.
 python3 -m readiness_bench.calibration plan
 python3 -m readiness_bench.calibration audit
 ```
-
-The [Phase 3B proposal](docs/phase3b-plan.md) maps out a paired comparison
-of two model configurations across coded tables, descriptive fields, a
-semantic layer and graph representations. It starts with a physical
-label-swap check. No Phase 3B inference has run.
 
 ## Phase 3A · Local feasibility pilot
 
