@@ -1,0 +1,14 @@
+{
+  "version": "phase4a-v1",
+  "split": "exposed-development",
+  "seed": 41001,
+  "sites": 48,
+  "views": ["L0", "L1", "L2", "L3", "L4", "L5", "EDGE"],
+  "states": ["ALL", "NORMAL", "UNKNOWN", "CONFLICT"],
+  "guidance": ["goal", "steps"],
+  "alternates": ["entity", "options", "rows", "aliases", "lower", "notices"],
+  "alternate_sites": [1, 26, 11, 20, 37, 6, 47, 16],
+  "context": 2048,
+  "reserve": 32,
+  "generation_budget": 0
+}
