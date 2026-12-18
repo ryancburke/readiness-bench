@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Production decisions · @FORM@</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto 7rem;max-width:54rem;padding:1.5rem;color:#172f40;background:#f1f5f6;
+font:1rem/1.5 system-ui,sans-serif}
+h1{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.12;margin:.6rem 0 1.25rem}
+header{margin-bottom:1.7rem}
+small,legend{font-weight:700;color:#12665f;letter-spacing:.03em}
+fieldset{min-width:0;background:white;border:1px solid #c4d2d7;border-radius:.75rem;
+margin:1.5rem 0;padding:1.25rem;break-inside:avoid}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font: .94rem/1.45 ui-monospace,Menlo,monospace;
+margin:0 0 1rem}
+.choices,footer{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+.choices label{padding:.52rem .85rem;border:1px solid #8199a6;border-radius:.4rem;font-weight:650}
+.choices label:has(input:checked){background:#daf3ec;border-color:#09655c;color:#07584f}
+input{accent-color:#09655c}
+label,button{cursor:pointer}
+.note{display:block;color:#435d6b;margin-top:1rem;font-size:.94rem}
+footer{justify-content:space-between}
+button{color:white;border:0;border-radius:.5rem;padding:.75rem 1rem;font:inherit;font-weight:600;background:#09655c}
+@media print{body{padding:0;background:white}footer,#status{display:none}pre{font-size:10pt}fieldset{page-break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+<small>INDEPENDENT RESEARCH &nbsp; / &nbsp; FORM @FORM@</small>
+<h1>Production decisions</h1>
+<p>These 12 cases use synthetic data. Treat each factory independently.
+Work on your own using only the displayed evidence. A calculator and scratch paper are fine.
+Choose one response per case. Flag any confusing wording or data display separately.</p>
+<p>This form works offline. Your choices stay in this tab until you save them.
+Save the file before closing, then return it to the person who gave you the form.
+The file contains only the form code, choices and flags.</p>
+</header>
+<form id="survey" autocomplete="off">
+@CASES@
+<footer><strong id="progress" aria-live="polite">0 of 12 answered</strong>
+<button type="submit">Save responses</button></footer>
+<p id="status" role="status"></p>
+</form>
+<script>
+const survey = document.getElementById("survey");
+const numbers = Array.from({length:12}, (_,index) => index+1);
+const statusLine = document.getElementById("status");
+survey.addEventListener("change", () => {
+  const count = survey.querySelectorAll("input[type=radio]:checked").length;
+  document.getElementById("progress").textContent = count+" of 12 answered";
+  statusLine.textContent = "";
+});
+survey.addEventListener("submit", e => {
+  e.preventDefault();
+  const data = new FormData(survey);
+  const payload = {form:"@FORM@", choices:numbers.map(i=>data.get("q"+i)),
+                   unclear:numbers.map(i=>data.has("flag"+i))};
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([JSON.stringify(payload)],{type:"application/json"}));
+  link.download = "responses-@FORM@.json";
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(()=>URL.revokeObjectURL(link.href),3000);
+  statusLine.textContent = "Check your downloads for responses-@FORM@.json. If you change a choice, save again.";
+});
+</script>
+</body>
+</html>

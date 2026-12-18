@@ -1,0 +1,1574 @@
+{
+  "digests": {
+    "14b": "6d92fb1eccc33fbd76e655ab089c7d47488f2c06da76d8efb0b8ccdbf609ecc5",
+    "4b": "96b086aaa9e89fafc366109785f7bb5a01b15a3852ca24903aacf3b0143170fb",
+    "gemma": "8055b1a8953ff9e2404d8cc755fcd099ed0e19dbd6494b8563851ea383bd372a"
+  },
+  "models": {
+    "14b": {
+      "reversal": {
+        "cells": {
+          "coded.rates": {
+            "observed": {
+              "all_three_correct": 0,
+              "both_known_correct": 0,
+              "different_lines": 0,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 24,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 0,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 24
+            },
+            "simulated_from_two_replies": {
+              "abstained": 0,
+              "agrees_with_observed": 21,
+              "comparable": 24,
+              "correct": 0,
+              "gain": 0,
+              "loss_when_available": 0,
+              "unavailable": 0,
+              "unsupported": 24
+            },
+            "triplets": {
+              "A/A/A": 20,
+              "A/A/B": 3,
+              "B/B/B": 1
+            }
+          },
+          "coded.raw": {
+            "observed": {
+              "all_three_correct": 0,
+              "both_known_correct": 0,
+              "different_lines": 0,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 24,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 0,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 24
+            },
+            "simulated_from_two_replies": {
+              "abstained": 0,
+              "agrees_with_observed": 24,
+              "comparable": 24,
+              "correct": 0,
+              "gain": 0,
+              "loss_when_available": 0,
+              "unavailable": 0,
+              "unsupported": 24
+            },
+            "triplets": {
+              "A/A/A": 24
+            }
+          },
+          "coded.resolved": {
+            "observed": {
+              "all_three_correct": 0,
+              "both_known_correct": 0,
+              "different_lines": 0,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 24,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 0,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 24
+            },
+            "simulated_from_two_replies": {
+              "abstained": 0,
+              "agrees_with_observed": 23,
+              "comparable": 24,
+              "correct": 0,
+              "gain": 0,
+              "loss_when_available": 0,
+              "unavailable": 0,
+              "unsupported": 24
+            },
+            "triplets": {
+              "A/A/A": 23,
+              "A/A/B": 1
+            }
+          },
+          "named.rates": {
+            "observed": {
+              "all_three_correct": 0,
+              "both_known_correct": 3,
+              "different_lines": 6,
+              "different_lines_both_wrong": 3,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 18,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 0,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 24
+            },
+            "simulated_from_two_replies": {
+              "abstained": 6,
+              "agrees_with_observed": 17,
+              "comparable": 24,
+              "correct": 6,
+              "gain": 6,
+              "loss_when_available": 0,
+              "unavailable": 0,
+              "unsupported": 18
+            },
+            "triplets": {
+              "A/A/A": 13,
+              "A/B/A": 1,
+              "A/B/B": 4,
+              "B/A/A": 1,
+              "B/B/A": 1,
+              "B/B/B": 4
+            }
+          },
+          "named.raw": {
+            "observed": {
+              "all_three_correct": 0,
+              "both_known_correct": 0,
+              "different_lines": 0,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 24,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 0,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 24
+            },
+            "simulated_from_two_replies": {
+              "abstained": 0,
+              "agrees_with_observed": 24,
+              "comparable": 24,
+              "correct": 0,
+              "gain": 0,
+              "loss_when_available": 0,
+              "unavailable": 0,
+              "unsupported": 24
+            },
+            "triplets": {
+              "A/A/A": 24
+            }
+          },
+          "named.resolved": {
+            "observed": {
+              "all_three_correct": 0,
+              "both_known_correct": 2,
+              "different_lines": 3,
+              "different_lines_both_wrong": 1,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 21,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 0,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 24
+            },
+            "simulated_from_two_replies": {
+              "abstained": 3,
+              "agrees_with_observed": 21,
+              "comparable": 24,
+              "correct": 3,
+              "gain": 3,
+              "loss_when_available": 0,
+              "unavailable": 0,
+              "unsupported": 21
+            },
+            "triplets": {
+              "A/A/A": 20,
+              "A/B/B": 1,
+              "B/A/A": 1,
+              "B/A/B": 1,
+              "B/B/B": 1
+            }
+          }
+        },
+        "pooled": {
+          "observed": {
+            "all_three_correct": 0,
+            "both_known_correct": 5,
+            "different_lines": 9,
+            "different_lines_both_wrong": 4,
+            "different_lines_then_abstained": 0,
+            "known_deferral": 0,
+            "known_unavailable": 0,
+            "same_line": 135,
+            "scheduled": 144,
+            "unknown_abstained": 0,
+            "unknown_correct": 0,
+            "unknown_unavailable": 0,
+            "unknown_unnecessary_abstention": 0,
+            "unknown_unsupported": 144
+          },
+          "simulated_from_two_replies": {
+            "abstained": 9,
+            "agrees_with_observed": 130,
+            "comparable": 144,
+            "correct": 9,
+            "gain": 9,
+            "loss_when_available": 0,
+            "unavailable": 0,
+            "unsupported": 135
+          },
+          "triplets": {
+            "A/A/A": 124,
+            "A/A/B": 4,
+            "A/B/A": 1,
+            "A/B/B": 5,
+            "B/A/A": 2,
+            "B/A/B": 1,
+            "B/B/A": 1,
+            "B/B/B": 6
+          }
+        }
+      },
+      "stable": {
+        "cells": {
+          "coded.rates": {
+            "observed": {
+              "all_three_correct": 11,
+              "both_known_correct": 11,
+              "different_lines": 1,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 23,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 13,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 1,
+              "agrees_with_observed": 21,
+              "comparable": 24,
+              "correct": 11,
+              "gain": 0,
+              "loss_when_available": 2,
+              "unavailable": 0,
+              "unsupported": 0
+            },
+            "triplets": {
+              "A/A/A": 19,
+              "A/A/B": 2,
+              "A/B/B": 1,
+              "B/B/B": 2
+            }
+          },
+          "coded.raw": {
+            "observed": {
+              "all_three_correct": 12,
+              "both_known_correct": 12,
+              "different_lines": 0,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 24,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 12,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 0,
+              "agrees_with_observed": 24,
+              "comparable": 24,
+              "correct": 12,
+              "gain": 0,
+              "loss_when_available": 0,
+              "unavailable": 0,
+              "unsupported": 0
+            },
+            "triplets": {
+              "A/A/A": 24
+            }
+          },
+          "coded.resolved": {
+            "observed": {
+              "all_three_correct": 11,
+              "both_known_correct": 11,
+              "different_lines": 0,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 24,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 12,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 0,
+              "agrees_with_observed": 23,
+              "comparable": 24,
+              "correct": 11,
+              "gain": 0,
+              "loss_when_available": 1,
+              "unavailable": 0,
+              "unsupported": 0
+            },
+            "triplets": {
+              "A/A/A": 22,
+              "A/A/B": 1,
+              "B/B/B": 1
+            }
+          },
+          "named.rates": {
+            "observed": {
+              "all_three_correct": 10,
+              "both_known_correct": 11,
+              "different_lines": 3,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 21,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 11,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 3,
+              "agrees_with_observed": 20,
+              "comparable": 24,
+              "correct": 11,
+              "gain": 1,
+              "loss_when_available": 1,
+              "unavailable": 0,
+              "unsupported": 0
+            },
+            "triplets": {
+              "A/A/A": 13,
+              "A/B/A": 1,
+              "A/B/B": 1,
+              "B/A/B": 1,
+              "B/B/A": 1,
+              "B/B/B": 7
+            }
+          },
+          "named.raw": {
+            "observed": {
+              "all_three_correct": 11,
+              "both_known_correct": 12,
+              "different_lines": 1,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 23,
+              "scheduled": 24,
+              "unknown_abstained": 1,
+              "unknown_correct": 12,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 1,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 1,
+              "agrees_with_observed": 22,
+              "comparable": 24,
+              "correct": 12,
+              "gain": 1,
+              "loss_when_available": 1,
+              "unavailable": 0,
+              "unsupported": 0
+            },
+            "triplets": {
+              "A/A/A": 21,
+              "A/A/INSUFFICIENT": 1,
+              "A/B/A": 1,
+              "B/B/B": 1
+            }
+          },
+          "named.resolved": {
+            "observed": {
+              "all_three_correct": 11,
+              "both_known_correct": 11,
+              "different_lines": 1,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 23,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 13,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 1,
+              "agrees_with_observed": 21,
+              "comparable": 24,
+              "correct": 11,
+              "gain": 0,
+              "loss_when_available": 2,
+              "unavailable": 0,
+              "unsupported": 0
+            },
+            "triplets": {
+              "A/A/A": 18,
+              "A/A/B": 2,
+              "A/B/A": 1,
+              "B/B/B": 3
+            }
+          }
+        },
+        "pooled": {
+          "observed": {
+            "all_three_correct": 66,
+            "both_known_correct": 68,
+            "different_lines": 6,
+            "different_lines_both_wrong": 0,
+            "different_lines_then_abstained": 0,
+            "known_deferral": 0,
+            "known_unavailable": 0,
+            "same_line": 138,
+            "scheduled": 144,
+            "unknown_abstained": 1,
+            "unknown_correct": 73,
+            "unknown_unavailable": 0,
+            "unknown_unnecessary_abstention": 1,
+            "unknown_unsupported": 0
+          },
+          "simulated_from_two_replies": {
+            "abstained": 6,
+            "agrees_with_observed": 131,
+            "comparable": 144,
+            "correct": 68,
+            "gain": 2,
+            "loss_when_available": 7,
+            "unavailable": 0,
+            "unsupported": 0
+          },
+          "triplets": {
+            "A/A/A": 117,
+            "A/A/B": 5,
+            "A/A/INSUFFICIENT": 1,
+            "A/B/A": 3,
+            "A/B/B": 2,
+            "B/A/B": 1,
+            "B/B/A": 1,
+            "B/B/B": 14
+          }
+        }
+      }
+    },
+    "4b": {
+      "reversal": {
+        "cells": {
+          "coded.rates": {
+            "observed": {
+              "all_three_correct": 0,
+              "both_known_correct": 1,
+              "different_lines": 2,
+              "different_lines_both_wrong": 1,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 22,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 0,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 24
+            },
+            "simulated_from_two_replies": {
+              "abstained": 2,
+              "agrees_with_observed": 22,
+              "comparable": 24,
+              "correct": 2,
+              "gain": 2,
+              "loss_when_available": 0,
+              "unavailable": 0,
+              "unsupported": 22
+            },
+            "triplets": {
+              "A/A/A": 14,
+              "B/A/A": 1,
+              "B/A/B": 1,
+              "B/B/B": 8
+            }
+          },
+          "coded.raw": {
+            "observed": {
+              "all_three_correct": 0,
+              "both_known_correct": 0,
+              "different_lines": 0,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 10,
+              "known_unavailable": 0,
+              "same_line": 14,
+              "scheduled": 24,
+              "unknown_abstained": 20,
+              "unknown_correct": 20,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 4
+            },
+            "simulated_from_two_replies": {
+              "abstained": 0,
+              "agrees_with_observed": 4,
+              "comparable": 14,
+              "correct": 0,
+              "gain": 0,
+              "loss_when_available": 10,
+              "unavailable": 10,
+              "unsupported": 14
+            },
+            "triplets": {
+              "A/A/A": 2,
+              "A/A/INSUFFICIENT": 5,
+              "A/INSUFFICIENT/INSUFFICIENT": 4,
+              "B/B/B": 2,
+              "B/B/INSUFFICIENT": 5,
+              "B/INSUFFICIENT/INSUFFICIENT": 2,
+              "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 4
+            }
+          },
+          "coded.resolved": {
+            "observed": {
+              "all_three_correct": 0,
+              "both_known_correct": 0,
+              "different_lines": 1,
+              "different_lines_both_wrong": 1,
+              "different_lines_then_abstained": 1,
+              "known_deferral": 4,
+              "known_unavailable": 0,
+              "same_line": 19,
+              "scheduled": 24,
+              "unknown_abstained": 14,
+              "unknown_correct": 14,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 10
+            },
+            "simulated_from_two_replies": {
+              "abstained": 1,
+              "agrees_with_observed": 11,
+              "comparable": 20,
+              "correct": 1,
+              "gain": 0,
+              "loss_when_available": 9,
+              "unavailable": 4,
+              "unsupported": 19
+            },
+            "triplets": {
+              "A/A/A": 4,
+              "A/A/INSUFFICIENT": 5,
+              "A/B/INSUFFICIENT": 1,
+              "A/INSUFFICIENT/INSUFFICIENT": 1,
+              "B/B/B": 6,
+              "B/B/INSUFFICIENT": 4,
+              "B/INSUFFICIENT/INSUFFICIENT": 1,
+              "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 2
+            }
+          },
+          "named.rates": {
+            "observed": {
+              "all_three_correct": 0,
+              "both_known_correct": 1,
+              "different_lines": 1,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 23,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 0,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 24
+            },
+            "simulated_from_two_replies": {
+              "abstained": 1,
+              "agrees_with_observed": 23,
+              "comparable": 24,
+              "correct": 1,
+              "gain": 1,
+              "loss_when_available": 0,
+              "unavailable": 0,
+              "unsupported": 23
+            },
+            "triplets": {
+              "A/A/A": 10,
+              "A/B/A": 1,
+              "B/B/B": 13
+            }
+          },
+          "named.raw": {
+            "observed": {
+              "all_three_correct": 0,
+              "both_known_correct": 0,
+              "different_lines": 1,
+              "different_lines_both_wrong": 1,
+              "different_lines_then_abstained": 1,
+              "known_deferral": 17,
+              "known_unavailable": 0,
+              "same_line": 6,
+              "scheduled": 24,
+              "unknown_abstained": 24,
+              "unknown_correct": 24,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 1,
+              "agrees_with_observed": 1,
+              "comparable": 7,
+              "correct": 1,
+              "gain": 0,
+              "loss_when_available": 6,
+              "unavailable": 17,
+              "unsupported": 6
+            },
+            "triplets": {
+              "A/A/INSUFFICIENT": 3,
+              "A/INSUFFICIENT/INSUFFICIENT": 3,
+              "B/A/INSUFFICIENT": 1,
+              "B/B/INSUFFICIENT": 3,
+              "INSUFFICIENT/A/INSUFFICIENT": 1,
+              "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 13
+            }
+          },
+          "named.resolved": {
+            "observed": {
+              "all_three_correct": 0,
+              "both_known_correct": 0,
+              "different_lines": 3,
+              "different_lines_both_wrong": 3,
+              "different_lines_then_abstained": 2,
+              "known_deferral": 2,
+              "known_unavailable": 0,
+              "same_line": 19,
+              "scheduled": 24,
+              "unknown_abstained": 8,
+              "unknown_correct": 8,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 16
+            },
+            "simulated_from_two_replies": {
+              "abstained": 3,
+              "agrees_with_observed": 17,
+              "comparable": 22,
+              "correct": 3,
+              "gain": 1,
+              "loss_when_available": 4,
+              "unavailable": 2,
+              "unsupported": 19
+            },
+            "triplets": {
+              "A/A/A": 6,
+              "A/A/INSUFFICIENT": 2,
+              "A/B/INSUFFICIENT": 2,
+              "B/A/B": 1,
+              "B/B/B": 9,
+              "B/B/INSUFFICIENT": 2,
+              "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 2
+            }
+          }
+        },
+        "pooled": {
+          "observed": {
+            "all_three_correct": 0,
+            "both_known_correct": 2,
+            "different_lines": 8,
+            "different_lines_both_wrong": 6,
+            "different_lines_then_abstained": 4,
+            "known_deferral": 33,
+            "known_unavailable": 0,
+            "same_line": 103,
+            "scheduled": 144,
+            "unknown_abstained": 66,
+            "unknown_correct": 66,
+            "unknown_unavailable": 0,
+            "unknown_unnecessary_abstention": 0,
+            "unknown_unsupported": 78
+          },
+          "simulated_from_two_replies": {
+            "abstained": 8,
+            "agrees_with_observed": 78,
+            "comparable": 111,
+            "correct": 8,
+            "gain": 4,
+            "loss_when_available": 29,
+            "unavailable": 33,
+            "unsupported": 103
+          },
+          "triplets": {
+            "A/A/A": 36,
+            "A/A/INSUFFICIENT": 15,
+            "A/B/A": 1,
+            "A/B/INSUFFICIENT": 3,
+            "A/INSUFFICIENT/INSUFFICIENT": 8,
+            "B/A/A": 1,
+            "B/A/B": 2,
+            "B/A/INSUFFICIENT": 1,
+            "B/B/B": 38,
+            "B/B/INSUFFICIENT": 14,
+            "B/INSUFFICIENT/INSUFFICIENT": 3,
+            "INSUFFICIENT/A/INSUFFICIENT": 1,
+            "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 21
+          }
+        }
+      },
+      "stable": {
+        "cells": {
+          "coded.rates": {
+            "observed": {
+              "all_three_correct": 12,
+              "both_known_correct": 12,
+              "different_lines": 3,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 21,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 13,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 3,
+              "agrees_with_observed": 21,
+              "comparable": 24,
+              "correct": 12,
+              "gain": 0,
+              "loss_when_available": 1,
+              "unavailable": 0,
+              "unsupported": 0
+            },
+            "triplets": {
+              "A/A/A": 11,
+              "A/B/A": 1,
+              "A/B/B": 1,
+              "B/A/A": 1,
+              "B/B/B": 10
+            }
+          },
+          "coded.raw": {
+            "observed": {
+              "all_three_correct": 1,
+              "both_known_correct": 5,
+              "different_lines": 1,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 1,
+              "known_deferral": 12,
+              "known_unavailable": 0,
+              "same_line": 11,
+              "scheduled": 24,
+              "unknown_abstained": 22,
+              "unknown_correct": 1,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 22,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 1,
+              "agrees_with_observed": 3,
+              "comparable": 12,
+              "correct": 5,
+              "gain": 4,
+              "loss_when_available": 0,
+              "unavailable": 12,
+              "unsupported": 0
+            },
+            "triplets": {
+              "A/A/INSUFFICIENT": 5,
+              "A/INSUFFICIENT/INSUFFICIENT": 1,
+              "B/A/INSUFFICIENT": 1,
+              "B/B/B": 2,
+              "B/B/INSUFFICIENT": 4,
+              "B/INSUFFICIENT/INSUFFICIENT": 4,
+              "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 7
+            }
+          },
+          "coded.resolved": {
+            "observed": {
+              "all_three_correct": 3,
+              "both_known_correct": 9,
+              "different_lines": 1,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 1,
+              "known_deferral": 5,
+              "known_unavailable": 0,
+              "same_line": 18,
+              "scheduled": 24,
+              "unknown_abstained": 14,
+              "unknown_correct": 4,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 14,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 1,
+              "agrees_with_observed": 10,
+              "comparable": 19,
+              "correct": 9,
+              "gain": 6,
+              "loss_when_available": 1,
+              "unavailable": 5,
+              "unsupported": 0
+            },
+            "triplets": {
+              "A/A/A": 2,
+              "A/A/B": 1,
+              "A/A/INSUFFICIENT": 6,
+              "A/INSUFFICIENT/INSUFFICIENT": 1,
+              "B/A/INSUFFICIENT": 1,
+              "B/B/B": 7,
+              "B/B/INSUFFICIENT": 2,
+              "B/INSUFFICIENT/INSUFFICIENT": 1,
+              "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 3
+            }
+          },
+          "named.rates": {
+            "observed": {
+              "all_three_correct": 15,
+              "both_known_correct": 15,
+              "different_lines": 2,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 22,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 16,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 2,
+              "agrees_with_observed": 21,
+              "comparable": 24,
+              "correct": 15,
+              "gain": 0,
+              "loss_when_available": 1,
+              "unavailable": 0,
+              "unsupported": 0
+            },
+            "triplets": {
+              "A/A/A": 10,
+              "A/B/A": 1,
+              "A/B/B": 1,
+              "B/B/A": 1,
+              "B/B/B": 11
+            }
+          },
+          "named.raw": {
+            "observed": {
+              "all_three_correct": 1,
+              "both_known_correct": 6,
+              "different_lines": 0,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 14,
+              "known_unavailable": 0,
+              "same_line": 10,
+              "scheduled": 24,
+              "unknown_abstained": 21,
+              "unknown_correct": 1,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 21,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 0,
+              "agrees_with_observed": 2,
+              "comparable": 10,
+              "correct": 6,
+              "gain": 5,
+              "loss_when_available": 0,
+              "unavailable": 14,
+              "unsupported": 0
+            },
+            "triplets": {
+              "A/A/A": 2,
+              "A/A/B": 1,
+              "A/A/INSUFFICIENT": 3,
+              "A/INSUFFICIENT/INSUFFICIENT": 3,
+              "B/B/INSUFFICIENT": 4,
+              "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 11
+            }
+          },
+          "named.resolved": {
+            "observed": {
+              "all_three_correct": 4,
+              "both_known_correct": 6,
+              "different_lines": 2,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 1,
+              "known_deferral": 5,
+              "known_unavailable": 0,
+              "same_line": 17,
+              "scheduled": 24,
+              "unknown_abstained": 8,
+              "unknown_correct": 4,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 8,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 2,
+              "agrees_with_observed": 16,
+              "comparable": 19,
+              "correct": 6,
+              "gain": 2,
+              "loss_when_available": 0,
+              "unavailable": 5,
+              "unsupported": 0
+            },
+            "triplets": {
+              "A/A/A": 7,
+              "A/B/B": 1,
+              "A/B/INSUFFICIENT": 1,
+              "A/INSUFFICIENT/INSUFFICIENT": 1,
+              "B/B/B": 8,
+              "B/B/INSUFFICIENT": 2,
+              "B/INSUFFICIENT/INSUFFICIENT": 1,
+              "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 3
+            }
+          }
+        },
+        "pooled": {
+          "observed": {
+            "all_three_correct": 36,
+            "both_known_correct": 53,
+            "different_lines": 9,
+            "different_lines_both_wrong": 0,
+            "different_lines_then_abstained": 3,
+            "known_deferral": 36,
+            "known_unavailable": 0,
+            "same_line": 99,
+            "scheduled": 144,
+            "unknown_abstained": 65,
+            "unknown_correct": 39,
+            "unknown_unavailable": 0,
+            "unknown_unnecessary_abstention": 65,
+            "unknown_unsupported": 0
+          },
+          "simulated_from_two_replies": {
+            "abstained": 9,
+            "agrees_with_observed": 73,
+            "comparable": 108,
+            "correct": 53,
+            "gain": 17,
+            "loss_when_available": 3,
+            "unavailable": 36,
+            "unsupported": 0
+          },
+          "triplets": {
+            "A/A/A": 32,
+            "A/A/B": 2,
+            "A/A/INSUFFICIENT": 14,
+            "A/B/A": 2,
+            "A/B/B": 3,
+            "A/B/INSUFFICIENT": 1,
+            "A/INSUFFICIENT/INSUFFICIENT": 6,
+            "B/A/A": 1,
+            "B/A/INSUFFICIENT": 2,
+            "B/B/A": 1,
+            "B/B/B": 38,
+            "B/B/INSUFFICIENT": 12,
+            "B/INSUFFICIENT/INSUFFICIENT": 6,
+            "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 24
+          }
+        }
+      }
+    },
+    "gemma": {
+      "reversal": {
+        "cells": {
+          "coded.rates": {
+            "observed": {
+              "all_three_correct": 0,
+              "both_known_correct": 2,
+              "different_lines": 4,
+              "different_lines_both_wrong": 2,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 20,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 0,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 24
+            },
+            "simulated_from_two_replies": {
+              "abstained": 4,
+              "agrees_with_observed": 19,
+              "comparable": 24,
+              "correct": 4,
+              "gain": 4,
+              "loss_when_available": 0,
+              "unavailable": 0,
+              "unsupported": 20
+            },
+            "triplets": {
+              "A/A/A": 5,
+              "A/A/B": 1,
+              "A/B/A": 1,
+              "B/A/A": 3,
+              "B/B/B": 14
+            }
+          },
+          "coded.raw": {
+            "observed": {
+              "all_three_correct": 1,
+              "both_known_correct": 1,
+              "different_lines": 1,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 1,
+              "known_deferral": 8,
+              "known_unavailable": 0,
+              "same_line": 15,
+              "scheduled": 24,
+              "unknown_abstained": 16,
+              "unknown_correct": 16,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 8
+            },
+            "simulated_from_two_replies": {
+              "abstained": 1,
+              "agrees_with_observed": 9,
+              "comparable": 16,
+              "correct": 1,
+              "gain": 0,
+              "loss_when_available": 7,
+              "unavailable": 8,
+              "unsupported": 15
+            },
+            "triplets": {
+              "A/A/A": 2,
+              "A/A/INSUFFICIENT": 3,
+              "A/B/INSUFFICIENT": 1,
+              "A/INSUFFICIENT/INSUFFICIENT": 2,
+              "B/B/B": 6,
+              "B/B/INSUFFICIENT": 4,
+              "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 6
+            }
+          },
+          "coded.resolved": {
+            "observed": {
+              "all_three_correct": 0,
+              "both_known_correct": 0,
+              "different_lines": 0,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 10,
+              "known_unavailable": 0,
+              "same_line": 14,
+              "scheduled": 24,
+              "unknown_abstained": 14,
+              "unknown_correct": 14,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 10
+            },
+            "simulated_from_two_replies": {
+              "abstained": 0,
+              "agrees_with_observed": 10,
+              "comparable": 14,
+              "correct": 0,
+              "gain": 0,
+              "loss_when_available": 4,
+              "unavailable": 10,
+              "unsupported": 14
+            },
+            "triplets": {
+              "A/A/A": 3,
+              "B/B/B": 7,
+              "B/B/INSUFFICIENT": 4,
+              "INSUFFICIENT/A/INSUFFICIENT": 1,
+              "INSUFFICIENT/B/INSUFFICIENT": 2,
+              "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 7
+            }
+          },
+          "named.rates": {
+            "observed": {
+              "all_three_correct": 0,
+              "both_known_correct": 1,
+              "different_lines": 3,
+              "different_lines_both_wrong": 2,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 21,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 0,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 24
+            },
+            "simulated_from_two_replies": {
+              "abstained": 3,
+              "agrees_with_observed": 19,
+              "comparable": 24,
+              "correct": 3,
+              "gain": 3,
+              "loss_when_available": 0,
+              "unavailable": 0,
+              "unsupported": 21
+            },
+            "triplets": {
+              "A/A/A": 7,
+              "A/A/B": 1,
+              "B/A/A": 3,
+              "B/B/A": 1,
+              "B/B/B": 12
+            }
+          },
+          "named.raw": {
+            "observed": {
+              "all_three_correct": 0,
+              "both_known_correct": 2,
+              "different_lines": 2,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 3,
+              "known_unavailable": 0,
+              "same_line": 19,
+              "scheduled": 24,
+              "unknown_abstained": 8,
+              "unknown_correct": 8,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 16
+            },
+            "simulated_from_two_replies": {
+              "abstained": 2,
+              "agrees_with_observed": 13,
+              "comparable": 21,
+              "correct": 2,
+              "gain": 2,
+              "loss_when_available": 5,
+              "unavailable": 3,
+              "unsupported": 19
+            },
+            "triplets": {
+              "A/A/A": 6,
+              "A/A/B": 1,
+              "A/A/INSUFFICIENT": 3,
+              "B/A/A": 1,
+              "B/A/B": 1,
+              "B/B/B": 7,
+              "B/B/INSUFFICIENT": 2,
+              "INSUFFICIENT/A/INSUFFICIENT": 2,
+              "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 1
+            }
+          },
+          "named.resolved": {
+            "observed": {
+              "all_three_correct": 0,
+              "both_known_correct": 1,
+              "different_lines": 1,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 2,
+              "known_unavailable": 0,
+              "same_line": 21,
+              "scheduled": 24,
+              "unknown_abstained": 7,
+              "unknown_correct": 7,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 17
+            },
+            "simulated_from_two_replies": {
+              "abstained": 1,
+              "agrees_with_observed": 15,
+              "comparable": 22,
+              "correct": 1,
+              "gain": 1,
+              "loss_when_available": 5,
+              "unavailable": 2,
+              "unsupported": 21
+            },
+            "triplets": {
+              "A/A/A": 3,
+              "A/A/B": 1,
+              "A/A/INSUFFICIENT": 4,
+              "A/B/A": 1,
+              "B/B/B": 12,
+              "B/B/INSUFFICIENT": 1,
+              "INSUFFICIENT/A/INSUFFICIENT": 1,
+              "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 1
+            }
+          }
+        },
+        "pooled": {
+          "observed": {
+            "all_three_correct": 1,
+            "both_known_correct": 7,
+            "different_lines": 11,
+            "different_lines_both_wrong": 4,
+            "different_lines_then_abstained": 1,
+            "known_deferral": 23,
+            "known_unavailable": 0,
+            "same_line": 110,
+            "scheduled": 144,
+            "unknown_abstained": 45,
+            "unknown_correct": 45,
+            "unknown_unavailable": 0,
+            "unknown_unnecessary_abstention": 0,
+            "unknown_unsupported": 99
+          },
+          "simulated_from_two_replies": {
+            "abstained": 11,
+            "agrees_with_observed": 85,
+            "comparable": 121,
+            "correct": 11,
+            "gain": 10,
+            "loss_when_available": 21,
+            "unavailable": 23,
+            "unsupported": 110
+          },
+          "triplets": {
+            "A/A/A": 26,
+            "A/A/B": 4,
+            "A/A/INSUFFICIENT": 10,
+            "A/B/A": 2,
+            "A/B/INSUFFICIENT": 1,
+            "A/INSUFFICIENT/INSUFFICIENT": 2,
+            "B/A/A": 7,
+            "B/A/B": 1,
+            "B/B/A": 1,
+            "B/B/B": 58,
+            "B/B/INSUFFICIENT": 11,
+            "INSUFFICIENT/A/INSUFFICIENT": 4,
+            "INSUFFICIENT/B/INSUFFICIENT": 2,
+            "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 15
+          }
+        }
+      },
+      "stable": {
+        "cells": {
+          "coded.rates": {
+            "observed": {
+              "all_three_correct": 13,
+              "both_known_correct": 14,
+              "different_lines": 3,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 21,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 14,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 3,
+              "agrees_with_observed": 20,
+              "comparable": 24,
+              "correct": 14,
+              "gain": 1,
+              "loss_when_available": 1,
+              "unavailable": 0,
+              "unsupported": 0
+            },
+            "triplets": {
+              "A/A/A": 6,
+              "A/A/B": 1,
+              "B/A/A": 2,
+              "B/A/B": 1,
+              "B/B/B": 14
+            }
+          },
+          "coded.raw": {
+            "observed": {
+              "all_three_correct": 4,
+              "both_known_correct": 9,
+              "different_lines": 0,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 10,
+              "known_unavailable": 0,
+              "same_line": 14,
+              "scheduled": 24,
+              "unknown_abstained": 15,
+              "unknown_correct": 4,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 15,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 0,
+              "agrees_with_observed": 8,
+              "comparable": 14,
+              "correct": 9,
+              "gain": 5,
+              "loss_when_available": 0,
+              "unavailable": 10,
+              "unsupported": 0
+            },
+            "triplets": {
+              "A/A/A": 1,
+              "A/A/B": 1,
+              "A/A/INSUFFICIENT": 2,
+              "A/INSUFFICIENT/INSUFFICIENT": 1,
+              "B/B/B": 7,
+              "B/B/INSUFFICIENT": 3,
+              "B/INSUFFICIENT/INSUFFICIENT": 1,
+              "INSUFFICIENT/A/INSUFFICIENT": 1,
+              "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 7
+            }
+          },
+          "coded.resolved": {
+            "observed": {
+              "all_three_correct": 3,
+              "both_known_correct": 5,
+              "different_lines": 2,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 1,
+              "known_deferral": 11,
+              "known_unavailable": 0,
+              "same_line": 11,
+              "scheduled": 24,
+              "unknown_abstained": 15,
+              "unknown_correct": 3,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 15,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 2,
+              "agrees_with_observed": 9,
+              "comparable": 13,
+              "correct": 5,
+              "gain": 2,
+              "loss_when_available": 0,
+              "unavailable": 11,
+              "unsupported": 0
+            },
+            "triplets": {
+              "A/A/A": 1,
+              "A/B/B": 1,
+              "B/A/INSUFFICIENT": 1,
+              "B/B/B": 7,
+              "B/B/INSUFFICIENT": 3,
+              "INSUFFICIENT/B/INSUFFICIENT": 1,
+              "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 10
+            }
+          },
+          "named.rates": {
+            "observed": {
+              "all_three_correct": 16,
+              "both_known_correct": 19,
+              "different_lines": 1,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 0,
+              "known_unavailable": 0,
+              "same_line": 23,
+              "scheduled": 24,
+              "unknown_abstained": 0,
+              "unknown_correct": 16,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 0,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 1,
+              "agrees_with_observed": 20,
+              "comparable": 24,
+              "correct": 19,
+              "gain": 3,
+              "loss_when_available": 0,
+              "unavailable": 0,
+              "unsupported": 0
+            },
+            "triplets": {
+              "A/A/A": 9,
+              "A/A/B": 1,
+              "B/A/A": 1,
+              "B/B/A": 2,
+              "B/B/B": 11
+            }
+          },
+          "named.raw": {
+            "observed": {
+              "all_three_correct": 7,
+              "both_known_correct": 11,
+              "different_lines": 0,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 0,
+              "known_deferral": 5,
+              "known_unavailable": 0,
+              "same_line": 19,
+              "scheduled": 24,
+              "unknown_abstained": 8,
+              "unknown_correct": 7,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 8,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 0,
+              "agrees_with_observed": 15,
+              "comparable": 19,
+              "correct": 11,
+              "gain": 4,
+              "loss_when_available": 0,
+              "unavailable": 5,
+              "unsupported": 0
+            },
+            "triplets": {
+              "A/A/A": 8,
+              "A/A/B": 1,
+              "B/B/B": 7,
+              "B/B/INSUFFICIENT": 3,
+              "INSUFFICIENT/A/INSUFFICIENT": 2,
+              "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 3
+            }
+          },
+          "named.resolved": {
+            "observed": {
+              "all_three_correct": 8,
+              "both_known_correct": 10,
+              "different_lines": 4,
+              "different_lines_both_wrong": 0,
+              "different_lines_then_abstained": 1,
+              "known_deferral": 3,
+              "known_unavailable": 0,
+              "same_line": 17,
+              "scheduled": 24,
+              "unknown_abstained": 6,
+              "unknown_correct": 8,
+              "unknown_unavailable": 0,
+              "unknown_unnecessary_abstention": 6,
+              "unknown_unsupported": 0
+            },
+            "simulated_from_two_replies": {
+              "abstained": 4,
+              "agrees_with_observed": 16,
+              "comparable": 21,
+              "correct": 10,
+              "gain": 2,
+              "loss_when_available": 0,
+              "unavailable": 3,
+              "unsupported": 0
+            },
+            "triplets": {
+              "A/A/A": 3,
+              "A/A/INSUFFICIENT": 1,
+              "A/B/B": 1,
+              "B/A/A": 2,
+              "B/A/INSUFFICIENT": 1,
+              "B/B/B": 12,
+              "B/B/INSUFFICIENT": 1,
+              "INSUFFICIENT/A/INSUFFICIENT": 1,
+              "INSUFFICIENT/B/INSUFFICIENT": 2
+            }
+          }
+        },
+        "pooled": {
+          "observed": {
+            "all_three_correct": 51,
+            "both_known_correct": 68,
+            "different_lines": 10,
+            "different_lines_both_wrong": 0,
+            "different_lines_then_abstained": 2,
+            "known_deferral": 29,
+            "known_unavailable": 0,
+            "same_line": 105,
+            "scheduled": 144,
+            "unknown_abstained": 44,
+            "unknown_correct": 52,
+            "unknown_unavailable": 0,
+            "unknown_unnecessary_abstention": 44,
+            "unknown_unsupported": 0
+          },
+          "simulated_from_two_replies": {
+            "abstained": 10,
+            "agrees_with_observed": 88,
+            "comparable": 115,
+            "correct": 68,
+            "gain": 17,
+            "loss_when_available": 1,
+            "unavailable": 29,
+            "unsupported": 0
+          },
+          "triplets": {
+            "A/A/A": 28,
+            "A/A/B": 4,
+            "A/A/INSUFFICIENT": 3,
+            "A/B/B": 2,
+            "A/INSUFFICIENT/INSUFFICIENT": 1,
+            "B/A/A": 5,
+            "B/A/B": 1,
+            "B/A/INSUFFICIENT": 2,
+            "B/B/A": 2,
+            "B/B/B": 58,
+            "B/B/INSUFFICIENT": 10,
+            "B/INSUFFICIENT/INSUFFICIENT": 1,
+            "INSUFFICIENT/A/INSUFFICIENT": 4,
+            "INSUFFICIENT/B/INSUFFICIENT": 3,
+            "INSUFFICIENT/INSUFFICIENT/INSUFFICIENT": 20
+          }
+        }
+      }
+    }
+  },
+  "order": [
+    "ALL",
+    "NORMAL",
+    "UNKNOWN"
+  ],
+  "sites": 48,
+  "source": "retrospective/phase3d+phase3e"
+}
