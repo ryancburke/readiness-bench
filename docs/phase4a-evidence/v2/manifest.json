@@ -1,0 +1,224 @@
+{
+  "actions": {
+    "A": 2016,
+    "B": 2016,
+    "INSUFFICIENT": 1344
+  },
+  "base": 5376,
+  "conflict_checks": 2016,
+  "controls": 2688,
+  "design": {
+    "alternate_sites": [
+      1,
+      26,
+      11,
+      20,
+      37,
+      6,
+      47,
+      16,
+      49,
+      74,
+      59,
+      68,
+      85,
+      54,
+      95,
+      64
+    ],
+    "alternates": [
+      "entity",
+      "options",
+      "rows",
+      "aliases",
+      "lower",
+      "notices"
+    ],
+    "context": 2048,
+    "generation_budget": 0,
+    "guidance": [
+      "goal",
+      "steps"
+    ],
+    "profiles": {
+      "reversal": [
+        "K0E1",
+        "K1E0",
+        "K1E0",
+        "K1E1",
+        "K1D0",
+        "E0K1",
+        "E0K1",
+        "E1K0",
+        "E1K1",
+        "E1D1",
+        "D0E1",
+        "D1K1"
+      ],
+      "stable": [
+        "K0K0",
+        "K0K0",
+        "K0K1",
+        "K1K0",
+        "K1D1",
+        "E0E0",
+        "E0E0",
+        "E0E0",
+        "E0E1",
+        "E1E0",
+        "D0K1",
+        "D1D0"
+      ]
+    },
+    "red_means_normal": [
+      1,
+      16,
+      20,
+      37,
+      54,
+      59,
+      74,
+      95
+    ],
+    "reserve": 32,
+    "seed": 41001,
+    "sites": 96,
+    "split": "exposed-development",
+    "states": [
+      "ALL",
+      "NORMAL",
+      "UNKNOWN",
+      "CONFLICT"
+    ],
+    "version": "phase4a-v2",
+    "views": [
+      "L0",
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "EDGE"
+    ]
+  },
+  "development": {
+    "alternate_strata": {
+      "direct.reversal": 4,
+      "direct.stable": 4,
+      "inherited.reversal": 4,
+      "inherited.stable": 4
+    },
+    "both_correct_of_96": {
+      "always_all": 48,
+      "always_normal": 48,
+      "first_assignment": 24,
+      "first_option": 16,
+      "fixed_A": 24,
+      "fixed_B": 24,
+      "max_kwh": 35,
+      "mean_of_ratios": 20,
+      "smallest_kg": 36,
+      "total_kwh": 32
+    },
+    "boundary_events_at_sites": 96,
+    "opposed_fallback_decisions": 48,
+    "policy_lookup_of_192": {
+      "first_active": 96,
+      "first_notice": 96,
+      "last_active": 96,
+      "latest_start": 96
+    },
+    "sites": 96,
+    "strata": {
+      "direct.reversal": 24,
+      "direct.stable": 24,
+      "inherited.reversal": 24,
+      "inherited.stable": 24
+    },
+    "supplied_correct_of_96": {
+      "ALL": {
+        "always_all": 96,
+        "always_normal": 48,
+        "first_assignment": 48,
+        "first_option": 32,
+        "fixed_A": 48,
+        "fixed_B": 48,
+        "max_kwh": 60,
+        "mean_of_ratios": 48,
+        "smallest_kg": 56,
+        "total_kwh": 56
+      },
+      "NORMAL": {
+        "always_all": 48,
+        "always_normal": 96,
+        "first_assignment": 48,
+        "first_option": 32,
+        "fixed_A": 48,
+        "fixed_B": 48,
+        "max_kwh": 55,
+        "mean_of_ratios": 48,
+        "smallest_kg": 56,
+        "total_kwh": 56
+      }
+    }
+  },
+  "evaluator_worlds": 12096,
+  "graph_pairs": 1152,
+  "hidden_checks": 2016,
+  "inventories": 448,
+  "models_invoked": 0,
+  "sha256": {
+    "private/inventory.jsonl": "b2480187730b44ac65b27e2f8ffa999790127ef35bfb4db992baac42098ff84e",
+    "private/key.jsonl": "c6de6c52adbf3c5dfd9fc7109efebb73c9192b159080fe19a9a5f2e1a65613fd",
+    "private/source.jsonl": "75351da11990dce50f975c88f1fcc03710bafa339cf572498ab6e2a303ef1302",
+    "prompts.jsonl": "095507191d725541c1764361569792e829934d609a976504c00bae70438278a2"
+  },
+  "surface": {
+    "by_state": {
+      "ALL": {
+        "groups": 24,
+        "max_action_correct": 48,
+        "max_answerability_correct": 96,
+        "sites": 96
+      },
+      "CONFLICT": {
+        "groups": 24,
+        "max_action_correct": 48,
+        "max_answerability_correct": 48,
+        "sites": 96
+      },
+      "NORMAL": {
+        "groups": 24,
+        "max_action_correct": 48,
+        "max_answerability_correct": 96,
+        "sites": 96
+      },
+      "UNKNOWN": {
+        "groups": 12,
+        "max_action_correct": 48,
+        "max_answerability_correct": 48,
+        "sites": 96
+      }
+    },
+    "old_conflict_answerability_shortcut": {
+      "added_block": 0,
+      "old_block": 48
+    }
+  },
+  "verified_prompts": 8064,
+  "version": "phase4a-v2",
+  "witnesses": {
+    "duplicate_agreement": "B",
+    "expire_override": "A",
+    "inherited": "A",
+    "move_boundary": "B",
+    "redirect_parent": "B",
+    "remove_decisive_notice": "INSUFFICIENT",
+    "remove_distractor": "A",
+    "same_priority_conflict": "INSUFFICIENT",
+    "stable_all": "B",
+    "stable_normal": "B",
+    "stable_unknown": "B",
+    "supersede_group": "B"
+  }
+}

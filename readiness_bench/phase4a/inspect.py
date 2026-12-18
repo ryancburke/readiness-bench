@@ -9,7 +9,7 @@ from .budget import EVIDENCE, PIN
 from .generate import ROOT
 from .panel import VIEWS, load_panel
 
-EXAMPLES = (20, 11, 26, 16)  # two policy paths in each outcome stratum
+EXAMPLES = (20, 11, 64, 74)  # two policy paths in each outcome stratum
 
 
 def assemble(root: Path, output: Path) -> dict:

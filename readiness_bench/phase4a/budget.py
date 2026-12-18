@@ -9,8 +9,8 @@ from ..experiment.pilot import sha
 from .generate import PLAN, ROOT
 from .panel import PUBLIC, VIEWS, load_panel
 
-EVIDENCE = ROOT.parents[1] / "docs" / "phase4a-evidence"
-PIN = "db5d6544a0a1559e97a882ba1cf8c47e57792499388b3e545d7ee5896133a190"
+EVIDENCE = ROOT.parents[1] / "docs" / "phase4a-evidence" / "v2"
+PIN = "85b4f04a4a46b9e2a971fb0c25ebc49e9ed9b803f133d8fe3b67154321c6ea50"
 
 
 def span(values):

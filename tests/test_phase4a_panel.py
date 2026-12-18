@@ -27,9 +27,9 @@ class DevelopmentPanel(unittest.TestCase):
     def test_schedule_and_separation(self):
         self.assertEqual(self.manifest, json.loads((EVIDENCE/"manifest.json").read_bytes()))
         self.assertEqual(self.manifest["design"]["generation_budget"], 0)
-        self.assertEqual(len(self.panel), 4032)
-        self.assertEqual(len({p["prompt"] for p, _ in self.panel}), 4032)
-        self.assertEqual(sum(len(k["worlds"]) for _, k in self.panel), 6048)
+        self.assertEqual(len(self.panel), 8064)
+        self.assertEqual(len({p["prompt"] for p, _ in self.panel}), 8064)
+        self.assertEqual(sum(len(k["worlds"]) for _, k in self.panel), 12096)
         signatures, edges = defaultdict(set), defaultdict(dict)
         for p, k in self.panel:
             self.assertEqual(set(p), {"id", "prompt"})
@@ -40,7 +40,7 @@ class DevelopmentPanel(unittest.TestCase):
             signatures[group].add((k["expected"], k["inventory"]))
             if k["view"] in ("EDGE", "L5"):
                 edges[group, k["guidance"]][k["view"]] = read(p["prompt"]).triples
-        self.assertEqual(len(edges), 576)
+        self.assertEqual(len(edges), 1152)
         self.assertTrue(all(v["EDGE"] == v["L5"] for v in edges.values()))
         self.assertTrue(all(len(v) == 1 for v in signatures.values()))
 
@@ -49,7 +49,7 @@ class DevelopmentPanel(unittest.TestCase):
                   if k["variant"] == "base" and k["guidance"] == "goal"}
         for view in VIEWS:
             counts = Counter()
-            for i in range(1, 49):
+            for i in range(1, 97):
                 items = [source[i, state, view] for state in PLAN["states"]]
                 choices = [k["expected"] for _, k in items]
                 a, n, u, c = choices
@@ -57,8 +57,8 @@ class DevelopmentPanel(unittest.TestCase):
                 self.assertEqual(c, u)
                 self.assertEqual([len(k["worlds"]) for _, k in items], [1, 1, 2, 2])
                 first = read(items[0][0]["prompt"]).facts.assignments[0].line
-                counts[items[0][1]["order"], a, n, first] += 1
-            self.assertEqual(counts, dict.fromkeys(product(ORDERS, LINES, LINES, LINES), 1))
+                counts[items[0][1]["order"], a, n, first, items[0][1]["path"]] += 1
+            self.assertEqual(counts, dict.fromkeys(product(ORDERS, LINES, LINES, LINES, ("direct", "inherited")), 1))
         for p, key in self.panel:
             alt = key["variant"]
             other, base = source[key["site"], key["state"], key["view"]]
@@ -86,21 +86,43 @@ class DevelopmentPanel(unittest.TestCase):
             for variant in [left, right, *known]:
                 self.assertEqual(Counter(n.rule for n in variant.notices), {"ALL": 3, "NORMAL": 3})
 
+    def test_conflict_shortcut_removed_from_every_base_view(self):
+        counts = defaultdict(Counter)
+        old_strategy = Counter()
+        for msg, key in self.panel:
+            if key["variant"] != "base" or key["state"] not in ("CONFLICT", "UNKNOWN"):
+                continue
+            visible = read(msg["prompt"])
+            data = visible.facts
+            direct = any(n.scope == "P1" and n.start <= data.report < n.end for n in data.notices)
+            first = data.assignments[0].line
+            signature = visible.view, visible.steps, key["state"], visible.order, first, direct
+            counts[signature][key["expected"]] += 1
+            if key["state"] == "CONFLICT":
+                guess = direct ^ (first == "A") ^ (visible.order in ("AIB", "IAB", "IBA"))
+                old_strategy[key["site"] <= 48] += int(guess == (key["expected"] != "INSUFFICIENT"))
+        self.assertEqual(len(counts), (12+24)*2*7)
+        for group in counts.values():
+            self.assertEqual(group["A"], group["B"])
+            self.assertEqual(group["INSUFFICIENT"], 2*group["A"])
+        self.assertEqual(old_strategy[True], 48*2*7)
+        self.assertEqual(old_strategy[False], 0)
+
     def test_native_lengths_and_negative_controls(self):
         actual = report(self.root)
         self.assertEqual(actual, json.loads((EVIDENCE/"budget.json").read_bytes()))
         self.assertEqual(set(actual["models"]), {"4b", "14b", "gemma"})
         for data in actual["models"].values():
-            self.assertEqual(data["count"], 4032)
+            self.assertEqual(data["count"], 8064)
             self.assertGreater(data["margin"], 0)
             for factor in ("guidance", *PLAN["alternates"], "UNKNOWN-ALL", "NORMAL-ALL", "CONFLICT-ALL"):
                 d = data["differences"][factor]
                 self.assertEqual(d["equal"], d["n"])
             self.assertGreater(data["differences"]["L5-L4"]["min"], 400)
-        for proxies in self.manifest["development"]["supplied_correct_of_48"].values():
-            self.assertEqual(proxies["mean_of_ratios"], 24)
-            self.assertEqual(proxies["first_assignment"], 24)
-            self.assertEqual(proxies["smallest_kg"], 28)
+        for proxies in self.manifest["development"]["supplied_correct_of_96"].values():
+            self.assertEqual(proxies["mean_of_ratios"], 48)
+            self.assertEqual(proxies["first_assignment"], 48)
+            self.assertEqual(proxies["smallest_kg"], 56)
         with self.assertRaises(ValueError):
             report(self.root, self.root / "manifest.json")
 

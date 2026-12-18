@@ -14,9 +14,9 @@ from .generate import ROOT, SEED
 from .panel import VERSION, VIEWS, load_panel
 
 # Each state has both outcome strata, both authority paths and both guidance levels.
-CASES = ((1, "ALL", "goal"), (37, "ALL", "steps"), (47, "NORMAL", "goal"), (6, "NORMAL", "steps"),
+CASES = ((1, "ALL", "goal"), (37, "ALL", "steps"), (95, "NORMAL", "steps"), (54, "NORMAL", "goal"),
          (26, "UNKNOWN", "steps"), (11, "UNKNOWN", "goal"),
-         (16, "CONFLICT", "steps"), (20, "CONFLICT", "goal"))
+         (64, "CONFLICT", "goal"), (68, "CONFLICT", "steps"))
 FLAGS = ("clear", "question", "fields", "relationship", "policy", "format", "other")
 ACTIONS = (*LINES, ABSTAIN, "SKIP")
 

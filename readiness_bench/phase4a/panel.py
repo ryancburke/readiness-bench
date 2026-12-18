@@ -9,7 +9,7 @@ from random import Random
 
 from ..artifacts import json_bytes, jsonl, write_new
 from ..experiment.pilot import sha
-from .diagnostics import audit_design
+from .diagnostics import audit_design, surface_audit
 from .domain import ABSTAIN, ALL, FLIP, NORMAL, RULES, Decision, World
 from .evaluate import fractions, sql
 from .generate import PLAN, ROOT, SEED, evidence, factories, present, project
@@ -26,12 +26,13 @@ VERSION = PLAN["version"]
 def styles(sites):
     """Balance each layout bit within each pair of physical winners."""
     result = {}
-    for pair in product("AB", repeat=2):
-        group = [s for s in sites if tuple(w.choice for w in s.truth) == pair]
+    for pair, wave in product(product("AB", repeat=2), range(2)):
+        group = [s for s in sites if (s.slot-1)//48 == wave and tuple(w.choice for w in s.truth) == pair]
         flags = []
         for feature in ("energy", "status", "code"):
             values = [True, False]*6
-            Random(f"{SEED}/layout/{pair}/{feature}").shuffle(values)
+            suffix = "/second" if wave else ""
+            Random(f"{SEED}/layout/{pair}/{feature}{suffix}").shuffle(values)
             flags.append(values)
         for site, bits in zip(group, zip(*flags), strict=True):
             result[site.slot] = Display(site.order, False, False, RULES, *bits)
@@ -120,18 +121,19 @@ def build() -> dict[str, bytes]:
                 raise ValueError("different graph assertions or order")
             graph_pairs += 1
     Random(f"{SEED}/order").shuffle(pairs)
-    if len(pairs) != 4032 or len({p["id"] for p, _ in pairs}) != len(pairs):
+    if len(pairs) != 8064 or len({p["id"] for p, _ in pairs}) != len(pairs):
         raise ValueError("duplicate or incomplete panel")
     prompts, keys = zip(*pairs, strict=True)
     main = [k for k in keys if k["variant"] == "base"]
     actions = Counter(k["expected"] for k in main)
-    if actions != {"A": 1008, "B": 1008, ABSTAIN: 672}:
+    if actions != {"A": 2016, "B": 2016, ABSTAIN: 1344}:
         raise ValueError("unbalanced primary actions")
     summary = dict(version=VERSION, design=PLAN, base=len(main), controls=len(keys)-len(main),
                    verified_prompts=len(keys), models_invoked=0, graph_pairs=graph_pairs,
                    hidden_checks=concealed, conflict_checks=conflicts, actions=dict(actions),
                    evaluator_worlds=sum(len(k["worlds"]) for k in keys),
-                   inventories=len(inventory), development=diagnostics, witnesses=verify_examples())
+                   inventories=len(inventory), development=diagnostics, witnesses=verify_examples(),
+                   surface=surface_audit(pairs))
     files = {PUBLIC: jsonl(prompts), PRIVATE: jsonl(keys), "private/source.jsonl": jsonl(sources),
              "private/inventory.jsonl": jsonl(dict(id=k, triples=v) for k, v in sorted(inventory.items()))}
     summary["sha256"] = {name: sha(body) for name, body in files.items()}

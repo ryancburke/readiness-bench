@@ -70,9 +70,10 @@ def sample(rng: Random, winners: tuple, profiles: tuple, change: int):
 def factory(slot, order, a, n, first) -> Factory:
     rng = Random(f"{SEED}/factory/{slot}")
     change = rng.randint(8, 14)
-    block = (slot - 1) // 8
+    wave, block = divmod((slot - 1) // 8, len(ORDERS))
     pool = PLAN["profiles"]["stable" if a == n else "reversal"].copy()
-    Random(f"{SEED}/profiles/{a}/{n}").shuffle(pool)
+    suffix = "/second" if wave else ""
+    Random(f"{SEED}/profiles/{a}/{n}{suffix}").shuffle(pool)
     pair = pool[block * 2 + int(first == "B")]
     events, truth = sample(Random(f"{SEED}/draw/{slot}"), (a, n), (pair[:2], pair[2:]), change)
     old = {"M7": rng.choice(LINES)}
@@ -90,12 +91,14 @@ def factory(slot, order, a, n, first) -> Factory:
     parent = rng.choice(("G1", "G2"))
     old_rule, future_rule = rng.sample(RULES, 2)
     notices = (Notice("N1", "P1", 1, 20, old_rule), Notice("N2", parent, 21, 31, future_rule))
-    direct = ((a == n) ^ (first == "A") ^ (block in (1, 2, 5)))
+    # Complete the missing half of the 3G map's factorial. Without the second
+    # block, scope + first line + order determine agreement on conflict cases.
+    direct = ((a == n) ^ (first == "A") ^ (block in (1, 2, 5)) ^ bool(wave))
     return Factory(slot, order, direct, Evidence(tuple(runs), moves, parent, notices), truth)
 
 
 def factories() -> list[Factory]:
-    cells = product(ORDERS, LINES, LINES, LINES)
+    cells = list(product(ORDERS, LINES, LINES, LINES)) * 2
     return [factory(i, *cell) for i, cell in enumerate(cells, 1)]
 
 
