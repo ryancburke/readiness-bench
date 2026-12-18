@@ -12,6 +12,21 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 3F · Knowing when to defer
+
+The [retrospective audit](docs/phase3f-results.md) separates deciding
+whether to answer from picking the correct line. On the existing
+288 missing-rule presentations, always answering scores 144/288 for
+the first decision. All three models came within one of that count.
+The [new diagnostic panel](docs/phase3f-plan.md) isolates column lookup,
+arithmetic, rate comparison and the effect of explicit decision steps.
+The three local workers passed tokenization checks. No new generations
+are included in the audit.
+
+[Deferral chart](docs/phase3f-deferral.svg) ·
+[Blinded volunteer review](docs/phase3f-review/README.md) ·
+[Offline replay and verification](docs/phase3f-operations.md)
+
 ## Phase 3E · Gemma on the frozen Phase 3D panel
 
 The [local Gemma 3 12B study](docs/phase3e-results.md) compares a third
