@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Readiness Bench · Compare the evidence</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto 4rem;max-width:1760px;padding:clamp(16px,3vw,48px);background:#f2f5f4;color:#142f44;font:16px/1.5 system-ui,sans-serif}
+header,.filters,.line,.meta{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+small,label{font-size:.84rem;font-weight:650;letter-spacing:.025em}
+small{color:#176458}.private{background:#ffead6;color:#804012;padding:.3rem .6rem;border-radius:.375rem}
+h1{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;line-height:1.13;margin:1.1rem 0 .4rem}
+p{margin:.4rem 0 1.25rem}.filters{justify-content:flex-start;align-items:end;gap:1.4rem}
+select,button{display:block;color:inherit;max-width:100%;margin-top:.25rem;font:500 .97rem/1.5 system-ui,sans-serif;background:white;border:1px solid #97ada7;border-radius:.4rem;padding:.54rem .8rem;cursor:pointer}
+button{color:#07584f;background:transparent}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem}
+article,details{border:1px solid #cbd9d5;border-radius:12px;background:white;min-width:0}
+article{border-top:4px solid #08786d;padding:1.2rem}article+article{border-top-color:#41669b}
+details{margin:1rem 0;padding:1rem 1.3rem}
+summary{font-weight:650;cursor:pointer}#answer{font-weight:700;color:#12695f;margin-top:1rem}
+.meta{margin-top:.8rem;color:#43616f;font-size:.86rem}
+.explain{color:#425d6b;font-size:.95rem;margin:.75rem 0}
+pre{margin:0;border-top:1px solid #dfe7e5;padding-top:1rem;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:2;font:14px/1.57 ui-monospace,Menlo,monospace}
+pre::first-line{font-weight:700}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:.6rem;border-bottom:1px solid #ddd}
+@media(max-width:980px){main{grid-template-columns:minmax(0,1fr)}article{padding:.8rem}.table{overflow:auto}}
+</style>
+</head>
+<body>
+<header><small>READINESS BENCH &nbsp; / &nbsp; DEVELOPMENT &nbsp; / &nbsp; 4A</small>
+<small class="private">Contains answer keys · Keep separate from volunteer forms</small></header>
+<h1>Compare the evidence</h1>
+<p>Choose two versions of the same decision. Inspect the joins, field meanings and policy notices before revealing the reference.</p>
+<div class="filters">
+<label>Factory<select id="site"><option value="20">20 · Plant override, reversal</option><option value="11">11 · Inherited, reversal</option>
+<option value="26">26 · Plant override, stable</option><option value="16">16 · Inherited, stable</option></select></label>
+<label>Policy evidence<select id="state"><option value="ALL">All runs</option><option value="NORMAL">Exclude changeovers</option>
+<option value="UNKNOWN">No applicable notice</option><option value="CONFLICT">Conflicting notices</option></select></label>
+<label>Instruction<select id="guidance"><option value="goal">Goal only</option><option value="steps">Explicit steps</option></select></label>
+<button id="graph" type="button">Compare graph and edges</button>
+</div>
+<details id="key"><summary>Reveal the independent reference</summary>
+<div id="answer"></div><div class="table"><table><thead><tr><th>Rule</th><th>A · kWh / kg</th><th>B · kWh / kg</th><th>Higher</th></tr></thead><tbody id="worlds"></tbody></table></div>
+<p>Each row is one admissible interpretation. A disagreement requires INSUFFICIENT. These totals stay out of both prompts.</p></details>
+<main>
+<article><label>Left view<select id="left"></select></label><div class="meta"></div><p class="explain"></p><pre></pre></article>
+<article><label>Right view<select id="right"></select></label><div class="meta"></div><p class="explain"></p><pre></pre></article>
+</main>
+<p>Token counts include the native chat template. The shared inventory identifier binds the underlying assertions. All examples are synthetic. No model responses appear here.</p>
+<script type="application/json" id="cases">@DATA@</script>
+<script>
+const data=JSON.parse(document.getElementById("cases").textContent);
+const names={L0:["Coded export","Decode operational headers and status codes with the legend."],
+ L1:["Descriptive fields","The fields and statuses carry their meanings directly."],
+ L2:["Typed dictionary","Look for the row grain, units and allowed types."],
+ L3:["Explicit relationships","Check the assignment period against each run date."],
+ L4:["Governed metric","Check authority, validity and the two eligibility rules."],
+ L5:["Knowledge graph","Follow typed links through meters, dated assignments and notices."],
+ EDGE:["Edge table","Read the same graph as one assertion per row."]};
+const panels=[...document.querySelectorAll("article")];
+for(const box of panels)for(const [v,[title]] of Object.entries(names))box.querySelector("select").add(new Option(v+" · "+title,v));
+const el=id=>document.getElementById(id);
+function update(){
+ const caseName=["site","state","guidance"].map(id=>el(id).value).join("/");
+ const item=data[caseName];
+ el("key").open=false;
+ el("answer").textContent="Reference action — "+item.expected;
+ el("worlds").replaceChildren();
+ for(const w of item.worlds){
+  const row=el("worlds").insertRow();
+  for(const field of [w.rule,w.a_kwh+" / "+w.a_kg,w.b_kwh+" / "+w.b_kg,w.choice])row.insertCell().textContent=field;
+ }
+ for(const box of panels){
+  const v=box.querySelector("select").value;
+  const {tokens:t,prompt}=item.views[v];
+  box.querySelector(".meta").textContent="Inventory "+item.inventory.slice(0,10)+"   ·   Native tokens   Qwen 4B "+t["4b"]+"  /  14B "+t["14b"]+"  /  Gemma "+t.gemma;
+  box.querySelector(".explain").textContent=names[v][1];
+  box.querySelector("pre").textContent=prompt;
+ }
+}
+el("right").value="L5";
+for(const select of document.querySelectorAll("select"))select.addEventListener("change",update);
+el("graph").addEventListener("click",()=>{el("left").value="L5";el("right").value="EDGE";update();});
+update();
+</script>
+</body>
+</html>
