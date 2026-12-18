@@ -1,0 +1,47 @@
+{
+  "files": {
+    "added_tokens.json": {
+      "git_blob": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+      "size": 707
+    },
+    "config.json": {
+      "git_blob": "38386939cee12ed747ace23c207f2d1f1ea111e5",
+      "size": 939
+    },
+    "merges.txt": {
+      "git_blob": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+      "size": 1671853
+    },
+    "model-00001-of-00002.safetensors": {
+      "sha256": "5795efcfc7c96fd273e600562e8b111bfcc427415de9001d0a07e70cd99cff19",
+      "size": 5354381380
+    },
+    "model-00002-of-00002.safetensors": {
+      "sha256": "2814562d654fe2d541fd4682804a0ccaa400e79701872c8e9f5998cf9481fdf8",
+      "size": 2953517134
+    },
+    "model.safetensors.index.json": {
+      "git_blob": "7ca9a1b8e12ec323d0c74fb3bc3cbf8269aaabdc",
+      "size": 86266
+    },
+    "special_tokens_map.json": {
+      "git_blob": "ac23c0aaa2434523c494330aeb79c58395378103",
+      "size": 613
+    },
+    "tokenizer.json": {
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "size": 11422654
+    },
+    "tokenizer_config.json": {
+      "git_blob": "7345216a0785dc7086e8c245b2a9d3896ce2b756",
+      "size": 9706
+    },
+    "vocab.json": {
+      "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "size": 2776833
+    }
+  },
+  "license": "apache-2.0",
+  "repo": "mlx-community/Qwen3-14B-4bit",
+  "revision": "a4d9b2df59d2c150bef02fcbe0d91046b7ca33a4"
+}
