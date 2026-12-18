@@ -4,21 +4,39 @@ Do more capable foundation models need less data preparation, semantic enrichmen
 and procedural guidance to make equally good business decisions? This independent
 Decision Layer project starts with a controlled synthetic decision.
 
-**Phase 1 is offline.** The pilot generates evidence, verifies reference answers,
-replays JSONL recordings and scores paired decisions. All included responses are
-MOCK controls. We have no model performance, cost or capability results.
+Phases 1 to 2C use synthetic evidence, deterministic checks and MOCK controls.
+Phase 3A adds one recorded local inference pilot. All stages can be checked
+offline without installing a model.
 
 [Protocol v0.1](PROTOCOL.md) defines the primary comparison.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 3A · Local feasibility pilot
+
+The [first local pilot](docs/phase3a-results.md) completed 96 scheduled
+requests across 24 development sites. Every reply reached the output cap
+without a usable decision. The effect of guidance on valid decisions remains
+unknown. Independent human review is pending. Share only blinded worksheets
+with volunteers.
+
+The [prospective plan](docs/phase3a-plan.md) and [runbook](docs/phase3a-operations.md)
+explain the scope, recorded evidence and stopping rule. To audit the actual
+responses offline on macOS or Linux with Python 3.11+ and a new output path,
+run the following from the repository root.
+
+```sh
+python3 -m readiness_bench.experiment reproduce runs/audit-3a
+python3 -m readiness_bench.phase3a_audit runs/audit-3a
+```
+
 ## Phase 2C · Offline experimental design
 
-**Independent review before inference.** The 24-site development pilot has
+**Independent review material.** The 24-site development pilot has
 552 distinct prompts and 1,008 checked interpretations. The new
 [sampling audit](docs/phase2c-results.md) shows that the selection rules
 alone can identify every hidden policy. Keep these cases for diagnostics.
-There are no model results or real inference providers in this branch.
+The Phase 2C driver still accepts only MOCK configurations.
 
 Start with the [research programme](docs/research-programme.md),
 [sampling plan](docs/phase2c-plan.md), [readiness and evidence specification](docs/phase2c-readiness.md)
@@ -273,9 +291,9 @@ Two official margins are below 0.01 kWh/kg. Coded prompts add 52 characters and
 guidance adds 165. These are properties of the synthetic inputs. Token counts
 and model behavior are unmeasured.
 
-Before inference, independently audit the labels and add separately specified
-development cases where shortcuts fail. Freeze model choices, compute and cost
+Before using the Phase 1 panel for inference, independently audit the labels
+and add separate development cases where shortcuts fail. Freeze model choices, compute and cost
 budgets, adequacy and risk thresholds, uncertainty methods and held-out tasks
 before confirmatory work. Thirty sites from one generator cannot establish
-enterprise generality. Model adapters, graph experiments, a results explorer,
+enterprise generality. Further adapters, graph experiments, a results explorer,
 licensing and publication remain future decisions.
