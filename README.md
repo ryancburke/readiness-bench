@@ -12,6 +12,23 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 3D · One decision across three readiness factors
+
+The [fixed-question study](docs/phase3d-results.md) crosses header
+semantics, computational preparation and local policy availability
+on 48 fresh factories. With policies supplied, moving from raw records
+to resolved lines and candidate rates raised Qwen 4B from 51/192 to
+108/192 correct. Qwen 14B went from 97/192 to 96/192 and showed a strong
+preference for A. Neither model reliably followed a change of policy.
+See the [design](docs/phase3d-plan.md), [outcomes chart](docs/phase3d-outcomes.svg),
+[paired results](docs/phase3d-evidence/comparison.json) and
+[offline replay guide](docs/phase3d-operations.md).
+
+```sh
+python3 -m readiness_bench.phase3d create runs/review-3d
+python3 -m readiness_bench.phase3d compare runs/review-3d docs/phase3d-evidence
+```
+
 ## Phase 3C · Component diagnostics
 
 The [two-model results](docs/phase3c-results.md) cover 24 fresh synthetic
