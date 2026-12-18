@@ -1,0 +1,406 @@
+{
+  "block": "4b",
+  "cells": {
+    "R0_base": {
+      "actions": {
+        "A": 19,
+        "B": 5
+      },
+      "correct": 13,
+      "correct_pct_valid": 54.17,
+      "finishes": {
+        "stop": 24
+      },
+      "first_entity": 17,
+      "first_option": 9,
+      "generated_tokens": 48,
+      "outcomes": {
+        "correct_choice": 13,
+        "wrong_choice": 11
+      },
+      "scheduled": 24,
+      "unavailable": 0,
+      "valid": 24
+    },
+    "R0_steps": {
+      "actions": {
+        "A": 15,
+        "B": 9
+      },
+      "correct": 11,
+      "correct_pct_valid": 45.83,
+      "finishes": {
+        "stop": 24
+      },
+      "first_entity": 13,
+      "first_option": 13,
+      "generated_tokens": 48,
+      "outcomes": {
+        "correct_choice": 11,
+        "wrong_choice": 13
+      },
+      "scheduled": 24,
+      "unavailable": 0,
+      "valid": 24
+    },
+    "R1_base": {
+      "actions": {
+        "A": 20,
+        "B": 4
+      },
+      "correct": 12,
+      "correct_pct_valid": 50.0,
+      "finishes": {
+        "stop": 24
+      },
+      "first_entity": 16,
+      "first_option": 8,
+      "generated_tokens": 48,
+      "outcomes": {
+        "correct_choice": 12,
+        "wrong_choice": 12
+      },
+      "scheduled": 24,
+      "unavailable": 0,
+      "valid": 24
+    },
+    "R1_steps": {
+      "actions": {
+        "A": 14,
+        "B": 10
+      },
+      "correct": 12,
+      "correct_pct_valid": 50.0,
+      "finishes": {
+        "stop": 24
+      },
+      "first_entity": 16,
+      "first_option": 13,
+      "generated_tokens": 48,
+      "outcomes": {
+        "correct_choice": 12,
+        "wrong_choice": 12
+      },
+      "scheduled": 24,
+      "unavailable": 0,
+      "valid": 24
+    },
+    "R2_base": {
+      "actions": {
+        "A": 15,
+        "B": 9
+      },
+      "correct": 11,
+      "correct_pct_valid": 45.83,
+      "finishes": {
+        "stop": 24
+      },
+      "first_entity": 17,
+      "first_option": 13,
+      "generated_tokens": 48,
+      "outcomes": {
+        "correct_choice": 11,
+        "wrong_choice": 13
+      },
+      "scheduled": 24,
+      "unavailable": 0,
+      "valid": 24
+    },
+    "R2_steps": {
+      "actions": {
+        "A": 13,
+        "B": 11
+      },
+      "correct": 11,
+      "correct_pct_valid": 45.83,
+      "finishes": {
+        "stop": 24
+      },
+      "first_entity": 17,
+      "first_option": 14,
+      "generated_tokens": 48,
+      "outcomes": {
+        "correct_choice": 11,
+        "wrong_choice": 13
+      },
+      "scheduled": 24,
+      "unavailable": 0,
+      "valid": 24
+    },
+    "R3_base": {
+      "actions": {
+        "A": 13,
+        "B": 11
+      },
+      "correct": 11,
+      "correct_pct_valid": 45.83,
+      "finishes": {
+        "stop": 24
+      },
+      "first_entity": 19,
+      "first_option": 10,
+      "generated_tokens": 48,
+      "outcomes": {
+        "correct_choice": 11,
+        "wrong_choice": 13
+      },
+      "scheduled": 24,
+      "unavailable": 0,
+      "valid": 24
+    },
+    "R3_steps": {
+      "actions": {
+        "A": 12,
+        "B": 12
+      },
+      "correct": 12,
+      "correct_pct_valid": 50.0,
+      "finishes": {
+        "stop": 24
+      },
+      "first_entity": 16,
+      "first_option": 14,
+      "generated_tokens": 48,
+      "outcomes": {
+        "correct_choice": 12,
+        "wrong_choice": 12
+      },
+      "scheduled": 24,
+      "unavailable": 0,
+      "valid": 24
+    }
+  },
+  "hidden": {
+    "R0_reversal": {
+      "actions": {
+        "A": 5,
+        "B": 7
+      },
+      "correct": 0,
+      "correct_pct_valid": 0.0,
+      "finishes": {
+        "stop": 12
+      },
+      "generated_tokens": 24,
+      "outcomes": {
+        "unsupported_choice": 12
+      },
+      "scheduled": 12,
+      "unavailable": 0,
+      "valid": 12
+    },
+    "R0_stable": {
+      "actions": {
+        "A": 6,
+        "B": 6
+      },
+      "correct": 6,
+      "correct_pct_valid": 50.0,
+      "finishes": {
+        "stop": 12
+      },
+      "generated_tokens": 24,
+      "outcomes": {
+        "correct_choice": 6,
+        "wrong_choice": 6
+      },
+      "scheduled": 12,
+      "unavailable": 0,
+      "valid": 12
+    },
+    "R2_reversal": {
+      "actions": {
+        "A": 4,
+        "B": 8
+      },
+      "correct": 0,
+      "correct_pct_valid": 0.0,
+      "finishes": {
+        "stop": 12
+      },
+      "generated_tokens": 24,
+      "outcomes": {
+        "unsupported_choice": 12
+      },
+      "scheduled": 12,
+      "unavailable": 0,
+      "valid": 12
+    },
+    "R2_stable": {
+      "actions": {
+        "A": 7,
+        "B": 5
+      },
+      "correct": 7,
+      "correct_pct_valid": 58.33,
+      "finishes": {
+        "stop": 12
+      },
+      "generated_tokens": 24,
+      "outcomes": {
+        "correct_choice": 7,
+        "wrong_choice": 5
+      },
+      "scheduled": 12,
+      "unavailable": 0,
+      "valid": 12
+    }
+  },
+  "manifest_sha256": "c1b0546417afdb79be747d968e6a95bd8cd950da985f6e41db211474b204c1a5",
+  "preparation_pairs": {
+    "action_changed": 4,
+    "both_correct": 10,
+    "both_unsuccessful": 10,
+    "gain": 1,
+    "loss": 3,
+    "same_physical_choice": 20,
+    "scheduled": 24,
+    "valid_pairs": 24
+  },
+  "presentation_changes": {
+    "R0_entity": {
+      "action_changed": 5,
+      "both_correct": 2,
+      "both_unsuccessful": 1,
+      "gain": 3,
+      "loss": 2,
+      "same_physical_choice": 3,
+      "scheduled": 8,
+      "valid_pairs": 8
+    },
+    "R0_evidence": {
+      "action_changed": 3,
+      "both_correct": 2,
+      "both_unsuccessful": 3,
+      "gain": 1,
+      "loss": 2,
+      "same_physical_choice": 5,
+      "scheduled": 8,
+      "valid_pairs": 8
+    },
+    "R0_options": {
+      "action_changed": 0,
+      "both_correct": 4,
+      "both_unsuccessful": 4,
+      "same_physical_choice": 8,
+      "scheduled": 8,
+      "valid_pairs": 8
+    },
+    "R2_entity": {
+      "action_changed": 6,
+      "both_correct": 2,
+      "gain": 4,
+      "loss": 2,
+      "same_physical_choice": 2,
+      "scheduled": 8,
+      "valid_pairs": 8
+    },
+    "R2_evidence": {
+      "action_changed": 2,
+      "both_correct": 2,
+      "both_unsuccessful": 4,
+      "loss": 2,
+      "same_physical_choice": 6,
+      "scheduled": 8,
+      "valid_pairs": 8
+    },
+    "R2_options": {
+      "action_changed": 5,
+      "both_correct": 2,
+      "both_unsuccessful": 1,
+      "gain": 3,
+      "loss": 2,
+      "same_physical_choice": 3,
+      "scheduled": 8,
+      "valid_pairs": 8
+    }
+  },
+  "records_sha256": "b693cf7264b020e5d6ff302c5f2b4c8af53c33d84e52da16fbe6719edad22d99",
+  "shortcut_successes_out_of_24": {
+    "always_A": 12,
+    "always_B": 12,
+    "exclude_all_changeovers": 18,
+    "first_entity": 12,
+    "first_option": 8,
+    "ignore_dates": 15,
+    "include_all": 18,
+    "least_kg": 15,
+    "most_kwh": 18
+  },
+  "source": "LOCAL/phase3b-v1",
+  "step_pairs": {
+    "R0": {
+      "action_changed": 8,
+      "both_correct": 8,
+      "both_unsuccessful": 8,
+      "gain": 3,
+      "loss": 5,
+      "same_physical_choice": 16,
+      "scheduled": 24,
+      "valid_pairs": 24
+    },
+    "R1": {
+      "action_changed": 6,
+      "both_correct": 9,
+      "both_unsuccessful": 9,
+      "gain": 3,
+      "loss": 3,
+      "same_physical_choice": 18,
+      "scheduled": 24,
+      "valid_pairs": 24
+    },
+    "R2": {
+      "action_changed": 2,
+      "both_correct": 10,
+      "both_unsuccessful": 12,
+      "gain": 1,
+      "loss": 1,
+      "same_physical_choice": 22,
+      "scheduled": 24,
+      "valid_pairs": 24
+    },
+    "R3": {
+      "action_changed": 5,
+      "both_correct": 9,
+      "both_unsuccessful": 10,
+      "gain": 3,
+      "loss": 2,
+      "same_physical_choice": 19,
+      "scheduled": 24,
+      "valid_pairs": 24
+    }
+  },
+  "timing": {
+    "elapsed_s": 175.678
+  },
+  "usage": {
+    "input_tokens": {
+      "max": 545,
+      "median": 410.0,
+      "min": 357,
+      "n": 288,
+      "p95_nearest_rank": 543,
+      "total": 122332
+    },
+    "latency_ms": {
+      "max": 828.967,
+      "median": 583.4195,
+      "min": 538.563,
+      "n": 288,
+      "p95_nearest_rank": 733.344,
+      "total": 175382.337
+    },
+    "output_tokens": {
+      "max": 2,
+      "median": 2.0,
+      "min": 2,
+      "n": 288,
+      "p95_nearest_rank": 2,
+      "total": 576
+    },
+    "peak_bytes": 3046917400,
+    "states": {
+      "completed": 288
+    }
+  }
+}
