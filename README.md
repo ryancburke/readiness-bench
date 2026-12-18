@@ -5,29 +5,43 @@ and procedural guidance to make equally good business decisions? This independen
 Decision Layer project starts with a controlled synthetic decision.
 
 Phases 1 to 2C use synthetic evidence, deterministic checks and MOCK controls.
-Phases 3A, 3A.1 and the first Phase 3B check use one local model.
-All recorded stages can be checked offline without installing a model.
+The recorded local experiments can be checked offline without installing
+a model. Only explicitly requested live runs generate responses.
 
 [Protocol v0.1](PROTOCOL.md) defines the primary comparison.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
-## Phase 3B · Label-swap check paused for review
+## Phase 3B · Counterbalanced study
+
+The [frozen study design](docs/phase3b-comparison-plan.md) crosses four
+data representations with two guidance levels on 24 new sites. The
+[4B baseline](docs/phase3b-baseline-results.md) covers 192 main decisions,
+48 missing-policy cases and 48 additional presentation checks. The
+[worked example](docs/phase3b-example.md) gives all four views of one
+site. The [runbook](docs/phase3b-operations.md) separates offline
+verification from live inference.
+
+```sh
+python3 -m readiness_bench.comparison create runs/review-3b
+python3 -m readiness_bench.comparison audit runs/review-3b 4b docs/phase3b-evidence/4b
+```
+
+### Phase 3B · Earlier label-swap check
 
 The [first 12 calls](docs/phase3b-swap-results.md) tested six fresh
 shipping decisions under two labelings. All replies were valid. Qwen
 followed the same depot in only one of four decisive pairs and chose
 the wrong depot twice in that pair. This triggered the [prespecified
-review rule](docs/phase3b-swap-plan.md). No second model was introduced.
+review rule](docs/phase3b-swap-plan.md). This diagnostic is preserved separately.
 
 ```sh
 python3 -m readiness_bench.label_swap plan
 python3 -m readiness_bench.label_swap audit
 ```
 
-The [original Phase 3B proposal](docs/phase3b-plan.md) describes the
-planned comparison across coded tables, descriptive fields, a semantic
-layer and graph representations. That comparison remains pending.
+The [original Phase 3B proposal](docs/phase3b-plan.md) predates the
+counterbalancing revision.
 
 ## Phase 3A.1 · Response format calibration
 
