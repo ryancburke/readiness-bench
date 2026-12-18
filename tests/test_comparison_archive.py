@@ -38,6 +38,30 @@ class PanelArchiveTests(unittest.TestCase):
         for v in ("R0", "R2"):
             self.assertEqual(stats["hidden"][f"{v}_reversal"]["outcomes"], {"unsupported_choice": 12})
 
+    def test_larger_model_reused_exact_controls(self):
+        path = EVIDENCE / "interface"
+        self.assertEqual(digest(path), "3cd7e4ee57d87d9ae7dad1fc2f808bc332836e8afca8aa95e4ead572cab03eae")
+        stats, rows = audit(self.root, "interface", path)
+        original = []
+        for folder in ("phase3a1-evidence", "phase3b-swap-evidence"):
+            archive = EVIDENCE.parent / folder / "responses.jsonl"
+            original.extend(map(json.loads, archive.read_bytes().splitlines()))
+        for prior, current in zip(original, rows, strict=True):
+            self.assertEqual(current["call"], prior["call"])
+            self.assertEqual(current["prompt_sha256"], prior["prompt_sha256"])
+            self.assertEqual(current["cap"], prior.get("cap", 32))
+            self.assertEqual(current["raw"]["input_tokens"], prior["raw"]["input_tokens"] + 4)
+        self.assertEqual(stats["usage"]["states"], {"completed": 72})
+        self.assertTrue(stats["last_32_pass"])
+        last = stats["calibration"]["last-32"]
+        self.assertEqual((last["valid"], last["correct"]), (12, 8))
+        self.assertEqual(last["groups"]["ratio"]["correct"], 2)
+        swap = stats["swap"]
+        self.assertEqual(swap["review_triggers"], [])
+        self.assertEqual(swap["decisive"]["consistent"], 3)
+        self.assertEqual(swap["decisive"]["both_wrong"], 3)
+        self.assertEqual(swap["ambiguous"]["unsupported"], 2)
+
     def test_reject_modified_archival_responses(self):
         with TemporaryDirectory() as temp:
             path = shutil.copytree(EVIDENCE / "4b", Path(temp) / "recording")
