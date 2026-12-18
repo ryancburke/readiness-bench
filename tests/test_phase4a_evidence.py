@@ -32,7 +32,7 @@ class VisibleEvidenceTests(unittest.TestCase):
 
     def test_parser_needs_only_text(self):
         for view, lower, style in product(PLAN["views"], (True, False), (True, False)):
-            spec = Display("IBA", steps=True, lower=lower, names=("QZ", "KX"), energy_first=style,
+            spec = Display("IBA", steps=True, lower=lower, names=("BLUE", "RED"), energy_first=style,
                            swap_status=style, swap_codes=not style)
             case = read(render(self.raw, view, spec))
             self.assertEqual(case.facts, self.raw)

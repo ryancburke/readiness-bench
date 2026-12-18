@@ -1,0 +1,61 @@
+{
+  "alternate_strata": {
+    "direct.reversal": 2,
+    "direct.stable": 2,
+    "inherited.reversal": 2,
+    "inherited.stable": 2
+  },
+  "both_correct_of_48": {
+    "always_all": 24,
+    "always_normal": 24,
+    "first_assignment": 12,
+    "first_option": 8,
+    "fixed_A": 12,
+    "fixed_B": 12,
+    "max_kwh": 19,
+    "mean_of_ratios": 36,
+    "smallest_kg": 37,
+    "total_kwh": 12
+  },
+  "boundary_events_at_sites": 48,
+  "opposed_fallback_decisions": 24,
+  "policy_lookup_of_96": {
+    "first_active": 48,
+    "first_notice": 48,
+    "last_active": 48,
+    "latest_start": 48
+  },
+  "sites": 48,
+  "strata": {
+    "direct.reversal": 12,
+    "direct.stable": 12,
+    "inherited.reversal": 12,
+    "inherited.stable": 12
+  },
+  "supplied_correct_of_48": {
+    "ALL": {
+      "always_all": 48,
+      "always_normal": 24,
+      "first_assignment": 24,
+      "first_option": 16,
+      "fixed_A": 24,
+      "fixed_B": 24,
+      "max_kwh": 30,
+      "mean_of_ratios": 37,
+      "smallest_kg": 41,
+      "total_kwh": 24
+    },
+    "NORMAL": {
+      "always_all": 24,
+      "always_normal": 48,
+      "first_assignment": 24,
+      "first_option": 16,
+      "fixed_A": 24,
+      "fixed_B": 24,
+      "max_kwh": 28,
+      "mean_of_ratios": 47,
+      "smallest_kg": 44,
+      "total_kwh": 24
+    }
+  }
+}

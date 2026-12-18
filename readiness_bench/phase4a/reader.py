@@ -7,7 +7,7 @@ from . import vocabulary as v
 from .domain import ABSTAIN, RULES, Assignment, Evidence, Notice, Run
 
 Triple = tuple[str, str, str]
-NAMES = (RULES, ("KX", "QZ"), ("QZ", "KX"))
+NAMES = (RULES, ("RED", "BLUE"), ("BLUE", "RED"))
 
 
 @dataclass(frozen=True)
