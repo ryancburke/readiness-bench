@@ -5,12 +5,31 @@ and procedural guidance to make equally good business decisions? This independen
 Decision Layer project starts with a controlled synthetic decision.
 
 Phases 1 to 2C use synthetic evidence, deterministic checks and MOCK controls.
-Phase 3A adds one recorded local inference pilot. All stages can be checked
-offline without installing a model.
+Phase 3A and 3A.1 add a local inference pilot and a separate format
+calibration. All recorded stages can be checked offline without installing
+a model.
 
 [Protocol v0.1](PROTOCOL.md) defines the primary comparison.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
+
+## Phase 3A.1 · Response format calibration
+
+The [calibration](docs/phase3a1-results.md) used the same local model on
+12 new cases in five conditions. All 60 replies met the requested format.
+The prespecified interface returned A on all six shipping calculations,
+including both that required abstention. The [frozen plan](docs/phase3a1-plan.md)
+separates format compliance from decision quality.
+
+```sh
+python3 -m readiness_bench.calibration plan
+python3 -m readiness_bench.calibration audit
+```
+
+The [Phase 3B proposal](docs/phase3b-plan.md) maps out a paired comparison
+of two model configurations across coded tables, descriptive fields, a
+semantic layer and graph representations. It starts with a physical
+label-swap check. No Phase 3B inference has run.
 
 ## Phase 3A · Local feasibility pilot
 
