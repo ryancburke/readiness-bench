@@ -1,0 +1,10 @@
+{
+  "inputs": "c0a7fa0fe9992d4ff3bae0a1ba47bc21ed424f5d3c8718dea176c0e22a5aa8ef",
+  "panel": {
+    "private/key.jsonl": "628a73cb452aa01428d2914674423e6d7ba70d55d7c58a6c994cd92d1cfdd415",
+    "prompts.jsonl": "277c5dc17e452c2b392a25ba45084e11e586fbf6011c7581649e7e30b7e72826"
+  },
+  "prior": "315857e66cbef2ec31d18bc17be1795aa33096e670f772455d4f5e6d2cb40763",
+  "version": "phase3g-v1",
+  "worker": "63c28c105085fa6bc646baba4f938b0b4fd81e1f46de5bc41ee9c56b65d162dd"
+}
