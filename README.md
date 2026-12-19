@@ -12,6 +12,24 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 4A.1b · Meter histories and policy checks
+
+**Stopped for review.** A procedure that ignored later meter IDs and local rule
+labels recovered all 61,320 answers in the previous panel. The separate 4A.1b
+panel holds the first assignment fixed, varies later assignments and tests
+which policy actually governs. Two scheduling methods each generate 48
+synthetic factories with three to five observed meters.
+
+The policy shortcut still gets all 768 base actions right in one view with
+one guidance condition. It gets both actions right on **0 of 96** decisive
+local agreement pairs. Report these comparisons separately. These are checks
+of hand-written procedures. No model or human performance was measured.
+
+[Results and review guide](docs/phase4a1b-results.md) ·
+[Stopping rule](docs/phase4a1b-stop.md) ·
+[Replay offline](docs/phase4a1b-replay.md) ·
+[Decision record](docs/phase4a1b-evidence/stop.json)
+
 ## Phase 4A.1 v2 · Revised benchmark for review
 
 The [six corrections and evidence](docs/phase4a1-corrections.md) address a
