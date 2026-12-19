@@ -10,3 +10,7 @@ Keep 4A.1 closed and 4A.2 intact at 2053264. No prior run is a new observation. 
 6. Regenerate deterministically. Keep prompts, coordinator keys, metadata and synthetic tests separate. Verify pinned predecessor evidence and use new output directories. End with a review hold even if every software check succeeds. Record remaining regularities instead of starting another unrestricted sequence of shortcut searches. A failed gate requires diagnosis and another review before any experiment.
 
 The two tasks have separate sampling units and outcomes. No pooled decision accuracy, model ranking, causal return on investment or flagship comparison may be inferred from this development exercise.
+
+## Development amendment before assembling the panel
+
+The first portfolio sketch put one pending contract only in decisive cases and included only one route to NONE. A structural check of the four states exposed these cues. Move the pre-existing backup, incomplete-register and robust-uncertainty contrasts into the paired grid and add a fully excluded portfolio. This gives eight states per portfolio and two actions of each kind per portfolio. Keep all other network challenges separate. The original seed and the decision rules are unchanged. The two energy bases are balanced independently of the question wording within each six-factory winner stratum. These are exposed design choices.
