@@ -12,7 +12,24 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
-## Phase 4A.1 · Instrument validity review
+## Phase 4A.1 v2 · Revised benchmark for review
+
+The [six corrections and evidence](docs/phase4a1-corrections.md) address a
+procedure that recovered every v1 target while dropping assignment meter
+identifiers and notice start dates. The new panel varies both fields in
+isolation. It keeps the same energy-intensity question, seven representations
+and 96 synthetic development factories. All new checks are offline.
+
+Ignoring notice starts still answers 736 of 768 base actions correctly.
+On the decisive sole-notice pairs it makes 32 unsupported decisions across
+16 factories. These are deterministic diagnostics. There are no new model
+results or human responses. Phase 4A.2 awaits review.
+
+[Rebuild and inspect v2](docs/phase4a1-v2-replay.md) ·
+[Pair checks](docs/phase4a1-evidence/v2/guards.json) ·
+[Verified manifest](docs/phase4a1-evidence/v2/manifest.json)
+
+## Phase 4A.1 v1 · Original instrument validity review
 
 The [offline successor](docs/phase4a1-validity.md) keeps the energy-intensity
 question and introduces paired changes to the parent, dates, authority
