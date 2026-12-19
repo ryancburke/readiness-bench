@@ -1,0 +1,137 @@
+{
+  "counts_sha256": "404f7bf58aa437924a0ee47a275f42f9aa584852aaa595613e2bc111b5208c05",
+  "design": {
+    "allocation_blocks": [
+      "direct",
+      "chain"
+    ],
+    "allocation_states": [
+      "covered",
+      "expired",
+      "unknown",
+      "uneconomic",
+      "backup",
+      "incomplete",
+      "robust",
+      "neither_covered"
+    ],
+    "anchor_blocks": [
+      "dispatch",
+      "calendar"
+    ],
+    "anchor_states": [
+      "group_all",
+      "group_normal",
+      "plant_all",
+      "plant_normal",
+      "missing",
+      "conflict"
+    ],
+    "candidate": [
+      "14b",
+      "L2",
+      "goal"
+    ],
+    "configurations": [
+      "4b",
+      "14b",
+      "gemma"
+    ],
+    "confirmation_generated": false,
+    "context": 2048,
+    "generation_budget": 0,
+    "guidance": [
+      "goal",
+      "steps"
+    ],
+    "network": [
+      "complete",
+      "revoked",
+      "shared_twice",
+      "decoy",
+      "tariff",
+      "late_tariff",
+      "downtime",
+      "tie"
+    ],
+    "predecessor": {
+      "commit": "2053264652c803cf20964ac83282bb6ec80e2ed5",
+      "decision": "267fd664f01d46fb78027732c91b0b7c4dd7930f8b78db6b890a95cbb662f9bf",
+      "manifest": "1feb626bf1179f93d23f08299cfe8e4ea05caacdb759b7f7f3b0ab92d2efde86"
+    },
+    "primary": "anchor_supplied_guidance_L0_L1_light_minus_comparator",
+    "priority": [
+      "agree",
+      "absent",
+      "dispute",
+      "duplicate",
+      "irrelevant"
+    ],
+    "reference": [
+      "4b",
+      "L4",
+      "goal"
+    ],
+    "repair": [
+      "pending",
+      "east",
+      "west"
+    ],
+    "reserve": 96,
+    "revision": [
+      "published_late",
+      "future_start",
+      "draft",
+      "uncertified",
+      "expired_revision"
+    ],
+    "risk_views": [
+      "L2",
+      "L4",
+      "L5"
+    ],
+    "seed": 43031,
+    "split": "exposed-development",
+    "stop": "hold_for_independent_review",
+    "units_per_block": 24,
+    "version": "phase4a3-development-v1",
+    "views": [
+      "L0",
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "EDGE"
+    ]
+  },
+  "files": {
+    "blind/0a5a4f4a4a.html": "16f965ab0d8ae52d0eb0ee289e215434be4900b9ccdacc2421dcd2b62cfe61b4",
+    "blind/0b628e239b.html": "58e02225dd5bac8d9735941bb9bf791d66d648a045ec3357cf1798ae32f7b63e",
+    "blind/25b4f9ec1e.html": "ada7ab1d239eec2d3a2f86002b3a5de9523836c3bd2c328147bc0726997c5f26",
+    "blind/525e574c91.html": "71054b78968e26a8b93b097870e6dc9520d6cc819ef032367434e5e63536975e",
+    "blind/5f541b3dca.html": "1117c673d78139e5f97407fb54123256d90f1e5828f189752f5cd66c2aa4e81a",
+    "blind/7c54752e4c.html": "e295cd5fbb2b090a61688883cbe6db412b56a1a1f590c30f5d4012b7878a3991",
+    "blind/85fc1cd889.html": "854e90c868b5941f020bb0da63b81a2c2f0dce4fec4931c0db8568d5b02ecb27",
+    "blind/8f129ccd36.html": "7efa92a0f9be3bf767473ef95fcba9060ee9860cf08c8174970fc5752d6bc711",
+    "blind/981a28d9a7.html": "520cb5164f2ef492c4ee091f47d8c0e71459d5ea48f3240c950e197d9766b46a",
+    "blind/a710b938b3.html": "ba903bc042163c2fa09f4ec4a42fca4247fa050afbe36ff922478bc90a2dad7b",
+    "blind/efaf310148.html": "50f46703afce1a4d72e0e3b0584aaff454d9e582cd374965c61ad1a89a6147ea",
+    "blind/f080991f01.html": "a2365910a68c51f3a0a190b0796658843d852871047b5041b76b12c472e52abb",
+    "blind/f580664a41.html": "70d0b103066f9b7580f0909dd22cafb684f24678132202cae4edcbc68e0cc574",
+    "blind/f7ae524895.html": "00627941e1b15f5af1fc9b4dd1864739775e6e9795f0398e44894a72c9a6cf1a",
+    "budget.json": "0a6bd9f8bb8f3dfe9493876df1664eb1de0eb429db5dca56c08091d005eda2f5",
+    "design.json": "730bef8454046ae0b9a87fca58be9fd3c9d5105619b27c3065c40ecd0854bb38",
+    "private/inspect.html": "b0b414d454e07da0f6c717d860a13dadfe886458cebd6c3e00d09e8d80811c7f",
+    "private/key.jsonl": "5a5e9f24617557cd0c0fc3975a1d0524057c0c406686e15cd91cecb668c14bbc",
+    "private/pairs.json": "51a67769acb93e3b177817013e878f1670a00e9d2c6212d0a63b0efe9c40e68c",
+    "private/readers.json": "e795571c6e0ba1733a57ded50aa32065db58e69b694855c78a0ce114fa8381f4",
+    "prompts.jsonl": "e1eadf3aa3671b941c4edba90481eb5496e2a72467dfe6cf62ff9a83017c62ec",
+    "rehearsal.json": "dabb63a24580c2e72c2d313cf626a18db2aaa2f3d2e8e8129d0e9bb6423a5839"
+  },
+  "input_sha256": {
+    "assumptions.json": "5c4f59df53db838d52c6e041b4168286944fe20d0b4f93146765c495f7db8615",
+    "design.json": "051cd5d6bcb18add36b11f05ab0ba43b773816ee13090673a72f00e262416999"
+  },
+  "version": "phase4a3-development-v1"
+}

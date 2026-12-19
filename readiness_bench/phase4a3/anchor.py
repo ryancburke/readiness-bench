@@ -132,16 +132,20 @@ def source(site: Factory, state: str, edit="core", *, lower=False):
     data = dict(Run=rows(*values), Assignment=rows(*site.facts.assignments), Revision=versions, **data)
     outcomes = []
     for log, basis in product(alternatives, bases):
-        tickets = tuple(replace_energy(r, (log if i == focus else v[5]) - (v[6] if basis == "net" else 0))
+        tickets = tuple(r._replace(kwh=(log if i == focus else v[5]) - (v[6] if basis == "net" else 0))
                         for i, (r, v) in enumerate(zip(site.facts.runs, values, strict=True)))
         for w in physical(site.lines, tickets):
             if authority.endswith(w.rule) or authority in ("GROUP_CONFLICT", "MISSING"):
                 outcomes.append((basis, w))
-    return data, result(authority, outcomes, lower)
-
-
-def replace_energy(run: Run, amount: int) -> Run:
-    return run._replace(kwh=amount)
+    # Direct ticket decision. The separate public reader uses line_answer and SQL.
+    choices = {w.choice for basis,w in outcomes}
+    require(choices and choices <= {"A","B"}, "unrankable energy ticket")
+    expected = "INSUFFICIENT"
+    if len(choices)==1:
+        winner = next(iter(choices))
+        expected = {"A":"B","B":"A"}[winner] if lower else winner
+    return data, dict(authority=authority, expected=expected,
+                      worlds=[dict(basis=b, **w._asdict()) for b,w in outcomes])
 
 
 @dataclass(frozen=True)

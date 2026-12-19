@@ -14,3 +14,5 @@ The two tasks have separate sampling units and outcomes. No pooled decision accu
 ## Development amendment before assembling the panel
 
 The first portfolio sketch put one pending contract only in decisive cases and included only one route to NONE. A structural check of the four states exposed these cues. Move the pre-existing backup, incomplete-register and robust-uncertainty contrasts into the paired grid and add a fully excluded portfolio. This gives eight states per portfolio and two actions of each kind per portfolio. Keep all other network challenges separate. The original seed and the decision rules are unchanged. The two energy bases are balanced independently of the question wording within each six-factory winner stratum. These are exposed design choices.
+
+A first arithmetic pass made every robust-uncertainty reversal a one-pound difference and every uneconomic pair exactly zero and minus one. Retain those boundary cases on odd portfolio numbers. On even numbers use a wider loss or reversal determined from the original ticket values. Recheck all views and recount native lengths. No seed, site, task or condition was discarded.

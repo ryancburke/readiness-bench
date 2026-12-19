@@ -62,13 +62,15 @@ def source(port: Portfolio, state: str):
 
     # Private ledger adjustments precede the projection. Every net value is in integer pounds.
     if state in ("robust", "downtime", "tie"):
-        shift = net[0]-net[1]+(0 if state == "tie" else 1)
+        margin = 1 if port.site%2 else max(1,net[1]//3)
+        shift = net[0]-net[1]+(0 if state == "tie" else margin)
         downtime[0] += shift
         net[0] -= shift
     if state == "uneconomic":
         for i in (0,1):
-            downtime[i] += net[i]+i
-            net[i] = -i
+            shortfall = i if port.site%2 else max(1,net[i]//4)
+            downtime[i] += net[i]+shortfall
+            net[i] = -shortfall
     if state == "tariff":
         net[0] -= (price[0]-2)*(kwh[0]+kwh[2])//100
     unknown = state in ("unknown","incomplete","robust")

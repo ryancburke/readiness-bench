@@ -1,0 +1,975 @@
+{
+  "columns": [
+    "input",
+    "first notice or contract",
+    "last notice or contract"
+  ],
+  "context": 2048,
+  "exact_length_match": false,
+  "models": {
+    "14b": {
+      "count": 19368,
+      "max_input": 1686,
+      "paired_deltas": {
+        "allocation/compact_graph_minus_labelled": [
+          -29,
+          -27
+        ],
+        "allocation/core_graph_minus_spaced": [
+          -30,
+          -28
+        ],
+        "allocation/edges_minus_graph": [
+          223,
+          267
+        ],
+        "allocation/graph_minus_catalogue": [
+          347,
+          407
+        ],
+        "anchor/compact_graph_minus_labelled": [
+          -19,
+          -18
+        ],
+        "anchor/core_graph_minus_spaced": [
+          -20,
+          -19
+        ],
+        "anchor/edges_minus_graph": [
+          243,
+          243
+        ],
+        "anchor/graph_minus_catalogue": [
+          323,
+          323
+        ]
+      },
+      "ranges": {
+        "allocation/EDGE/core": [
+          [
+            1472,
+            1686
+          ],
+          [
+            1156,
+            1335
+          ],
+          [
+            1291,
+            1505
+          ]
+        ],
+        "allocation/L0/core": [
+          [
+            1153,
+            1290
+          ],
+          [
+            987,
+            1111
+          ],
+          [
+            1026,
+            1163
+          ]
+        ],
+        "allocation/L1/core": [
+          [
+            877,
+            987
+          ],
+          [
+            734,
+            831
+          ],
+          [
+            773,
+            883
+          ]
+        ],
+        "allocation/L2/core": [
+          [
+            899,
+            1009
+          ],
+          [
+            756,
+            853
+          ],
+          [
+            795,
+            905
+          ]
+        ],
+        "allocation/L3/core": [
+          [
+            894,
+            1004
+          ],
+          [
+            751,
+            848
+          ],
+          [
+            790,
+            900
+          ]
+        ],
+        "allocation/L4/core": [
+          [
+            902,
+            1012
+          ],
+          [
+            759,
+            856
+          ],
+          [
+            798,
+            908
+          ]
+        ],
+        "allocation/L4/labelled": [
+          [
+            1167,
+            1267
+          ],
+          [
+            934,
+            1039
+          ],
+          [
+            1022,
+            1123
+          ]
+        ],
+        "allocation/L4/spaced": [
+          [
+            1305,
+            1425
+          ],
+          [
+            1027,
+            1152
+          ],
+          [
+            1135,
+            1256
+          ]
+        ],
+        "allocation/L5/compact": [
+          [
+            1138,
+            1240
+          ],
+          [
+            913,
+            1015
+          ],
+          [
+            997,
+            1099
+          ]
+        ],
+        "allocation/L5/core": [
+          [
+            1249,
+            1419
+          ],
+          [
+            1005,
+            1149
+          ],
+          [
+            1083,
+            1253
+          ]
+        ],
+        "anchor/EDGE/core": [
+          [
+            1323,
+            1369
+          ],
+          [
+            1127,
+            1168
+          ],
+          [
+            1296,
+            1342
+          ]
+        ],
+        "anchor/L0/core": [
+          [
+            1014,
+            1060
+          ],
+          [
+            926,
+            967
+          ],
+          [
+            981,
+            1026
+          ]
+        ],
+        "anchor/L1/core": [
+          [
+            734,
+            780
+          ],
+          [
+            646,
+            687
+          ],
+          [
+            701,
+            746
+          ]
+        ],
+        "anchor/L2/core": [
+          [
+            750,
+            796
+          ],
+          [
+            662,
+            703
+          ],
+          [
+            717,
+            762
+          ]
+        ],
+        "anchor/L3/core": [
+          [
+            748,
+            794
+          ],
+          [
+            660,
+            701
+          ],
+          [
+            715,
+            760
+          ]
+        ],
+        "anchor/L4/core": [
+          [
+            757,
+            803
+          ],
+          [
+            669,
+            710
+          ],
+          [
+            724,
+            769
+          ]
+        ],
+        "anchor/L4/labelled": [
+          [
+            971,
+            986
+          ],
+          [
+            841,
+            861
+          ],
+          [
+            931,
+            946
+          ]
+        ],
+        "anchor/L4/spaced": [
+          [
+            1108,
+            1123
+          ],
+          [
+            954,
+            974
+          ],
+          [
+            1064,
+            1079
+          ]
+        ],
+        "anchor/L5/compact": [
+          [
+            953,
+            968
+          ],
+          [
+            817,
+            837
+          ],
+          [
+            912,
+            927
+          ]
+        ],
+        "anchor/L5/core": [
+          [
+            1080,
+            1126
+          ],
+          [
+            926,
+            967
+          ],
+          [
+            1036,
+            1081
+          ]
+        ]
+      },
+      "spare": 266
+    },
+    "4b": {
+      "count": 19368,
+      "max_input": 1682,
+      "paired_deltas": {
+        "allocation/compact_graph_minus_labelled": [
+          -29,
+          -27
+        ],
+        "allocation/core_graph_minus_spaced": [
+          -30,
+          -28
+        ],
+        "allocation/edges_minus_graph": [
+          223,
+          267
+        ],
+        "allocation/graph_minus_catalogue": [
+          347,
+          407
+        ],
+        "anchor/compact_graph_minus_labelled": [
+          -19,
+          -18
+        ],
+        "anchor/core_graph_minus_spaced": [
+          -20,
+          -19
+        ],
+        "anchor/edges_minus_graph": [
+          243,
+          243
+        ],
+        "anchor/graph_minus_catalogue": [
+          323,
+          323
+        ]
+      },
+      "ranges": {
+        "allocation/EDGE/core": [
+          [
+            1468,
+            1682
+          ],
+          [
+            1156,
+            1335
+          ],
+          [
+            1291,
+            1505
+          ]
+        ],
+        "allocation/L0/core": [
+          [
+            1149,
+            1286
+          ],
+          [
+            987,
+            1111
+          ],
+          [
+            1026,
+            1163
+          ]
+        ],
+        "allocation/L1/core": [
+          [
+            873,
+            983
+          ],
+          [
+            734,
+            831
+          ],
+          [
+            773,
+            883
+          ]
+        ],
+        "allocation/L2/core": [
+          [
+            895,
+            1005
+          ],
+          [
+            756,
+            853
+          ],
+          [
+            795,
+            905
+          ]
+        ],
+        "allocation/L3/core": [
+          [
+            890,
+            1000
+          ],
+          [
+            751,
+            848
+          ],
+          [
+            790,
+            900
+          ]
+        ],
+        "allocation/L4/core": [
+          [
+            898,
+            1008
+          ],
+          [
+            759,
+            856
+          ],
+          [
+            798,
+            908
+          ]
+        ],
+        "allocation/L4/labelled": [
+          [
+            1163,
+            1263
+          ],
+          [
+            934,
+            1039
+          ],
+          [
+            1022,
+            1123
+          ]
+        ],
+        "allocation/L4/spaced": [
+          [
+            1301,
+            1421
+          ],
+          [
+            1027,
+            1152
+          ],
+          [
+            1135,
+            1256
+          ]
+        ],
+        "allocation/L5/compact": [
+          [
+            1134,
+            1236
+          ],
+          [
+            913,
+            1015
+          ],
+          [
+            997,
+            1099
+          ]
+        ],
+        "allocation/L5/core": [
+          [
+            1245,
+            1415
+          ],
+          [
+            1005,
+            1149
+          ],
+          [
+            1083,
+            1253
+          ]
+        ],
+        "anchor/EDGE/core": [
+          [
+            1319,
+            1365
+          ],
+          [
+            1127,
+            1168
+          ],
+          [
+            1296,
+            1342
+          ]
+        ],
+        "anchor/L0/core": [
+          [
+            1010,
+            1056
+          ],
+          [
+            926,
+            967
+          ],
+          [
+            981,
+            1026
+          ]
+        ],
+        "anchor/L1/core": [
+          [
+            730,
+            776
+          ],
+          [
+            646,
+            687
+          ],
+          [
+            701,
+            746
+          ]
+        ],
+        "anchor/L2/core": [
+          [
+            746,
+            792
+          ],
+          [
+            662,
+            703
+          ],
+          [
+            717,
+            762
+          ]
+        ],
+        "anchor/L3/core": [
+          [
+            744,
+            790
+          ],
+          [
+            660,
+            701
+          ],
+          [
+            715,
+            760
+          ]
+        ],
+        "anchor/L4/core": [
+          [
+            753,
+            799
+          ],
+          [
+            669,
+            710
+          ],
+          [
+            724,
+            769
+          ]
+        ],
+        "anchor/L4/labelled": [
+          [
+            967,
+            982
+          ],
+          [
+            841,
+            861
+          ],
+          [
+            931,
+            946
+          ]
+        ],
+        "anchor/L4/spaced": [
+          [
+            1104,
+            1119
+          ],
+          [
+            954,
+            974
+          ],
+          [
+            1064,
+            1079
+          ]
+        ],
+        "anchor/L5/compact": [
+          [
+            949,
+            964
+          ],
+          [
+            817,
+            837
+          ],
+          [
+            912,
+            927
+          ]
+        ],
+        "anchor/L5/core": [
+          [
+            1076,
+            1122
+          ],
+          [
+            926,
+            967
+          ],
+          [
+            1036,
+            1081
+          ]
+        ]
+      },
+      "spare": 270
+    },
+    "gemma": {
+      "count": 19368,
+      "max_input": 1675,
+      "paired_deltas": {
+        "allocation/compact_graph_minus_labelled": [
+          -85,
+          -72
+        ],
+        "allocation/core_graph_minus_spaced": [
+          -86,
+          -73
+        ],
+        "allocation/edges_minus_graph": [
+          223,
+          267
+        ],
+        "allocation/graph_minus_catalogue": [
+          339,
+          399
+        ],
+        "anchor/compact_graph_minus_labelled": [
+          -73,
+          -73
+        ],
+        "anchor/core_graph_minus_spaced": [
+          -74,
+          -74
+        ],
+        "anchor/edges_minus_graph": [
+          243,
+          243
+        ],
+        "anchor/graph_minus_catalogue": [
+          324,
+          324
+        ]
+      },
+      "ranges": {
+        "allocation/EDGE/core": [
+          [
+            1462,
+            1675
+          ],
+          [
+            1158,
+            1336
+          ],
+          [
+            1293,
+            1506
+          ]
+        ],
+        "allocation/L0/core": [
+          [
+            1161,
+            1297
+          ],
+          [
+            999,
+            1122
+          ],
+          [
+            1038,
+            1174
+          ]
+        ],
+        "allocation/L1/core": [
+          [
+            879,
+            988
+          ],
+          [
+            741,
+            837
+          ],
+          [
+            780,
+            889
+          ]
+        ],
+        "allocation/L2/core": [
+          [
+            899,
+            1008
+          ],
+          [
+            761,
+            857
+          ],
+          [
+            800,
+            909
+          ]
+        ],
+        "allocation/L3/core": [
+          [
+            896,
+            1005
+          ],
+          [
+            758,
+            854
+          ],
+          [
+            797,
+            906
+          ]
+        ],
+        "allocation/L4/core": [
+          [
+            900,
+            1009
+          ],
+          [
+            762,
+            858
+          ],
+          [
+            801,
+            910
+          ]
+        ],
+        "allocation/L4/labelled": [
+          [
+            1200,
+            1315
+          ],
+          [
+            972,
+            1087
+          ],
+          [
+            1060,
+            1175
+          ]
+        ],
+        "allocation/L4/spaced": [
+          [
+            1338,
+            1473
+          ],
+          [
+            1065,
+            1200
+          ],
+          [
+            1173,
+            1308
+          ]
+        ],
+        "allocation/L5/compact": [
+          [
+            1128,
+            1230
+          ],
+          [
+            915,
+            1017
+          ],
+          [
+            999,
+            1101
+          ]
+        ],
+        "allocation/L5/core": [
+          [
+            1239,
+            1408
+          ],
+          [
+            1007,
+            1150
+          ],
+          [
+            1085,
+            1254
+          ]
+        ],
+        "anchor/EDGE/core": [
+          [
+            1331,
+            1377
+          ],
+          [
+            1138,
+            1179
+          ],
+          [
+            1307,
+            1353
+          ]
+        ],
+        "anchor/L0/core": [
+          [
+            1030,
+            1076
+          ],
+          [
+            945,
+            986
+          ],
+          [
+            1000,
+            1045
+          ]
+        ],
+        "anchor/L1/core": [
+          [
+            743,
+            789
+          ],
+          [
+            658,
+            699
+          ],
+          [
+            713,
+            758
+          ]
+        ],
+        "anchor/L2/core": [
+          [
+            758,
+            804
+          ],
+          [
+            673,
+            714
+          ],
+          [
+            728,
+            773
+          ]
+        ],
+        "anchor/L3/core": [
+          [
+            757,
+            803
+          ],
+          [
+            672,
+            713
+          ],
+          [
+            727,
+            772
+          ]
+        ],
+        "anchor/L4/core": [
+          [
+            764,
+            810
+          ],
+          [
+            679,
+            720
+          ],
+          [
+            734,
+            779
+          ]
+        ],
+        "anchor/L4/labelled": [
+          [
+            1034,
+            1049
+          ],
+          [
+            895,
+            915
+          ],
+          [
+            995,
+            1010
+          ]
+        ],
+        "anchor/L4/spaced": [
+          [
+            1171,
+            1186
+          ],
+          [
+            1008,
+            1028
+          ],
+          [
+            1128,
+            1143
+          ]
+        ],
+        "anchor/L5/compact": [
+          [
+            961,
+            976
+          ],
+          [
+            828,
+            848
+          ],
+          [
+            923,
+            938
+          ]
+        ],
+        "anchor/L5/core": [
+          [
+            1088,
+            1134
+          ],
+          [
+            937,
+            978
+          ],
+          [
+            1047,
+            1092
+          ]
+        ]
+      },
+      "spare": 277
+    }
+  },
+  "reserve": 96
+}
