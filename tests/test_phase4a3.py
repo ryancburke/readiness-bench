@@ -13,6 +13,8 @@ from unittest.mock import patch
 from readiness_bench.artifacts import jsonl
 from readiness_bench.phase4a3 import PLAN, PROOF, VIEWS
 from readiness_bench.phase4a3 import allocation, anchor, audit, economics, evidence, panel, portfolio, scoring
+from readiness_bench.phase4a3 import paths, sensitivity
+from readiness_bench.artifacts import json_bytes
 from readiness_bench.phase4a3 import __main__ as cli
 
 
@@ -94,6 +96,18 @@ class Phase4A3(unittest.TestCase):
         self.assertEqual(allocation.optimise(allocation.graph(d,count_duplicates=True))["expected"],"B")
         with self.assertRaises(ValueError):
             allocation.optimise(replace(allocation.graph(d),coverage=dict(A="unknown",B="unknown")))
+
+    def test_path_endpoints_without_changing_contracts(self):
+        report=paths.audit()
+        self.assertEqual(json_bytes(report,pretty=True),(PROOF/"path-checks.json").read_bytes())
+        self.assertEqual(report["edited_presentations"],672)
+        self.assertEqual(report["pairs"]["chain"],{"changed":24,"invariant":24})
+
+    def test_unit_resampling_for_cost_contrasts(self):
+        report=sensitivity.sensitivity(self.rows)
+        self.assertEqual(json_bytes(report,pretty=True),(PROOF/"sensitivity.json").read_bytes())
+        self.assertTrue(report["scenarios"]["none"]["1000"]["degenerate"])
+        self.assertGreater(report["scenarios"]["repair"]["1000"]["percentiles"][0],0)
 
     def test_graph_table_and_service_failures(self):
         for task,state in (("anchor","plant_all"),("allocation","covered")):

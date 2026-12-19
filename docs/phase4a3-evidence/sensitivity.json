@@ -1,0 +1,137 @@
+{
+  "draws": 2000,
+  "purpose": "MOCK paired site costs under assumed new deployment. No observed price or performance.",
+  "scenarios": {
+    "coverage": {
+      "1000": {
+        "degenerate": true,
+        "percentiles": [
+          1.76,
+          1.76
+        ],
+        "point": 1.76
+      },
+      "10000": {
+        "degenerate": true,
+        "percentiles": [
+          1.895,
+          1.895
+        ],
+        "point": 1.895
+      },
+      "100000": {
+        "degenerate": true,
+        "percentiles": [
+          1.9085,
+          1.9085
+        ],
+        "point": 1.9085
+      }
+    },
+    "lost_slot": {
+      "1000": {
+        "degenerate": false,
+        "percentiles": [
+          13.482633,
+          16.493592
+        ],
+        "point": 14.94235
+      },
+      "10000": {
+        "degenerate": false,
+        "percentiles": [
+          13.617633,
+          16.628592
+        ],
+        "point": 15.07735
+      },
+      "100000": {
+        "degenerate": false,
+        "percentiles": [
+          13.631133,
+          16.642092
+        ],
+        "point": 15.09085
+      }
+    },
+    "none": {
+      "1000": {
+        "degenerate": true,
+        "percentiles": [
+          -0.12,
+          -0.12
+        ],
+        "point": -0.12
+      },
+      "10000": {
+        "degenerate": true,
+        "percentiles": [
+          0.015,
+          0.015
+        ],
+        "point": 0.015
+      },
+      "100000": {
+        "degenerate": true,
+        "percentiles": [
+          0.0285,
+          0.0285
+        ],
+        "point": 0.0285
+      }
+    },
+    "outages": {
+      "1000": {
+        "degenerate": false,
+        "percentiles": [
+          0.113208,
+          0.185167
+        ],
+        "point": 0.14902083
+      },
+      "10000": {
+        "degenerate": false,
+        "percentiles": [
+          0.248208,
+          0.320167
+        ],
+        "point": 0.28402083
+      },
+      "100000": {
+        "degenerate": false,
+        "percentiles": [
+          0.261708,
+          0.333667
+        ],
+        "point": 0.29752083
+      }
+    },
+    "repair": {
+      "1000": {
+        "degenerate": false,
+        "percentiles": [
+          1.008,
+          1.3605
+        ],
+        "point": 1.18425
+      },
+      "10000": {
+        "degenerate": false,
+        "percentiles": [
+          1.143,
+          1.4955
+        ],
+        "point": 1.31925
+      },
+      "100000": {
+        "degenerate": false,
+        "percentiles": [
+          1.1565,
+          1.509
+        ],
+        "point": 1.33275
+      }
+    }
+  },
+  "units": "manual reviews per decision, candidate minus reference"
+}
