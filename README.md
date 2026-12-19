@@ -14,8 +14,12 @@ the proposed path from coded fields to knowledge graphs.
 
 ## Phase 4A.3 · Investment decisions and governance
 
-**Offline design review. Inference is on hold.** The
-[two decisions](docs/phase4a3-design.md) cover official energy intensity
+**[Critical review of all 24 pairs](docs/phase4a3-review.md).** Keep this
+version as development evidence. Deliberately flawed procedures can solve
+both matched tasks while ignoring some of the knowledge under test. The
+full inference study and any deployment claims remain on hold.
+
+The [two decisions](docs/phase4a3-design.md) cover official energy intensity
 and allocation of a single investigation slot. The [path example](docs/phase4a3-path.html)
 shows why the same contracts can support different investments when equipment
 relationships change. The [risk and cost rehearsal](docs/phase4a3-investment.md)
