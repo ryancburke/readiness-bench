@@ -12,7 +12,32 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
-## Phase 4A.1c · Revised benchmark for review
+## Phase 4A.2 · Experimental design for review
+
+**Phase 4A.1 is closed for development. Inference is on hold.** The
+[design and worked examples](docs/phase4a2-design.md) keep the original
+guidance question and propose a separate test of whether a different
+model can meet the same decision standard with less prepared data.
+The [analysis plan](docs/phase4a2-analysis.md) separates reliability,
+unsupported choices, uncertainty and cost. Its numerical assumptions
+are proposals. No model or reader outcomes have been collected in 4A.2.
+
+The offline rehearsal uses 48 new synthetic factories, 4,032 matched
+actions and 2,512 separate diagnostics. A private inspection page and
+[blinded worksheets](docs/phase4a2-readers.md) use separate factories.
+Use a new output directory. The [replay guide](docs/phase4a2-replay.md)
+covers verification, optional historical checks and reader returns.
+
+```sh
+python3 -B -m readiness_bench.phase4a2 create runs/local-design-4a2
+python3 -B -m readiness_bench.phase4a2 verify runs/local-design-4a2
+```
+
+[Closure decisions](docs/phase4a2-decisions.md) ·
+[Design receipt](docs/phase4a2-evidence/decision.json) ·
+[Assumed risk and cost examples](docs/phase4a2-evidence/planning.json)
+
+## Phase 4A.1c · Archived structural benchmark
 
 The [six corrections](docs/phase4a1c-results.md) retain all 80,136 texts from
 4A.1b. They vary later meter destinations, separate live and expired labels,
@@ -23,7 +48,8 @@ A procedure that solved the entire preceding panel now makes 20,944 action
 errors on the expanded schedule. This is a deterministic check on the same
 96 synthetic factories. It says nothing about actual model performance.
 The [stopping rule](docs/phase4a1c-stop.md) closes this round for review.
-Independent human feedback and Phase 4A.2 remain pending.
+Independent human feedback remains pending. The separate Phase 4A.2
+design preserves these results.
 
 [Rebuild the panel and inspect 24 pairs](docs/phase4a1c-replay.md) ·
 [Pair checks](docs/phase4a1c-evidence/guards.json) ·
