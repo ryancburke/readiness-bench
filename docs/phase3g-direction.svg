@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="484" viewBox="0 0 1140 726" role="img" aria-labelledby="heading summary">
+<title id="heading">One policy word changed Qwen 14B’s comparison</title>
+<desc id="summary">With ALL in the policy line Qwen answered 44 of 96 higher questions correctly and 80 lower questions correctly. With NORMAL those counts were 3 and 96. It chose the smaller value regardless of direction on 93 of 96 NORMAL tables.</desc>
+<rect width="1140" height="726" fill="white"/><g font-family="Helvetica Neue,Helvetica,Arial,sans-serif">
+<text x="39" y="44" text-anchor="start" font-size="18" font-weight="700" fill="#465e6c">READINESS BENCH  /  PHASE 3G</text>
+<text x="1101" y="44" text-anchor="end" font-size="18" font-weight="700" fill="#465e6c">QWEN3-14B  ·  LOCAL 4-BIT</text>
+<text x="37" y="103" text-anchor="start" font-size="44" font-weight="700" fill="#122d42">One policy word changed the comparison</text>
+<text x="39" y="150" text-anchor="start" font-size="24" font-weight="400" fill="#465e6c">The same 96 tables were shown with each label. Each table already gave the official rates.</text>
+<text x="39" y="211" text-anchor="start" font-size="24" font-weight="700" fill="#122d42">Correct answers out of 96</text>
+<text x="438" y="211" text-anchor="start" font-size="24" font-weight="700" fill="#126a75">Label ALL</text>
+<text x="788" y="211" text-anchor="start" font-size="24" font-weight="700" fill="#a13c22">Label NORMAL</text>
+<rect x="39" y="229" width="1062.000" height="2" rx="3" fill="#e7edf1"/>
+<text x="39" y="277" text-anchor="start" font-size="23" font-weight="500" fill="#122d42">Asked for the higher value</text>
+<rect x="438" y="255" width="231.000" height="28" rx="3" fill="#e7edf1"/>
+<rect x="438" y="255" width="105.875" height="28" rx="3" fill="#126a75"/>
+<text x="718" y="278" text-anchor="end" font-size="25" font-weight="700" fill="#126a75">44</text>
+<rect x="788" y="255" width="231.000" height="28" rx="3" fill="#e7edf1"/>
+<rect x="788" y="255" width="7.219" height="28" rx="3" fill="#a13c22"/>
+<text x="1068" y="278" text-anchor="end" font-size="25" font-weight="700" fill="#a13c22">3</text>
+<text x="39" y="329" text-anchor="start" font-size="23" font-weight="500" fill="#122d42">Asked for the lower value</text>
+<rect x="438" y="307" width="231.000" height="28" rx="3" fill="#e7edf1"/>
+<rect x="438" y="307" width="192.500" height="28" rx="3" fill="#126a75"/>
+<text x="718" y="330" text-anchor="end" font-size="25" font-weight="700" fill="#126a75">80</text>
+<rect x="788" y="307" width="231.000" height="28" rx="3" fill="#e7edf1"/>
+<rect x="788" y="307" width="231.000" height="28" rx="3" fill="#a13c22"/>
+<text x="1068" y="330" text-anchor="end" font-size="25" font-weight="700" fill="#a13c22">96</text>
+<text x="39" y="406" text-anchor="start" font-size="24" font-weight="700" fill="#122d42">What happened when the question reversed?</text>
+<rect x="39" y="425" width="1062.000" height="2" rx="3" fill="#e7edf1"/>
+<text x="39" y="473" text-anchor="start" font-size="23" font-weight="500" fill="#122d42">Both directions correct</text>
+<rect x="438" y="451" width="231.000" height="28" rx="3" fill="#e7edf1"/>
+<rect x="438" y="451" width="67.375" height="28" rx="3" fill="#126a75"/>
+<text x="718" y="474" text-anchor="end" font-size="25" font-weight="700" fill="#126a75">28</text>
+<rect x="788" y="451" width="231.000" height="28" rx="3" fill="#e7edf1"/>
+<rect x="788" y="451" width="7.219" height="28" rx="3" fill="#a13c22"/>
+<text x="1068" y="474" text-anchor="end" font-size="25" font-weight="700" fill="#a13c22">3</text>
+<text x="39" y="525" text-anchor="start" font-size="23" font-weight="500" fill="#122d42">Picked the smaller value twice</text>
+<rect x="438" y="503" width="231.000" height="28" rx="3" fill="#e7edf1"/>
+<rect x="438" y="503" width="125.125" height="28" rx="3" fill="#126a75"/>
+<text x="718" y="526" text-anchor="end" font-size="25" font-weight="700" fill="#126a75">52</text>
+<rect x="788" y="503" width="231.000" height="28" rx="3" fill="#e7edf1"/>
+<rect x="788" y="503" width="223.781" height="28" rx="3" fill="#a13c22"/>
+<text x="1068" y="526" text-anchor="end" font-size="25" font-weight="700" fill="#a13c22">93</text>
+<text x="39" y="577" text-anchor="start" font-size="23" font-weight="500" fill="#122d42">Picked the larger value twice</text>
+<rect x="438" y="555" width="231.000" height="28" rx="3" fill="#e7edf1"/>
+<rect x="438" y="555" width="38.500" height="28" rx="3" fill="#126a75"/>
+<text x="718" y="578" text-anchor="end" font-size="25" font-weight="700" fill="#126a75">16</text>
+<rect x="788" y="555" width="231.000" height="28" rx="3" fill="#e7edf1"/>
+<text x="1068" y="578" text-anchor="end" font-size="25" font-weight="700" fill="#a13c22">0</text>
+<rect x="39" y="613" width="1062.000" height="2" rx="3" fill="#e7edf1"/>
+<text x="39" y="651" text-anchor="start" font-size="22" font-weight="500" fill="#122d42">With NORMAL, the model got every “lower” question right but followed both instructions only 3 times.</text>
+<text x="39" y="690" text-anchor="start" font-size="20" font-weight="400" fill="#465e6c">48 factories × 2 tables. The last three rows partition each set of 96 pairs. Alternate presentations excluded.</text>
+</g></svg>

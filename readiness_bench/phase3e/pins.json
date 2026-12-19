@@ -1,0 +1,59 @@
+{
+  "baselines": {
+    "14b": "6d92fb1eccc33fbd76e655ab089c7d47488f2c06da76d8efb0b8ccdbf609ecc5",
+    "4b": "96b086aaa9e89fafc366109785f7bb5a01b15a3852ca24903aacf3b0143170fb"
+  },
+  "files": {
+    "added_tokens.json": {
+      "git_blob": "e17bde03d42feda32d1abfca6d3b598b9a020df7",
+      "sha256": "50b2f405ba56a26d4913fd772089992252d7f942123cc0a034d96424221ba946",
+      "size": 35
+    },
+    "config.json": {
+      "git_blob": "5a51cf14a916b6e2c9062985dfaed717284da0e3",
+      "sha256": "4c9fe5c1c2e72cc8c9dd0d7d7f5a863de7a273ed2d013ff7c9459707257c27b5",
+      "size": 929
+    },
+    "model-00001-of-00002.safetensors": {
+      "sha256": "c2c27928109500639b11e312e02563039dddbffb12da5926e8819b5dfeb84a88",
+      "size": 5367402100
+    },
+    "model-00002-of-00002.safetensors": {
+      "sha256": "7945a54eff12ef4023292933e8443090a27f85840f975e42b6a7d676c0501304",
+      "size": 1818630813
+    },
+    "model.safetensors.index.json": {
+      "git_blob": "3877244ca3148933ce128fa1bca2296bf59f55ab",
+      "sha256": "59605bf538aa43010f2fcb575096f851ab1e635ba51787caeb4fe2cdc0f60702",
+      "size": 132247
+    },
+    "special_tokens_map.json": {
+      "git_blob": "1a6193244714d3d78be48666cb02cdbfac62ad86",
+      "sha256": "2f7b0adf4fb469770bb1490e3e35df87b1dc578246c5e7e6fc76ecf33213a397",
+      "size": 662
+    },
+    "tokenizer.json": {
+      "sha256": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795",
+      "size": 33384568
+    },
+    "tokenizer.model": {
+      "sha256": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c",
+      "size": 4689074
+    },
+    "tokenizer_config.json": {
+      "git_blob": "7bdd14f0eaec30c8d2c56bc9d543587676e19c0f",
+      "sha256": "bfe25c2735e395407beb78456ea9a6984a1f00d8c16fa04a8b75f2a614cf53e1",
+      "size": 1156999
+    }
+  },
+  "inputs": {
+    "interface": "0b3d8f9189bd4b9c26d195a0ee7b8e60cce496fc3fd1476dea6fb967d5e622e4",
+    "panel": "6108e3bbb3145f87c87cbf23bf7d21504a81175dba21ab3137315c1f1cc7f915"
+  },
+  "license": "gemma",
+  "precision": "4-bit, group 64",
+  "repo": "mlx-community/gemma-3-text-12b-it-4bit",
+  "revision": "83eda451975103fff6f11e97bf75cd0f1c61af2c",
+  "version": "phase3e-v1",
+  "worker_sha256": "491da9901deb77bfa0ba6bb02fb4b6927335fd98a326cc5c20f140b3d53f3f74"
+}

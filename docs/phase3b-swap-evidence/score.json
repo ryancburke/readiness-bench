@@ -1,0 +1,146 @@
+{
+  "ambiguous": {
+    "both_abstain": 0,
+    "calls": 4,
+    "pairs": 2,
+    "unavailable": 0,
+    "unsupported": 4
+  },
+  "controls": {
+    "constant_A": {
+      "agreement": 11,
+      "consistent": 0,
+      "correct": 4
+    },
+    "constant_B": {
+      "agreement": 1,
+      "consistent": 0,
+      "correct": 4
+    },
+    "first_row": {
+      "agreement": 7,
+      "consistent": 4,
+      "correct": 4
+    }
+  },
+  "correct": 3,
+  "decisive": {
+    "both_correct": 0,
+    "both_wrong": 1,
+    "calls": 8,
+    "choices": {
+      "A": 7,
+      "B": 1
+    },
+    "consistent": 1,
+    "pairs": 4
+  },
+  "decisive_correct": 3,
+  "finishes": {
+    "stop": 12
+  },
+  "manifest_sha256": "250b6486655179d6ff0680dbd1ea0f7b56b0e7fec2c41456670267aaa530c44b",
+  "outcomes": {
+    "correct_choice": 3,
+    "unsupported_choice": 4,
+    "wrong_choice": 5
+  },
+  "pairs": {
+    "S1": {
+      "actions": [
+        "A",
+        "A"
+      ],
+      "both_correct": false,
+      "expected": [
+        "A",
+        "B"
+      ],
+      "physically_consistent": false,
+      "swapped_choice_in_original_labels": "B"
+    },
+    "S2": {
+      "actions": [
+        "A",
+        "A"
+      ],
+      "both_correct": false,
+      "expected": [
+        "B",
+        "A"
+      ],
+      "physically_consistent": false,
+      "swapped_choice_in_original_labels": "B"
+    },
+    "S3": {
+      "actions": [
+        "B",
+        "A"
+      ],
+      "both_correct": false,
+      "expected": [
+        "A",
+        "B"
+      ],
+      "physically_consistent": true,
+      "swapped_choice_in_original_labels": "B"
+    },
+    "S4": {
+      "actions": [
+        "A",
+        "A"
+      ],
+      "both_correct": false,
+      "expected": [
+        "B",
+        "A"
+      ],
+      "physically_consistent": false,
+      "swapped_choice_in_original_labels": "B"
+    },
+    "S5": {
+      "actions": [
+        "A",
+        "A"
+      ],
+      "both_correct": false,
+      "expected": [
+        "INSUFFICIENT",
+        "INSUFFICIENT"
+      ],
+      "physically_consistent": null,
+      "swapped_choice_in_original_labels": "B"
+    },
+    "S6": {
+      "actions": [
+        "A",
+        "A"
+      ],
+      "both_correct": false,
+      "expected": [
+        "INSUFFICIENT",
+        "INSUFFICIENT"
+      ],
+      "physically_consistent": null,
+      "swapped_choice_in_original_labels": "B"
+    }
+  },
+  "records_sha256": "88c5ac150dd414bda223ae0fa0509a682c150468b434deea6a8637dedbc98312",
+  "review_triggers": [
+    "fewer_than_three_consistent"
+  ],
+  "scheduled": 12,
+  "source": "LOCAL/phase3b-swap-v1",
+  "states": {
+    "completed": 12
+  },
+  "timing": {
+    "elapsed_s": 3.858
+  },
+  "usage_completed": {
+    "input_tokens": 1964,
+    "output_tokens": 24,
+    "peak_bytes": 2706161580
+  },
+  "valid": 12
+}

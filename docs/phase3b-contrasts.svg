@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="474" viewBox="0 0 1040 648" role="img" aria-labelledby="title description">
+<title id="title">Phase 3B paired changes in decision accuracy</title>
+<desc id="description">Percentage points across 24 sites. Dots show estimates. Lines show exploratory 95% intervals from 2,000 paired whole-site bootstrap draws. Positive differences in gains favor a larger gain for 4B.</desc>
+<rect width="1040" height="648" fill="#ffffff"/>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#14293b">
+<text x="26" y="41" text-anchor="start" font-size="29" font-weight="700" fill="#14293b">How decision accuracy changed</text>
+<text x="26" y="73" text-anchor="start" font-size="18" font-weight="400" fill="#42596a">Percentage points across 24 paired sites</text>
+<text x="829" y="73" text-anchor="end" font-size="16" font-weight="600" fill="#42596a">Change</text>
+<text x="1013" y="73" text-anchor="end" font-size="16" font-weight="600" fill="#42596a">95% interval</text>
+<text x="305.0" y="103" text-anchor="middle" font-size="16" font-weight="600" fill="#42596a">−40</text>
+<text x="409.5" y="103" text-anchor="middle" font-size="16" font-weight="600" fill="#42596a">−20</text>
+<text x="514.0" y="103" text-anchor="middle" font-size="16" font-weight="600" fill="#42596a">0</text>
+<text x="618.5" y="103" text-anchor="middle" font-size="16" font-weight="600" fill="#42596a">+20</text>
+<text x="723.0" y="103" text-anchor="middle" font-size="16" font-weight="600" fill="#42596a">+40</text>
+<rect x="14" y="116" width="1012" height="38" rx="4" fill="#eaf1f5"/>
+<text x="26" y="141" text-anchor="start" font-size="18" font-weight="600" fill="#14293b">Coded tables to typed semantics  ·  R2 minus R0, goal only</text>
+<line x1="305.0" x2="305.0" y1="154" y2="301" stroke="#d7e2e8" stroke-width="1"/>
+<line x1="409.5" x2="409.5" y1="154" y2="301" stroke="#d7e2e8" stroke-width="1"/>
+<line x1="514.0" x2="514.0" y1="154" y2="301" stroke="#718596" stroke-width="2"/>
+<line x1="618.5" x2="618.5" y1="154" y2="301" stroke="#d7e2e8" stroke-width="1"/>
+<line x1="723.0" x2="723.0" y1="154" y2="301" stroke="#d7e2e8" stroke-width="1"/>
+<text x="26" y="185" text-anchor="start" font-size="18" font-weight="500" fill="#14293b">4B gain</text>
+<line x1="383.38" x2="557.54" y1="178" y2="178" stroke="#116f71" stroke-width="4"/>
+<line x1="383.38" x2="383.38" y1="172" y2="184" stroke="#116f71" stroke-width="2"/>
+<line x1="557.54" x2="557.54" y1="172" y2="184" stroke="#116f71" stroke-width="2"/>
+<circle cx="470.46" cy="178" r="7" stroke="white" stroke-width="1.5" fill="#116f71"/>
+<text x="829" y="185" text-anchor="end" font-size="19" font-weight="700" fill="#116f71">−8.3</text>
+<text x="1013" y="185" text-anchor="end" font-size="17" font-weight="400" fill="#243e54">−25.0 to +8.3</text>
+<text x="26" y="234" text-anchor="start" font-size="18" font-weight="500" fill="#14293b">14B gain</text>
+<line x1="448.69" x2="579.31" y1="227" y2="227" stroke="#116f71" stroke-width="4"/>
+<line x1="448.69" x2="448.69" y1="221" y2="233" stroke="#116f71" stroke-width="2"/>
+<line x1="579.31" x2="579.31" y1="221" y2="233" stroke="#116f71" stroke-width="2"/>
+<circle cx="514.0" cy="227" r="7" stroke="white" stroke-width="1.5" fill="#116f71"/>
+<text x="829" y="234" text-anchor="end" font-size="19" font-weight="700" fill="#116f71">0.0</text>
+<text x="1013" y="234" text-anchor="end" font-size="17" font-weight="400" fill="#243e54">−12.5 to +12.5</text>
+<text x="26" y="283" text-anchor="start" font-size="18" font-weight="500" fill="#14293b">4B gain minus 14B gain</text>
+<line x1="361.6" x2="579.31" y1="276" y2="276" stroke="#684189" stroke-width="4"/>
+<line x1="361.6" x2="361.6" y1="270" y2="282" stroke="#684189" stroke-width="2"/>
+<line x1="579.31" x2="579.31" y1="270" y2="282" stroke="#684189" stroke-width="2"/>
+<circle cx="470.46" cy="276" r="7" stroke="white" stroke-width="1.5" fill="#684189"/>
+<text x="829" y="283" text-anchor="end" font-size="19" font-weight="700" fill="#684189">−8.3</text>
+<text x="1013" y="283" text-anchor="end" font-size="17" font-weight="400" fill="#243e54">−29.2 to +12.5</text>
+<rect x="14" y="307" width="1012" height="38" rx="4" fill="#eaf1f5"/>
+<text x="26" y="332" text-anchor="start" font-size="18" font-weight="600" fill="#14293b">Adding procedural steps  ·  average across R0 and R1</text>
+<line x1="305.0" x2="305.0" y1="345" y2="492" stroke="#d7e2e8" stroke-width="1"/>
+<line x1="409.5" x2="409.5" y1="345" y2="492" stroke="#d7e2e8" stroke-width="1"/>
+<line x1="514.0" x2="514.0" y1="345" y2="492" stroke="#718596" stroke-width="2"/>
+<line x1="618.5" x2="618.5" y1="345" y2="492" stroke="#d7e2e8" stroke-width="1"/>
+<line x1="723.0" x2="723.0" y1="345" y2="492" stroke="#d7e2e8" stroke-width="1"/>
+<text x="26" y="376" text-anchor="start" font-size="18" font-weight="500" fill="#14293b">4B gain</text>
+<line x1="394.26" x2="590.2" y1="369" y2="369" stroke="#116f71" stroke-width="4"/>
+<line x1="394.26" x2="394.26" y1="363" y2="375" stroke="#116f71" stroke-width="2"/>
+<line x1="590.2" x2="590.2" y1="363" y2="375" stroke="#116f71" stroke-width="2"/>
+<circle cx="492.23" cy="369" r="7" stroke="white" stroke-width="1.5" fill="#116f71"/>
+<text x="829" y="376" text-anchor="end" font-size="19" font-weight="700" fill="#116f71">−4.2</text>
+<text x="1013" y="376" text-anchor="end" font-size="17" font-weight="400" fill="#243e54">−22.9 to +14.6</text>
+<text x="26" y="425" text-anchor="start" font-size="18" font-weight="500" fill="#14293b">14B gain</text>
+<line x1="470.46" x2="557.54" y1="418" y2="418" stroke="#116f71" stroke-width="4"/>
+<line x1="470.46" x2="470.46" y1="412" y2="424" stroke="#116f71" stroke-width="2"/>
+<line x1="557.54" x2="557.54" y1="412" y2="424" stroke="#116f71" stroke-width="2"/>
+<circle cx="514.0" cy="418" r="7" stroke="white" stroke-width="1.5" fill="#116f71"/>
+<text x="829" y="425" text-anchor="end" font-size="19" font-weight="700" fill="#116f71">0.0</text>
+<text x="1013" y="425" text-anchor="end" font-size="17" font-weight="400" fill="#243e54">−8.3 to +8.3</text>
+<text x="26" y="474" text-anchor="start" font-size="18" font-weight="500" fill="#14293b">4B gain minus 14B gain</text>
+<line x1="372.49" x2="601.08" y1="467" y2="467" stroke="#684189" stroke-width="4"/>
+<line x1="372.49" x2="372.49" y1="461" y2="473" stroke="#684189" stroke-width="2"/>
+<line x1="601.08" x2="601.08" y1="461" y2="473" stroke="#684189" stroke-width="2"/>
+<circle cx="492.23" cy="467" r="7" stroke="white" stroke-width="1.5" fill="#684189"/>
+<text x="829" y="474" text-anchor="end" font-size="19" font-weight="700" fill="#684189">−4.2</text>
+<text x="1013" y="474" text-anchor="end" font-size="17" font-weight="400" fill="#243e54">−27.1 to +16.7</text>
+<rect x="14" y="498" width="1012" height="38" rx="4" fill="#eaf1f5"/>
+<text x="26" y="523" text-anchor="start" font-size="18" font-weight="600" fill="#14293b">Substitution  ·  goal only</text>
+<line x1="305.0" x2="305.0" y1="536" y2="585" stroke="#d7e2e8" stroke-width="1"/>
+<line x1="409.5" x2="409.5" y1="536" y2="585" stroke="#d7e2e8" stroke-width="1"/>
+<line x1="514.0" x2="514.0" y1="536" y2="585" stroke="#718596" stroke-width="2"/>
+<line x1="618.5" x2="618.5" y1="536" y2="585" stroke="#d7e2e8" stroke-width="1"/>
+<line x1="723.0" x2="723.0" y1="536" y2="585" stroke="#d7e2e8" stroke-width="1"/>
+<text x="26" y="567" text-anchor="start" font-size="18" font-weight="500" fill="#14293b">14B R0 minus 4B R2</text>
+<line x1="405.15" x2="666.4" y1="560" y2="560" stroke="#684189" stroke-width="4"/>
+<line x1="405.15" x2="405.15" y1="554" y2="566" stroke="#684189" stroke-width="2"/>
+<line x1="666.4" x2="666.4" y1="554" y2="566" stroke="#684189" stroke-width="2"/>
+<circle cx="535.77" cy="560" r="7" stroke="white" stroke-width="1.5" fill="#684189"/>
+<text x="829" y="567" text-anchor="end" font-size="19" font-weight="700" fill="#684189">+4.2</text>
+<text x="1013" y="567" text-anchor="end" font-size="17" font-weight="400" fill="#243e54">−20.8 to +29.2</text>
+<line x1="26" x2="1013" y1="598" y2="598" stroke="#c4d2da" stroke-width="1"/>
+<text x="26" y="627" text-anchor="start" font-size="16" font-weight="400" fill="#42596a">Dots show estimates. Lines show exploratory intervals from 2,000 stratified whole-site bootstrap samples.</text>
+</g>
+</svg>

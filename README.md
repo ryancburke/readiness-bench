@@ -4,21 +4,186 @@ Do more capable foundation models need less data preparation, semantic enrichmen
 and procedural guidance to make equally good business decisions? This independent
 Decision Layer project starts with a controlled synthetic decision.
 
-**Phase 1 is offline.** The pilot generates evidence, verifies reference answers,
-replays JSONL recordings and scores paired decisions. All included responses are
-MOCK controls. We have no model performance, cost or capability results.
+Phases 1 to 2C use synthetic evidence, deterministic checks and MOCK controls.
+The recorded local experiments can be checked offline without installing
+a model. Only explicitly requested live runs generate responses.
 
 [Protocol v0.1](PROTOCOL.md) defines the primary comparison.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 3G · Qwen 14B and the direction of comparison
+
+The [576-call local diagnostic](docs/phase3g-results.md) crossed the
+requested direction and displayed policy while holding each table fixed.
+Qwen 14B answered both directions correctly on 28/96 tables with ALL
+and 3/96 with NORMAL. With ALL, reversing rows changed 14/16 higher
+choices on the matched subset, even though accuracy stayed the same.
+All 144 exact repeats matched Phase 3F.
+
+The [proposed L0–L5 experiment](docs/phase3g-readiness-map.md) maps
+coded columns through governed definitions to an ontology and knowledge
+graph. It separates presenting the same facts from adding knowledge
+and performing calculations upstream. The proposal awaits review.
+
+[Chart](docs/phase3g-direction.svg) ·
+[Frozen design](docs/phase3g-plan.md) ·
+[Paired estimates](docs/phase3g-evidence/14b/score.json) ·
+[Offline replay](docs/phase3g-replay.md)
+
+## Phase 3F · Local diagnostics on three models
+
+The [2,592-call study](docs/phase3f-live-results.md) tests how a model
+uses an official metric, selects a policy and responds to explicit
+steps. Gemma 12B got 90/96 decisions right when supplied the official
+rates, 65/96 with both candidate columns and 50/96 with eligible totals.
+Qwen 14B selected the lower value on 46/48 single-rate NORMAL cases.
+These results leave the general model substitution question open.
+
+[Results chart](docs/phase3f-live.svg) ·
+[Paired estimates](docs/phase3f-evidence/comparison.json) ·
+[Supplementary comparisons](docs/phase3f-substitution.md) ·
+[Offline replay](docs/phase3f-live-replay.md)
+
+### Phase 3F · Earlier audit of when to defer
+
+The [retrospective audit](docs/phase3f-results.md) separates deciding
+whether to answer from picking the correct line. On the existing
+288 missing-rule presentations, always answering scores 144/288 for
+the first decision. All three models came within one of that count.
+The [new diagnostic panel](docs/phase3f-plan.md) isolates column lookup,
+arithmetic, rate comparison and the effect of explicit decision steps.
+The three local workers passed tokenization checks. No new generations
+are included in the audit.
+
+[Deferral chart](docs/phase3f-deferral.svg) ·
+[Blinded volunteer review](docs/phase3f-review/README.md) ·
+[Offline replay and verification](docs/phase3f-operations.md)
+
+## Phase 3E · Gemma on the frozen Phase 3D panel
+
+The [local Gemma 3 12B study](docs/phase3e-results.md) compares a third
+configuration with both preserved Qwen runs. With the local rule supplied,
+Gemma got 37/96 decisions right on coded raw data and 62/96 with named
+columns, resolved lines and calculated rates. Prepared Qwen 4B got 57/96.
+When the rule was missing and could change the winner, all three models
+made unsupported choices on 48/48 presentations with rates. The study
+shows why the cost of errors and deferrals matters to the investment question.
+
+[Frozen plan](docs/phase3e-plan.md) · [Outcomes chart](docs/phase3e-outcomes.svg)
+· [Paired comparisons](docs/phase3e-evidence/comparison.json)
+· [Offline replay](docs/phase3e-operations.md)
+
+## Phase 3D · One decision across three readiness factors
+
+The [fixed-question study](docs/phase3d-results.md) crosses header
+semantics, computational preparation and local policy availability
+on 48 fresh factories. With policies supplied, moving from raw records
+to resolved lines and candidate rates raised Qwen 4B from 51/192 to
+108/192 correct. Qwen 14B went from 97/192 to 96/192 and showed a strong
+preference for A. Neither model reliably followed a change of policy.
+See the [design](docs/phase3d-plan.md), [outcomes chart](docs/phase3d-outcomes.svg),
+[paired results](docs/phase3d-evidence/comparison.json) and
+[offline replay guide](docs/phase3d-operations.md).
+
+```sh
+python3 -m readiness_bench.phase3d create runs/review-3d
+python3 -m readiness_bench.phase3d compare runs/review-3d docs/phase3d-evidence
+```
+
+## Phase 3C · Component diagnostics
+
+The [two-model results](docs/phase3c-results.md) cover 24 fresh synthetic
+factories. Both models scored 13/24 on dated lookups. Providing the
+assignment for the requested day raised 4B to 22/24 and 14B to 24/24.
+Both scored 11/24 on the complete typed task. See the [task chart](docs/phase3c-diagnostics.svg),
+[frozen design](docs/phase3c-plan.md), [paired estimates](docs/phase3c-evidence/comparison.json)
+and [replay guide](docs/phase3c-operations.md). The following commands
+replay both recorded configurations offline using a new output directory.
+
+```sh
+python3 -m readiness_bench.phase3c create runs/review-3c
+python3 -m readiness_bench.phase3c compare runs/review-3c docs/phase3c-evidence
+```
+
+## Phase 3B · Counterbalanced study
+
+The [paired local results](docs/phase3b-comparison-results.md) compare
+Qwen3-4B-Instruct-2507 with Qwen3-14B in non-thinking mode, both at
+4 bits. On the 192 supplied-policy decisions, 4B got 93 right and 14B
+got 90 right. Choosing a fixed letter would get 96 right. The results
+do not establish that a larger model can replace semantic preparation.
+See the [paired estimates](docs/phase3b-evidence/comparison.json) and
+[uncertainty chart](docs/phase3b-contrasts.svg).
+
+The [frozen study design](docs/phase3b-comparison-plan.md) crosses four
+data representations with two guidance levels on 24 new sites. The
+[4B baseline](docs/phase3b-baseline-results.md) covers 192 main decisions,
+48 missing-policy cases and 48 additional presentation checks. The
+[worked example](docs/phase3b-example.md) gives all four views of one
+site. The [runbook](docs/phase3b-operations.md) separates offline
+verification from live inference.
+
+```sh
+python3 -m readiness_bench.comparison create runs/review-3b
+python3 -m readiness_bench.comparison audit runs/review-3b 4b docs/phase3b-evidence/4b
+python3 -m readiness_bench.comparison compare runs/review-3b docs/phase3b-evidence
+```
+
+### Phase 3B · Earlier label-swap check
+
+The [first 12 calls](docs/phase3b-swap-results.md) tested six fresh
+shipping decisions under two labelings. All replies were valid. Qwen
+followed the same depot in only one of four decisive pairs and chose
+the wrong depot twice in that pair. This triggered the [prespecified
+review rule](docs/phase3b-swap-plan.md). This diagnostic is preserved separately.
+
+```sh
+python3 -m readiness_bench.label_swap plan
+python3 -m readiness_bench.label_swap audit
+```
+
+The [original Phase 3B proposal](docs/phase3b-plan.md) predates the
+counterbalancing revision.
+
+## Phase 3A.1 · Response format calibration
+
+The [calibration](docs/phase3a1-results.md) used the same local model on
+12 new cases in five conditions. All 60 replies met the requested format.
+The prespecified interface returned A on all six shipping calculations,
+including both that required abstention. The [frozen plan](docs/phase3a1-plan.md)
+separates format compliance from decision quality.
+
+```sh
+python3 -m readiness_bench.calibration plan
+python3 -m readiness_bench.calibration audit
+```
+
+## Phase 3A · Local feasibility pilot
+
+The [first local pilot](docs/phase3a-results.md) completed 96 scheduled
+requests across 24 development sites. Every reply reached the output cap
+without a usable decision. The effect of guidance on valid decisions remains
+unknown. Independent human review is pending. Share only blinded worksheets
+with volunteers.
+
+The [prospective plan](docs/phase3a-plan.md) and [runbook](docs/phase3a-operations.md)
+explain the scope, recorded evidence and stopping rule. To audit the actual
+responses offline on macOS or Linux with Python 3.11+ and a new output path,
+run the following from the repository root.
+
+```sh
+python3 -m readiness_bench.experiment reproduce runs/audit-3a
+python3 -m readiness_bench.phase3a_audit runs/audit-3a
+```
+
 ## Phase 2C · Offline experimental design
 
-**Independent review before inference.** The 24-site development pilot has
+**Independent review material.** The 24-site development pilot has
 552 distinct prompts and 1,008 checked interpretations. The new
 [sampling audit](docs/phase2c-results.md) shows that the selection rules
 alone can identify every hidden policy. Keep these cases for diagnostics.
-There are no model results or real inference providers in this branch.
+The Phase 2C driver still accepts only MOCK configurations.
 
 Start with the [research programme](docs/research-programme.md),
 [sampling plan](docs/phase2c-plan.md), [readiness and evidence specification](docs/phase2c-readiness.md)
@@ -273,9 +438,9 @@ Two official margins are below 0.01 kWh/kg. Coded prompts add 52 characters and
 guidance adds 165. These are properties of the synthetic inputs. Token counts
 and model behavior are unmeasured.
 
-Before inference, independently audit the labels and add separately specified
-development cases where shortcuts fail. Freeze model choices, compute and cost
+Before using the Phase 1 panel for inference, independently audit the labels
+and add separate development cases where shortcuts fail. Freeze model choices, compute and cost
 budgets, adequacy and risk thresholds, uncertainty methods and held-out tasks
 before confirmatory work. Thirty sites from one generator cannot establish
-enterprise generality. Model adapters, graph experiments, a results explorer,
+enterprise generality. Further adapters, graph experiments, a results explorer,
 licensing and publication remain future decisions.

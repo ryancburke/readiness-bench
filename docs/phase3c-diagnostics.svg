@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="624" viewBox="0 0 1000 821" role="img" aria-labelledby="title description">
+<title id="title">Phase 3C decision accuracy by task, 24 sites per condition</title>
+<desc id="description">Qwen 4B and 14B on eleven tasks with one correct line. A fixed letter gets twelve right. Separate abstention results are in the report.</desc>
+<rect width="1000" height="821" fill="#ffffff"/>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<text x="24" y="41" text-anchor="start" font-size="30" font-weight="700" fill="#14293b">Which tasks could each model solve?</text>
+<text x="24" y="76" text-anchor="start" font-size="20" font-weight="400" fill="#435d72">Correct decisions on 24 factories per task</text>
+<circle cx="809" cy="72" r="6.8" fill="#00665f"/>
+<text x="823" y="79" text-anchor="start" font-size="21" font-weight="700" fill="#00665f">4B</text>
+<path d="M906,64 l8,8 -8,8 -8,-8 Z" fill="#764694"/>
+<text x="920" y="79" text-anchor="start" font-size="21" font-weight="700" fill="#764694">14B</text>
+<text x="316" y="108" text-anchor="middle" font-size="17" font-weight="600" fill="#435d72">0</text>
+<text x="388" y="108" text-anchor="middle" font-size="17" font-weight="600" fill="#435d72">4</text>
+<text x="460" y="108" text-anchor="middle" font-size="17" font-weight="600" fill="#435d72">8</text>
+<text x="532" y="108" text-anchor="middle" font-size="17" font-weight="600" fill="#435d72">12</text>
+<text x="604" y="108" text-anchor="middle" font-size="17" font-weight="600" fill="#435d72">16</text>
+<text x="676" y="108" text-anchor="middle" font-size="17" font-weight="600" fill="#435d72">20</text>
+<text x="748" y="108" text-anchor="middle" font-size="17" font-weight="600" fill="#435d72">24</text>
+<rect x="14" y="121" width="972" height="34" rx="3" fill="#eaf1f5"/>
+<text x="25" y="145" text-anchor="start" font-size="18" font-weight="600" fill="#14293b">Reading fields</text>
+<line x1="316" x2="316" y1="155" y2="241" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="388" x2="388" y1="155" y2="241" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="460" x2="460" y1="155" y2="241" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="532" x2="532" y1="155" y2="241" stroke="#657b8c" stroke-width="2.5"/>
+<line x1="604" x2="604" y1="155" y2="241" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="676" x2="676" y1="155" y2="241" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="748" x2="748" y1="155" y2="241" stroke="#d7e3e9" stroke-width="1"/>
+<text x="25" y="183" text-anchor="start" font-size="19" font-weight="400" fill="#14293b">Coded with key</text>
+<circle cx="550" cy="170" r="6.8" fill="#00665f"/>
+<text x="828" y="184" text-anchor="middle" font-size="21" font-weight="700" fill="#00665f">13</text>
+<path d="M676,176 l8,8 -8,8 -8,-8 Z" fill="#764694"/>
+<text x="925" y="184" text-anchor="middle" font-size="21" font-weight="700" fill="#764694">20</text>
+<text x="25" y="226" text-anchor="start" font-size="19" font-weight="400" fill="#14293b">Descriptive headers</text>
+<circle cx="568" cy="213" r="6.8" fill="#00665f"/>
+<text x="828" y="227" text-anchor="middle" font-size="21" font-weight="700" fill="#00665f">14</text>
+<path d="M604,219 l8,8 -8,8 -8,-8 Z" fill="#764694"/>
+<text x="925" y="227" text-anchor="middle" font-size="21" font-weight="700" fill="#764694">16</text>
+<rect x="14" y="246" width="972" height="34" rx="3" fill="#eaf1f5"/>
+<text x="25" y="270" text-anchor="start" font-size="18" font-weight="600" fill="#14293b">Finding the line</text>
+<line x1="316" x2="316" y1="280" y2="366" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="388" x2="388" y1="280" y2="366" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="460" x2="460" y1="280" y2="366" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="532" x2="532" y1="280" y2="366" stroke="#657b8c" stroke-width="2.5"/>
+<line x1="604" x2="604" y1="280" y2="366" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="676" x2="676" y1="280" y2="366" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="748" x2="748" y1="280" y2="366" stroke="#d7e3e9" stroke-width="1"/>
+<text x="25" y="308" text-anchor="start" font-size="19" font-weight="400" fill="#14293b">Resolved assignment</text>
+<circle cx="712" cy="295" r="6.8" fill="#00665f"/>
+<text x="828" y="309" text-anchor="middle" font-size="21" font-weight="700" fill="#00665f">22</text>
+<path d="M748,301 l8,8 -8,8 -8,-8 Z" fill="#764694"/>
+<text x="925" y="309" text-anchor="middle" font-size="21" font-weight="700" fill="#764694">24</text>
+<text x="25" y="351" text-anchor="start" font-size="19" font-weight="400" fill="#14293b">Dated assignments</text>
+<circle cx="550" cy="338" r="6.8" fill="#00665f"/>
+<text x="828" y="352" text-anchor="middle" font-size="21" font-weight="700" fill="#00665f">13</text>
+<path d="M550,344 l8,8 -8,8 -8,-8 Z" fill="#764694"/>
+<text x="925" y="352" text-anchor="middle" font-size="21" font-weight="700" fill="#764694">13</text>
+<rect x="14" y="371" width="972" height="34" rx="3" fill="#eaf1f5"/>
+<text x="25" y="395" text-anchor="start" font-size="18" font-weight="600" fill="#14293b">Working with eligible records</text>
+<line x1="316" x2="316" y1="405" y2="577" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="388" x2="388" y1="405" y2="577" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="460" x2="460" y1="405" y2="577" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="532" x2="532" y1="405" y2="577" stroke="#657b8c" stroke-width="2.5"/>
+<line x1="604" x2="604" y1="405" y2="577" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="676" x2="676" y1="405" y2="577" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="748" x2="748" y1="405" y2="577" stroke="#d7e3e9" stroke-width="1"/>
+<text x="25" y="433" text-anchor="start" font-size="19" font-weight="400" fill="#14293b">Add kWh</text>
+<circle cx="568" cy="420" r="6.8" fill="#00665f"/>
+<text x="828" y="434" text-anchor="middle" font-size="21" font-weight="700" fill="#00665f">14</text>
+<path d="M532,426 l8,8 -8,8 -8,-8 Z" fill="#764694"/>
+<text x="925" y="434" text-anchor="middle" font-size="21" font-weight="700" fill="#764694">12</text>
+<text x="25" y="476" text-anchor="start" font-size="19" font-weight="400" fill="#14293b">Compute ratio from rows</text>
+<circle cx="532" cy="463" r="6.8" fill="#00665f"/>
+<text x="828" y="477" text-anchor="middle" font-size="21" font-weight="700" fill="#00665f">12</text>
+<path d="M514,469 l8,8 -8,8 -8,-8 Z" fill="#764694"/>
+<text x="925" y="477" text-anchor="middle" font-size="21" font-weight="700" fill="#764694">11</text>
+<text x="25" y="519" text-anchor="start" font-size="19" font-weight="400" fill="#14293b">Compute ratio from totals</text>
+<circle cx="532" cy="506" r="6.8" fill="#00665f"/>
+<text x="828" y="520" text-anchor="middle" font-size="21" font-weight="700" fill="#00665f">12</text>
+<path d="M550,512 l8,8 -8,8 -8,-8 Z" fill="#764694"/>
+<text x="925" y="520" text-anchor="middle" font-size="21" font-weight="700" fill="#764694">13</text>
+<text x="25" y="562" text-anchor="start" font-size="19" font-weight="400" fill="#14293b">Compare supplied rates</text>
+<circle cx="640" cy="549" r="6.8" fill="#00665f"/>
+<text x="828" y="563" text-anchor="middle" font-size="21" font-weight="700" fill="#00665f">18</text>
+<path d="M748,555 l8,8 -8,8 -8,-8 Z" fill="#764694"/>
+<text x="925" y="563" text-anchor="middle" font-size="21" font-weight="700" fill="#764694">24</text>
+<rect x="14" y="582" width="972" height="34" rx="3" fill="#eaf1f5"/>
+<text x="25" y="606" text-anchor="start" font-size="18" font-weight="600" fill="#14293b">Applying the rule and making the full decision</text>
+<line x1="316" x2="316" y1="616" y2="745" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="388" x2="388" y1="616" y2="745" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="460" x2="460" y1="616" y2="745" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="532" x2="532" y1="616" y2="745" stroke="#657b8c" stroke-width="2.5"/>
+<line x1="604" x2="604" y1="616" y2="745" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="676" x2="676" y1="616" y2="745" stroke="#d7e3e9" stroke-width="1"/>
+<line x1="748" x2="748" y1="616" y2="745" stroke="#d7e3e9" stroke-width="1"/>
+<text x="25" y="644" text-anchor="start" font-size="19" font-weight="400" fill="#14293b">Select the official rate</text>
+<circle cx="532" cy="631" r="6.8" fill="#00665f"/>
+<text x="828" y="645" text-anchor="middle" font-size="21" font-weight="700" fill="#00665f">12</text>
+<path d="M604,637 l8,8 -8,8 -8,-8 Z" fill="#764694"/>
+<text x="925" y="645" text-anchor="middle" font-size="21" font-weight="700" fill="#764694">16</text>
+<text x="25" y="687" text-anchor="start" font-size="19" font-weight="400" fill="#14293b">Full decision, coded</text>
+<circle cx="532" cy="674" r="6.8" fill="#00665f"/>
+<text x="828" y="688" text-anchor="middle" font-size="21" font-weight="700" fill="#00665f">12</text>
+<path d="M514,680 l8,8 -8,8 -8,-8 Z" fill="#764694"/>
+<text x="925" y="688" text-anchor="middle" font-size="21" font-weight="700" fill="#764694">11</text>
+<text x="25" y="730" text-anchor="start" font-size="19" font-weight="400" fill="#14293b">Full decision, typed</text>
+<circle cx="514" cy="717" r="6.8" fill="#00665f"/>
+<text x="828" y="731" text-anchor="middle" font-size="21" font-weight="700" fill="#00665f">11</text>
+<path d="M514,723 l8,8 -8,8 -8,-8 Z" fill="#764694"/>
+<text x="925" y="731" text-anchor="middle" font-size="21" font-weight="700" fill="#764694">11</text>
+<line x1="24" x2="976" y1="764" y2="764" stroke="#c4d2da" stroke-width="1"/>
+<text x="24" y="796" text-anchor="start" font-size="17" font-weight="400" fill="#42596a">A fixed letter scores 12/24 in each row. The missing-policy checks are reported separately.</text>
+</g>
+</svg>

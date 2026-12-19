@@ -1,0 +1,22 @@
+{
+  "inputs": {
+    "14b": "696a780fb85cf3f66f22befbfd5fc600294a776870ca5f50ad06226d5cd178c2",
+    "4b": "2b02be152c13cfc56bd07098d9aed34147107f3790569c2bbd9c1509a2a9fd4a",
+    "gemma": "966fab803b8cb9ed9db45ac5666b4a0731500883cda7b54eed0306a25f913dcf"
+  },
+  "panel": {
+    "private/key.jsonl": "bf0964cdff6bcb1856348a1f64426f5e8f642421e743b9760ff1de9965f2b114",
+    "prompts.jsonl": "ee8f7f79244ff291053592f397712fe3e6531bb6fe6cf797112f3e1bc9048cf7"
+  },
+  "prior": {
+    "14b": "6d92fb1eccc33fbd76e655ab089c7d47488f2c06da76d8efb0b8ccdbf609ecc5",
+    "4b": "96b086aaa9e89fafc366109785f7bb5a01b15a3852ca24903aacf3b0143170fb",
+    "gemma": "8055b1a8953ff9e2404d8cc755fcd099ed0e19dbd6494b8563851ea383bd372a"
+  },
+  "version": "phase3f-v1",
+  "worker": {
+    "14b": "63c28c105085fa6bc646baba4f938b0b4fd81e1f46de5bc41ee9c56b65d162dd",
+    "4b": "ac03970b4fb1768ec9e413309765ef347377f5a8e5c56be7597f39728ad80785",
+    "gemma": "e5c165215b17cb7e14bd3aa79897cd8c66d22256662e4a52977200578385bbb7"
+  }
+}

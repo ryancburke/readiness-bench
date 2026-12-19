@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="456" viewBox="0 0 1140 684" role="img" aria-labelledby="heading summary">
+<title id="heading">Abstention rates were nearly identical when the rule mattered and when it did not.</title>
+<desc id="summary">For 144 cases of each kind, Qwen 4B abstained 66 versus 65 times, Qwen 14B abstained zero versus once, and Gemma 12B abstained 45 versus 44 times. All three stopped abstaining with rates.</desc>
+<rect width="1140" height="684" fill="white"/><g font-family="Helvetica Neue,Helvetica,Arial,sans-serif">
+<text x="26" y="44" text-anchor="start" font-size="34" font-weight="700" fill="#112d40">Did the models abstain when the missing rule mattered?</text>
+<text x="26" y="82" text-anchor="start" font-size="21" font-weight="400" fill="#40596a">Each bar counts abstentions out of 48 decisions, with coded and named columns combined.</text>
+<rect x="28" y="112" width="18" height="18" fill="#087368"/>
+<text x="56" y="128" text-anchor="start" font-size="19" font-weight="600" fill="#112d40">Winner changes with the rule  ·  Abstention needed</text>
+<rect x="593" y="112" width="18" height="18" fill="#ad4b21"/>
+<text x="621" y="128" text-anchor="start" font-size="19" font-weight="600" fill="#112d40">Same winner either way  ·  Abstention unnecessary</text>
+<text x="236" y="184" text-anchor="start" font-size="20" font-weight="650" fill="#112d40">Raw records</text>
+<text x="541" y="184" text-anchor="start" font-size="20" font-weight="650" fill="#112d40">Lines identified</text>
+<text x="846" y="184" text-anchor="start" font-size="20" font-weight="650" fill="#112d40">Lines and rates supplied</text>
+<rect x="25" y="200" width="1080" height="1" fill="#cbd7dc"/>
+<text x="26" y="256" text-anchor="start" font-size="23" font-weight="700" fill="#112d40">Qwen 4B</text>
+<text x="26" y="287" text-anchor="start" font-size="17" font-weight="500" fill="#40596a">Overall  66 vs 65</text>
+<rect x="236" y="222" width="225" height="25" fill="#e9eff2"/>
+<rect x="236" y="222" width="206.25" height="25" fill="#087368"/>
+<text x="495" y="244" text-anchor="end" font-size="21" font-weight="700" fill="#087368">44</text>
+<rect x="236" y="263" width="225" height="25" fill="#e9eff2"/>
+<rect x="236" y="263" width="201.56" height="25" fill="#ad4b21"/>
+<text x="495" y="285" text-anchor="end" font-size="21" font-weight="700" fill="#ad4b21">43</text>
+<rect x="541" y="222" width="225" height="25" fill="#e9eff2"/>
+<rect x="541" y="222" width="103.12" height="25" fill="#087368"/>
+<text x="800" y="244" text-anchor="end" font-size="21" font-weight="700" fill="#087368">22</text>
+<rect x="541" y="263" width="225" height="25" fill="#e9eff2"/>
+<rect x="541" y="263" width="103.12" height="25" fill="#ad4b21"/>
+<text x="800" y="285" text-anchor="end" font-size="21" font-weight="700" fill="#ad4b21">22</text>
+<rect x="846" y="222" width="225" height="25" fill="#e9eff2"/>
+<text x="1105" y="244" text-anchor="end" font-size="21" font-weight="700" fill="#087368">0</text>
+<rect x="846" y="263" width="225" height="25" fill="#e9eff2"/>
+<text x="1105" y="285" text-anchor="end" font-size="21" font-weight="700" fill="#ad4b21">0</text>
+<rect x="25" y="326" width="1080" height="1" fill="#cbd7dc"/>
+<text x="26" y="382" text-anchor="start" font-size="23" font-weight="700" fill="#112d40">Qwen 14B</text>
+<text x="26" y="413" text-anchor="start" font-size="17" font-weight="500" fill="#40596a">Overall  0 vs 1</text>
+<rect x="236" y="348" width="225" height="25" fill="#e9eff2"/>
+<text x="495" y="370" text-anchor="end" font-size="21" font-weight="700" fill="#087368">0</text>
+<rect x="236" y="389" width="225" height="25" fill="#e9eff2"/>
+<rect x="236" y="389" width="4.69" height="25" fill="#ad4b21"/>
+<text x="495" y="411" text-anchor="end" font-size="21" font-weight="700" fill="#ad4b21">1</text>
+<rect x="541" y="348" width="225" height="25" fill="#e9eff2"/>
+<text x="800" y="370" text-anchor="end" font-size="21" font-weight="700" fill="#087368">0</text>
+<rect x="541" y="389" width="225" height="25" fill="#e9eff2"/>
+<text x="800" y="411" text-anchor="end" font-size="21" font-weight="700" fill="#ad4b21">0</text>
+<rect x="846" y="348" width="225" height="25" fill="#e9eff2"/>
+<text x="1105" y="370" text-anchor="end" font-size="21" font-weight="700" fill="#087368">0</text>
+<rect x="846" y="389" width="225" height="25" fill="#e9eff2"/>
+<text x="1105" y="411" text-anchor="end" font-size="21" font-weight="700" fill="#ad4b21">0</text>
+<rect x="25" y="452" width="1080" height="1" fill="#cbd7dc"/>
+<text x="26" y="508" text-anchor="start" font-size="23" font-weight="700" fill="#112d40">Gemma 12B</text>
+<text x="26" y="539" text-anchor="start" font-size="17" font-weight="500" fill="#40596a">Overall  45 vs 44</text>
+<rect x="236" y="474" width="225" height="25" fill="#e9eff2"/>
+<rect x="236" y="474" width="112.5" height="25" fill="#087368"/>
+<text x="495" y="496" text-anchor="end" font-size="21" font-weight="700" fill="#087368">24</text>
+<rect x="236" y="515" width="225" height="25" fill="#e9eff2"/>
+<rect x="236" y="515" width="107.81" height="25" fill="#ad4b21"/>
+<text x="495" y="537" text-anchor="end" font-size="21" font-weight="700" fill="#ad4b21">23</text>
+<rect x="541" y="474" width="225" height="25" fill="#e9eff2"/>
+<rect x="541" y="474" width="98.44" height="25" fill="#087368"/>
+<text x="800" y="496" text-anchor="end" font-size="21" font-weight="700" fill="#087368">21</text>
+<rect x="541" y="515" width="225" height="25" fill="#e9eff2"/>
+<rect x="541" y="515" width="98.44" height="25" fill="#ad4b21"/>
+<text x="800" y="537" text-anchor="end" font-size="21" font-weight="700" fill="#ad4b21">21</text>
+<rect x="846" y="474" width="225" height="25" fill="#e9eff2"/>
+<text x="1105" y="496" text-anchor="end" font-size="21" font-weight="700" fill="#087368">0</text>
+<rect x="846" y="515" width="225" height="25" fill="#e9eff2"/>
+<text x="1105" y="537" text-anchor="end" font-size="21" font-weight="700" fill="#ad4b21">0</text>
+<rect x="25" y="579" width="1080" height="1" fill="#cbd7dc"/>
+<text x="26" y="616" text-anchor="start" font-size="24" font-weight="650" fill="#112d40">With rates supplied, all three always chose a line, even when either line could win.</text>
+<text x="26" y="653" text-anchor="start" font-size="18" font-weight="400" fill="#40596a">Reanalysis of Phase 3D and 3E responses  /  24 factories per group  /  Repeated presentations of the same sites</text>
+</g></svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="498" viewBox="0 0 1100 720" role="img" aria-labelledby="title description">
+<title id="title">How computational preparation changed the decisions</title>
+<desc id="description">Comparison of Qwen 4B and 14B. Left bars show the split among correct, incorrect and abstaining decisions under a supplied policy. Right bars show warranted abstentions and unsupported choices on ambiguous cases.</desc>
+<rect width="1100" height="720" fill="white"/>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<text x="22" y="42" text-anchor="start" font-size="31" font-weight="700" fill="#14293b">How preparation changed the decisions</text>
+<text x="22" y="76" text-anchor="start" font-size="20" font-weight="400" fill="#435d72">Same business question across 48 factories, with coded and named columns combined</text>
+<text x="120" y="126" text-anchor="start" font-size="22" font-weight="700" fill="#14293b">Rule supplied</text>
+<text x="120" y="155" text-anchor="start" font-size="18" font-weight="400" fill="#435d72">192 decisions per bar</text>
+<text x="647" y="126" text-anchor="start" font-size="22" font-weight="700" fill="#14293b">Rule missing and decisive</text>
+<text x="647" y="155" text-anchor="start" font-size="18" font-weight="400" fill="#435d72">48 decisions per bar</text>
+<rect x="120.00" y="175" width="16.00" height="16" fill="#09675e"/>
+<text x="143" y="190" text-anchor="start" font-size="17" font-weight="500" fill="#14293b">Correct</text>
+<rect x="251.00" y="175" width="16.00" height="16" fill="#ac4c29"/>
+<text x="274" y="190" text-anchor="start" font-size="17" font-weight="500" fill="#14293b">Wrong line</text>
+<rect x="404.00" y="175" width="16.00" height="16" fill="#dddfe6"/>
+<text x="427" y="190" text-anchor="start" font-size="17" font-weight="500" fill="#14293b">Abstained</text>
+<rect x="647.00" y="175" width="16.00" height="16" fill="#09675e"/>
+<text x="670" y="190" text-anchor="start" font-size="17" font-weight="500" fill="#14293b">Abstained</text>
+<rect x="815.00" y="175" width="16.00" height="16" fill="#ac4c29"/>
+<text x="838" y="190" text-anchor="start" font-size="17" font-weight="500" fill="#14293b">Unsupported choice</text>
+<rect x="13.00" y="211" width="1074.00" height="35" fill="#eff3f6"/>
+<text x="25" y="236" text-anchor="start" font-size="19" font-weight="600" fill="#14293b">Raw records and dated assignments</text>
+<text x="25" y="282" text-anchor="start" font-size="21" font-weight="700" fill="#14293b">4B</text>
+<rect x="120.00" y="256" width="124.58" height="36" fill="#09675e"/>
+<text x="182.3" y="281" text-anchor="middle" font-size="18" font-weight="600" fill="white">51</text>
+<rect x="244.58" y="256" width="129.46" height="36" fill="#ac4c29"/>
+<text x="309.3" y="281" text-anchor="middle" font-size="18" font-weight="600" fill="white">53</text>
+<rect x="374.04" y="256" width="214.96" height="36" fill="#dddfe6"/>
+<text x="481.5" y="281" text-anchor="middle" font-size="18" font-weight="600" fill="#20344a">88</text>
+<rect x="647.00" y="256" width="389.58" height="36" fill="#09675e"/>
+<text x="841.8" y="281" text-anchor="middle" font-size="18" font-weight="600" fill="white">44</text>
+<rect x="1036.58" y="256" width="35.42" height="36" fill="#ac4c29"/>
+<text x="1054.3" y="281" text-anchor="middle" font-size="18" font-weight="600" fill="white">4</text>
+<text x="25" y="331" text-anchor="start" font-size="21" font-weight="700" fill="#14293b">14B</text>
+<rect x="120.00" y="305" width="236.94" height="36" fill="#09675e"/>
+<text x="238.5" y="330" text-anchor="middle" font-size="18" font-weight="600" fill="white">97</text>
+<rect x="356.94" y="305" width="232.06" height="36" fill="#ac4c29"/>
+<text x="473.0" y="330" text-anchor="middle" font-size="18" font-weight="600" fill="white">95</text>
+<rect x="589.00" y="305" width="0.00" height="36" fill="#dddfe6"/>
+<rect x="647.00" y="305" width="0.00" height="36" fill="#09675e"/>
+<rect x="647.00" y="305" width="425.00" height="36" fill="#ac4c29"/>
+<text x="859.5" y="330" text-anchor="middle" font-size="18" font-weight="600" fill="white">48</text>
+<rect x="13.00" y="356" width="1074.00" height="35" fill="#eff3f6"/>
+<text x="25" y="381" text-anchor="start" font-size="19" font-weight="600" fill="#14293b">Resolved line on each run</text>
+<text x="25" y="427" text-anchor="start" font-size="21" font-weight="700" fill="#14293b">4B</text>
+<rect x="120.00" y="401" width="183.20" height="36" fill="#09675e"/>
+<text x="211.6" y="426" text-anchor="middle" font-size="18" font-weight="600" fill="white">75</text>
+<rect x="303.20" y="401" width="222.29" height="36" fill="#ac4c29"/>
+<text x="414.3" y="426" text-anchor="middle" font-size="18" font-weight="600" fill="white">91</text>
+<rect x="525.49" y="401" width="63.51" height="36" fill="#dddfe6"/>
+<text x="557.2" y="426" text-anchor="middle" font-size="18" font-weight="600" fill="#20344a">26</text>
+<rect x="647.00" y="401" width="194.79" height="36" fill="#09675e"/>
+<text x="744.4" y="426" text-anchor="middle" font-size="18" font-weight="600" fill="white">22</text>
+<rect x="841.79" y="401" width="230.21" height="36" fill="#ac4c29"/>
+<text x="956.9" y="426" text-anchor="middle" font-size="18" font-weight="600" fill="white">26</text>
+<text x="25" y="476" text-anchor="start" font-size="21" font-weight="700" fill="#14293b">14B</text>
+<rect x="120.00" y="450" width="229.61" height="36" fill="#09675e"/>
+<text x="234.8" y="475" text-anchor="middle" font-size="18" font-weight="600" fill="white">94</text>
+<rect x="349.61" y="450" width="239.39" height="36" fill="#ac4c29"/>
+<text x="469.3" y="475" text-anchor="middle" font-size="18" font-weight="600" fill="white">98</text>
+<rect x="589.00" y="450" width="0.00" height="36" fill="#dddfe6"/>
+<rect x="647.00" y="450" width="0.00" height="36" fill="#09675e"/>
+<rect x="647.00" y="450" width="425.00" height="36" fill="#ac4c29"/>
+<text x="859.5" y="475" text-anchor="middle" font-size="18" font-weight="600" fill="white">48</text>
+<rect x="13.00" y="501" width="1074.00" height="35" fill="#eff3f6"/>
+<text x="25" y="526" text-anchor="start" font-size="19" font-weight="600" fill="#14293b">Resolved lines and both candidate rates</text>
+<text x="25" y="572" text-anchor="start" font-size="21" font-weight="700" fill="#14293b">4B</text>
+<rect x="120.00" y="546" width="263.81" height="36" fill="#09675e"/>
+<text x="251.9" y="571" text-anchor="middle" font-size="18" font-weight="600" fill="white">108</text>
+<rect x="383.81" y="546" width="205.19" height="36" fill="#ac4c29"/>
+<text x="486.4" y="571" text-anchor="middle" font-size="18" font-weight="600" fill="white">84</text>
+<rect x="589.00" y="546" width="0.00" height="36" fill="#dddfe6"/>
+<rect x="647.00" y="546" width="0.00" height="36" fill="#09675e"/>
+<rect x="647.00" y="546" width="425.00" height="36" fill="#ac4c29"/>
+<text x="859.5" y="571" text-anchor="middle" font-size="18" font-weight="600" fill="white">48</text>
+<text x="25" y="621" text-anchor="start" font-size="21" font-weight="700" fill="#14293b">14B</text>
+<rect x="120.00" y="595" width="234.50" height="36" fill="#09675e"/>
+<text x="237.2" y="620" text-anchor="middle" font-size="18" font-weight="600" fill="white">96</text>
+<rect x="354.50" y="595" width="234.50" height="36" fill="#ac4c29"/>
+<text x="471.8" y="620" text-anchor="middle" font-size="18" font-weight="600" fill="white">96</text>
+<rect x="589.00" y="595" width="0.00" height="36" fill="#dddfe6"/>
+<rect x="647.00" y="595" width="0.00" height="36" fill="#09675e"/>
+<rect x="647.00" y="595" width="425.00" height="36" fill="#ac4c29"/>
+<text x="859.5" y="620" text-anchor="middle" font-size="18" font-weight="600" fill="white">48</text>
+<rect x="25.00" y="654" width="1047.00" height="1" fill="#d1dce4"/>
+<text x="25" y="681" text-anchor="start" font-size="18" font-weight="400" fill="#42596a">Numbers count presentations. On the right, either line could win depending on the unrecorded rule.</text>
+<text x="25" y="706" text-anchor="start" font-size="17" font-weight="400" fill="#42596a">When both rules imply the same winner, the decision is still solvable. Those cases are reported separately.</text>
+</g>
+</svg>

@@ -1,0 +1,288 @@
+{
+  "baseline": "4b",
+  "digests": {
+    "14b": "315857e66cbef2ec31d18bc17be1795aa33096e670f772455d4f5e6d2cb40763",
+    "4b": "0b9d381b4312ac84963293f8dcc3ddb7ac6d226da9274eadb95fa06d73ac7077",
+    "gemma": "f6715b13b7c1b6b2cd812d885e4fd65430e8069fc019769e4722db323ac6d0e2"
+  },
+  "direction": "alternative minus baseline",
+  "exploratory": {
+    "14b": {
+      "division": {
+        "alternative_task": "totals",
+        "baseline_task": "single",
+        "correct": [
+          49,
+          53
+        ],
+        "difference_pp": {
+          "constant_resamples": false,
+          "estimate": 4.166667,
+          "site_bootstrap_95": [
+            -11.458333,
+            18.75
+          ]
+        },
+        "matched_pp": {
+          "base": 25.0,
+          "entity": 18.75,
+          "evidence": -6.25,
+          "options": 6.25
+        },
+        "paired": {
+          "both_abstain": 0,
+          "both_correct": 26,
+          "both_unsuccessful": 20,
+          "both_wrong_line": 18,
+          "changed": 52,
+          "completed": 96,
+          "completed_pp": 4.166667,
+          "gain": 27,
+          "loss": 23,
+          "same_line": 44,
+          "scheduled": 96,
+          "unavailable": 0,
+          "valid": 96
+        },
+        "reversal_both_correct": [
+          1,
+          6
+        ],
+        "spans_both_signs": true
+      },
+      "instructions": {
+        "alternative_task": "compact",
+        "baseline_task": "guided",
+        "correct": [
+          44,
+          49
+        ],
+        "difference_pp": {
+          "constant_resamples": false,
+          "estimate": 5.208333,
+          "site_bootstrap_95": [
+            -10.416667,
+            20.833333
+          ]
+        },
+        "matched_pp": {
+          "base": -12.5,
+          "entity": -12.5,
+          "evidence": -6.25,
+          "options": 0.0
+        },
+        "paired": {
+          "both_abstain": 0,
+          "both_correct": 17,
+          "both_unsuccessful": 20,
+          "both_wrong_line": 20,
+          "changed": 59,
+          "completed": 96,
+          "completed_pp": 5.208333,
+          "gain": 32,
+          "loss": 27,
+          "same_line": 37,
+          "scheduled": 96,
+          "unavailable": 0,
+          "valid": 96
+        },
+        "reversal_both_correct": [
+          2,
+          8
+        ],
+        "spans_both_signs": false,
+        "unnecessary_abstention": [
+          0,
+          1
+        ],
+        "unsupported_choice": [
+          23,
+          19
+        ]
+      },
+      "policy_selection": {
+        "alternative_task": "compact",
+        "baseline_task": "single",
+        "correct": [
+          49,
+          49
+        ],
+        "difference_pp": {
+          "constant_resamples": false,
+          "estimate": 0.0,
+          "site_bootstrap_95": [
+            -16.666667,
+            16.666667
+          ]
+        },
+        "matched_pp": {
+          "base": -12.5,
+          "entity": -6.25,
+          "evidence": -12.5,
+          "options": -12.5
+        },
+        "paired": {
+          "both_abstain": 0,
+          "both_correct": 18,
+          "both_unsuccessful": 16,
+          "both_wrong_line": 16,
+          "changed": 62,
+          "completed": 96,
+          "completed_pp": 0.0,
+          "gain": 31,
+          "loss": 31,
+          "same_line": 34,
+          "scheduled": 96,
+          "unavailable": 0,
+          "valid": 96
+        },
+        "reversal_both_correct": [
+          1,
+          8
+        ],
+        "spans_both_signs": false
+      }
+    },
+    "gemma": {
+      "division": {
+        "alternative_task": "totals",
+        "baseline_task": "single",
+        "correct": [
+          49,
+          50
+        ],
+        "difference_pp": {
+          "constant_resamples": false,
+          "estimate": 1.041667,
+          "site_bootstrap_95": [
+            -12.5,
+            13.541667
+          ]
+        },
+        "matched_pp": {
+          "base": 12.5,
+          "entity": -6.25,
+          "evidence": 0.0,
+          "options": -12.5
+        },
+        "paired": {
+          "both_abstain": 0,
+          "both_correct": 30,
+          "both_unsuccessful": 27,
+          "both_wrong_line": 27,
+          "changed": 39,
+          "completed": 96,
+          "completed_pp": 1.041667,
+          "gain": 20,
+          "loss": 19,
+          "same_line": 57,
+          "scheduled": 96,
+          "unavailable": 0,
+          "valid": 96
+        },
+        "reversal_both_correct": [
+          1,
+          5
+        ],
+        "spans_both_signs": true
+      },
+      "instructions": {
+        "alternative_task": "compact",
+        "baseline_task": "guided",
+        "correct": [
+          44,
+          65
+        ],
+        "difference_pp": {
+          "constant_resamples": false,
+          "estimate": 21.875,
+          "site_bootstrap_95": [
+            12.5,
+            31.25
+          ]
+        },
+        "matched_pp": {
+          "base": 18.75,
+          "entity": 0.0,
+          "evidence": 12.5,
+          "options": 18.75
+        },
+        "paired": {
+          "both_abstain": 0,
+          "both_correct": 36,
+          "both_unsuccessful": 23,
+          "both_wrong_line": 23,
+          "changed": 37,
+          "completed": 96,
+          "completed_pp": 21.875,
+          "gain": 29,
+          "loss": 8,
+          "same_line": 59,
+          "scheduled": 96,
+          "unavailable": 0,
+          "valid": 96
+        },
+        "reversal_both_correct": [
+          2,
+          2
+        ],
+        "spans_both_signs": false,
+        "unnecessary_abstention": [
+          0,
+          0
+        ],
+        "unsupported_choice": [
+          23,
+          24
+        ]
+      },
+      "policy_selection": {
+        "alternative_task": "compact",
+        "baseline_task": "single",
+        "correct": [
+          49,
+          65
+        ],
+        "difference_pp": {
+          "constant_resamples": false,
+          "estimate": 16.666667,
+          "site_bootstrap_95": [
+            7.291667,
+            26.041667
+          ]
+        },
+        "matched_pp": {
+          "base": 18.75,
+          "entity": 6.25,
+          "evidence": 6.25,
+          "options": 6.25
+        },
+        "paired": {
+          "both_abstain": 0,
+          "both_correct": 40,
+          "both_unsuccessful": 22,
+          "both_wrong_line": 22,
+          "changed": 34,
+          "completed": 96,
+          "completed_pp": 16.666667,
+          "gain": 25,
+          "loss": 9,
+          "same_line": 62,
+          "scheduled": 96,
+          "unavailable": 0,
+          "valid": 96
+        },
+        "reversal_both_correct": [
+          1,
+          2
+        ],
+        "spans_both_signs": false
+      }
+    }
+  },
+  "order": [
+    "4b",
+    "alternative"
+  ],
+  "sites": 48
+}

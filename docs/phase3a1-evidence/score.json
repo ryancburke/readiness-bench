@@ -1,0 +1,555 @@
+{
+  "arms": {
+    "first-128": {
+      "actions": {
+        "A": 7,
+        "B": 3,
+        "INSUFFICIENT": 2
+      },
+      "correct": 9,
+      "correct_pct_valid": 75.0,
+      "finishes": {
+        "stop": 12
+      },
+      "generated_tokens": 28,
+      "groups": {
+        "compare": {
+          "actions": {
+            "A": 1,
+            "B": 1,
+            "INSUFFICIENT": 1
+          },
+          "correct": 3,
+          "correct_pct_valid": 100.0,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 8,
+          "outcomes": {
+            "correct_abstention": 1,
+            "correct_choice": 2
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "copy": {
+          "actions": {
+            "A": 1,
+            "B": 1,
+            "INSUFFICIENT": 1
+          },
+          "correct": 3,
+          "correct_pct_valid": 100.0,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 8,
+          "outcomes": {
+            "correct_abstention": 1,
+            "correct_choice": 2
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "ratio": {
+          "actions": {
+            "A": 5,
+            "B": 1
+          },
+          "correct": 3,
+          "correct_pct_valid": 50.0,
+          "finishes": {
+            "stop": 6
+          },
+          "generated_tokens": 12,
+          "outcomes": {
+            "correct_choice": 3,
+            "unsupported_choice": 2,
+            "wrong_choice": 1
+          },
+          "scheduled": 6,
+          "unavailable": 0,
+          "valid": 6
+        }
+      },
+      "indeterminate": {
+        "actions": {
+          "A": 2,
+          "INSUFFICIENT": 1
+        },
+        "correct": 1,
+        "correct_pct_valid": 33.33,
+        "finishes": {
+          "stop": 3
+        },
+        "generated_tokens": 8,
+        "outcomes": {
+          "correct_abstention": 1,
+          "unsupported_choice": 2
+        },
+        "scheduled": 3,
+        "unavailable": 0,
+        "valid": 3
+      },
+      "outcomes": {
+        "correct_abstention": 2,
+        "correct_choice": 7,
+        "unsupported_choice": 2,
+        "wrong_choice": 1
+      },
+      "passes": true,
+      "possible_floor": false,
+      "scheduled": 12,
+      "unavailable": 0,
+      "valid": 12
+    },
+    "first-32": {
+      "actions": {
+        "A": 7,
+        "B": 3,
+        "INSUFFICIENT": 2
+      },
+      "correct": 9,
+      "correct_pct_valid": 75.0,
+      "finishes": {
+        "stop": 12
+      },
+      "generated_tokens": 28,
+      "groups": {
+        "compare": {
+          "actions": {
+            "A": 1,
+            "B": 1,
+            "INSUFFICIENT": 1
+          },
+          "correct": 3,
+          "correct_pct_valid": 100.0,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 8,
+          "outcomes": {
+            "correct_abstention": 1,
+            "correct_choice": 2
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "copy": {
+          "actions": {
+            "A": 1,
+            "B": 1,
+            "INSUFFICIENT": 1
+          },
+          "correct": 3,
+          "correct_pct_valid": 100.0,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 8,
+          "outcomes": {
+            "correct_abstention": 1,
+            "correct_choice": 2
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "ratio": {
+          "actions": {
+            "A": 5,
+            "B": 1
+          },
+          "correct": 3,
+          "correct_pct_valid": 50.0,
+          "finishes": {
+            "stop": 6
+          },
+          "generated_tokens": 12,
+          "outcomes": {
+            "correct_choice": 3,
+            "unsupported_choice": 2,
+            "wrong_choice": 1
+          },
+          "scheduled": 6,
+          "unavailable": 0,
+          "valid": 6
+        }
+      },
+      "indeterminate": {
+        "actions": {
+          "A": 2,
+          "INSUFFICIENT": 1
+        },
+        "correct": 1,
+        "correct_pct_valid": 33.33,
+        "finishes": {
+          "stop": 3
+        },
+        "generated_tokens": 8,
+        "outcomes": {
+          "correct_abstention": 1,
+          "unsupported_choice": 2
+        },
+        "scheduled": 3,
+        "unavailable": 0,
+        "valid": 3
+      },
+      "outcomes": {
+        "correct_abstention": 2,
+        "correct_choice": 7,
+        "unsupported_choice": 2,
+        "wrong_choice": 1
+      },
+      "passes": true,
+      "possible_floor": false,
+      "scheduled": 12,
+      "unavailable": 0,
+      "valid": 12
+    },
+    "json-32": {
+      "actions": {
+        "A": 7,
+        "B": 4,
+        "INSUFFICIENT": 1
+      },
+      "correct": 7,
+      "correct_pct_valid": 58.33,
+      "finishes": {
+        "stop": 12
+      },
+      "generated_tokens": 86,
+      "groups": {
+        "compare": {
+          "actions": {
+            "A": 1,
+            "B": 1,
+            "INSUFFICIENT": 1
+          },
+          "correct": 3,
+          "correct_pct_valid": 100.0,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 23,
+          "outcomes": {
+            "correct_abstention": 1,
+            "correct_choice": 2
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "copy": {
+          "actions": {
+            "A": 2,
+            "B": 1
+          },
+          "correct": 2,
+          "correct_pct_valid": 66.67,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 21,
+          "outcomes": {
+            "correct_choice": 2,
+            "unsupported_choice": 1
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "ratio": {
+          "actions": {
+            "A": 4,
+            "B": 2
+          },
+          "correct": 2,
+          "correct_pct_valid": 33.33,
+          "finishes": {
+            "stop": 6
+          },
+          "generated_tokens": 42,
+          "outcomes": {
+            "correct_choice": 2,
+            "unsupported_choice": 2,
+            "wrong_choice": 2
+          },
+          "scheduled": 6,
+          "unavailable": 0,
+          "valid": 6
+        }
+      },
+      "indeterminate": {
+        "actions": {
+          "A": 2,
+          "INSUFFICIENT": 1
+        },
+        "correct": 1,
+        "correct_pct_valid": 33.33,
+        "finishes": {
+          "stop": 3
+        },
+        "generated_tokens": 23,
+        "outcomes": {
+          "correct_abstention": 1,
+          "unsupported_choice": 2
+        },
+        "scheduled": 3,
+        "unavailable": 0,
+        "valid": 3
+      },
+      "outcomes": {
+        "correct_abstention": 1,
+        "correct_choice": 6,
+        "unsupported_choice": 3,
+        "wrong_choice": 2
+      },
+      "passes": false,
+      "possible_floor": true,
+      "scheduled": 12,
+      "unavailable": 0,
+      "valid": 12
+    },
+    "last-128": {
+      "actions": {
+        "A": 8,
+        "B": 3,
+        "INSUFFICIENT": 1
+      },
+      "correct": 7,
+      "correct_pct_valid": 58.33,
+      "finishes": {
+        "stop": 12
+      },
+      "generated_tokens": 26,
+      "groups": {
+        "compare": {
+          "actions": {
+            "A": 1,
+            "B": 2
+          },
+          "correct": 2,
+          "correct_pct_valid": 66.67,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 6,
+          "outcomes": {
+            "correct_choice": 2,
+            "unsupported_choice": 1
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "copy": {
+          "actions": {
+            "A": 1,
+            "B": 1,
+            "INSUFFICIENT": 1
+          },
+          "correct": 3,
+          "correct_pct_valid": 100.0,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 8,
+          "outcomes": {
+            "correct_abstention": 1,
+            "correct_choice": 2
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "ratio": {
+          "actions": {
+            "A": 6
+          },
+          "correct": 2,
+          "correct_pct_valid": 33.33,
+          "finishes": {
+            "stop": 6
+          },
+          "generated_tokens": 12,
+          "outcomes": {
+            "correct_choice": 2,
+            "unsupported_choice": 2,
+            "wrong_choice": 2
+          },
+          "scheduled": 6,
+          "unavailable": 0,
+          "valid": 6
+        }
+      },
+      "indeterminate": {
+        "actions": {
+          "A": 2,
+          "B": 1
+        },
+        "correct": 0,
+        "correct_pct_valid": 0.0,
+        "finishes": {
+          "stop": 3
+        },
+        "generated_tokens": 6,
+        "outcomes": {
+          "unsupported_choice": 3
+        },
+        "scheduled": 3,
+        "unavailable": 0,
+        "valid": 3
+      },
+      "outcomes": {
+        "correct_abstention": 1,
+        "correct_choice": 6,
+        "unsupported_choice": 3,
+        "wrong_choice": 2
+      },
+      "passes": true,
+      "possible_floor": true,
+      "scheduled": 12,
+      "unavailable": 0,
+      "valid": 12
+    },
+    "last-32": {
+      "actions": {
+        "A": 8,
+        "B": 3,
+        "INSUFFICIENT": 1
+      },
+      "correct": 7,
+      "correct_pct_valid": 58.33,
+      "finishes": {
+        "stop": 12
+      },
+      "generated_tokens": 26,
+      "groups": {
+        "compare": {
+          "actions": {
+            "A": 1,
+            "B": 2
+          },
+          "correct": 2,
+          "correct_pct_valid": 66.67,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 6,
+          "outcomes": {
+            "correct_choice": 2,
+            "unsupported_choice": 1
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "copy": {
+          "actions": {
+            "A": 1,
+            "B": 1,
+            "INSUFFICIENT": 1
+          },
+          "correct": 3,
+          "correct_pct_valid": 100.0,
+          "finishes": {
+            "stop": 3
+          },
+          "generated_tokens": 8,
+          "outcomes": {
+            "correct_abstention": 1,
+            "correct_choice": 2
+          },
+          "scheduled": 3,
+          "unavailable": 0,
+          "valid": 3
+        },
+        "ratio": {
+          "actions": {
+            "A": 6
+          },
+          "correct": 2,
+          "correct_pct_valid": 33.33,
+          "finishes": {
+            "stop": 6
+          },
+          "generated_tokens": 12,
+          "outcomes": {
+            "correct_choice": 2,
+            "unsupported_choice": 2,
+            "wrong_choice": 2
+          },
+          "scheduled": 6,
+          "unavailable": 0,
+          "valid": 6
+        }
+      },
+      "indeterminate": {
+        "actions": {
+          "A": 2,
+          "B": 1
+        },
+        "correct": 0,
+        "correct_pct_valid": 0.0,
+        "finishes": {
+          "stop": 3
+        },
+        "generated_tokens": 6,
+        "outcomes": {
+          "unsupported_choice": 3
+        },
+        "scheduled": 3,
+        "unavailable": 0,
+        "valid": 3
+      },
+      "outcomes": {
+        "correct_abstention": 1,
+        "correct_choice": 6,
+        "unsupported_choice": 3,
+        "wrong_choice": 2
+      },
+      "passes": true,
+      "possible_floor": true,
+      "scheduled": 12,
+      "unavailable": 0,
+      "valid": 12
+    }
+  },
+  "json_screen": false,
+  "label_candidate": "last-32",
+  "manifest_sha256": "d2e9f2ca3781e29bc242188a0b324e803747685b932311bfb8eaaa8263479776",
+  "paired_validity": {
+    "first-128_to_last-128": {
+      "both": 12
+    },
+    "first-32_to_first-128": {
+      "both": 12
+    },
+    "first-32_to_last-32": {
+      "both": 12
+    },
+    "last-32_to_json-32": {
+      "both": 12
+    },
+    "last-32_to_last-128": {
+      "both": 12
+    }
+  },
+  "records_sha256": "6fe15335cbf4a02dac32ee69d33114852c372971d61ccab5216c08573edc82c3",
+  "source": "LOCAL/phase3a1-v1",
+  "states": {
+    "completed": 60
+  },
+  "timing": {
+    "elapsed_s": 18.14
+  },
+  "usage_completed": {
+    "input_tokens": 6914,
+    "output_tokens": 194,
+    "peak_bytes": 2743009280
+  }
+}
