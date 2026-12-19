@@ -1,0 +1,66 @@
+{
+  "cases": 384,
+  "outcomes": {
+    "A_rate_high_5pct": {
+      "correct_abstention": 96,
+      "correct_choice": 288,
+      "matches": 384
+    },
+    "combined": {
+      "correct_abstention": 96,
+      "correct_choice": 288,
+      "matches": 384
+    },
+    "correct": {
+      "correct_abstention": 96,
+      "correct_choice": 288,
+      "matches": 384
+    },
+    "early_rounding": {
+      "correct_abstention": 74,
+      "correct_choice": 255,
+      "invalid": 55,
+      "matches": 329
+    },
+    "equal_priority": {
+      "correct_abstention": 96,
+      "correct_choice": 264,
+      "matches": 360,
+      "unnecessary_abstention": 24
+    },
+    "first_assignment": {
+      "correct_abstention": 96,
+      "correct_choice": 288,
+      "matches": 384
+    },
+    "first_rule": {
+      "correct_abstention": 96,
+      "correct_choice": 288,
+      "matches": 384
+    },
+    "no_notices": {
+      "correct_abstention": 96,
+      "correct_choice": 192,
+      "matches": 288,
+      "unnecessary_abstention": 96
+    },
+    "parent_first": {
+      "correct_abstention": 72,
+      "correct_choice": 264,
+      "matches": 336,
+      "unsupported_choice": 24,
+      "wrong_choice": 24
+    },
+    "plant_only": {
+      "correct_abstention": 96,
+      "correct_choice": 240,
+      "matches": 336,
+      "unnecessary_abstention": 48
+    },
+    "singleton": {
+      "correct_abstention": 96,
+      "correct_choice": 288,
+      "matches": 384
+    }
+  }
+}

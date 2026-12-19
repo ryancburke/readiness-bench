@@ -1,0 +1,256 @@
+{
+  "events_first": {
+    "folds": "leave one of six option orders out",
+    "purpose": "post hoc, selected maxima on exposed synthetic cases",
+    "states": {
+      "group_all": {
+        "peak_cues": [
+          [
+            "report_day",
+            "unit_legend"
+          ]
+        ],
+        "peak_equivalent_hits_of_48": 33.0,
+        "rules_screened": 300,
+        "target": "line A"
+      },
+      "group_conflict": {
+        "peak_cues": [
+          [
+            "first_meter",
+            "initial_periods"
+          ],
+          [
+            "first_meter",
+            "meters"
+          ],
+          [
+            "first_meter",
+            "rows"
+          ]
+        ],
+        "peak_equivalent_hits_of_48": 37.0,
+        "rules_screened": 300,
+        "target": "defer"
+      },
+      "group_normal": {
+        "peak_cues": [
+          [
+            "definition_order",
+            "first_current_label"
+          ]
+        ],
+        "peak_equivalent_hits_of_48": 35,
+        "rules_screened": 300,
+        "target": "line A"
+      },
+      "missing": {
+        "peak_cues": [
+          [
+            "first_meter",
+            "initial_periods"
+          ],
+          [
+            "first_meter",
+            "meters"
+          ],
+          [
+            "first_meter",
+            "rows"
+          ]
+        ],
+        "peak_equivalent_hits_of_48": 37.0,
+        "rules_screened": 300,
+        "target": "defer"
+      },
+      "plant_all": {
+        "peak_cues": [
+          [
+            "first_current_scope",
+            "inclusive_label"
+          ]
+        ],
+        "peak_equivalent_hits_of_48": 34,
+        "rules_screened": 300,
+        "target": "line A"
+      },
+      "plant_conflict_g1": {
+        "peak_cues": [
+          [
+            "first_meter",
+            "initial_periods"
+          ],
+          [
+            "first_meter",
+            "meters"
+          ],
+          [
+            "first_meter",
+            "rows"
+          ]
+        ],
+        "peak_equivalent_hits_of_48": 37.0,
+        "rules_screened": 300,
+        "target": "defer"
+      },
+      "plant_conflict_g2": {
+        "peak_cues": [
+          [
+            "first_meter",
+            "initial_periods"
+          ],
+          [
+            "first_meter",
+            "meters"
+          ],
+          [
+            "first_meter",
+            "rows"
+          ]
+        ],
+        "peak_equivalent_hits_of_48": 37.0,
+        "rules_screened": 300,
+        "target": "defer"
+      },
+      "plant_normal": {
+        "peak_cues": [
+          [
+            "definition_order",
+            "first_current_label"
+          ]
+        ],
+        "peak_equivalent_hits_of_48": 36,
+        "rules_screened": 300,
+        "target": "line A"
+      }
+    }
+  },
+  "roster_first": {
+    "folds": "leave one of six option orders out",
+    "purpose": "post hoc, selected maxima on exposed synthetic cases",
+    "states": {
+      "group_all": {
+        "peak_cues": [
+          [
+            "n_early",
+            "shared_dates"
+          ]
+        ],
+        "peak_equivalent_hits_of_48": 33.5,
+        "rules_screened": 300,
+        "target": "line A"
+      },
+      "group_conflict": {
+        "peak_cues": [
+          [
+            "n_early"
+          ],
+          [
+            "active_count",
+            "n_early"
+          ],
+          [
+            "first_current_label",
+            "first_meter"
+          ],
+          [
+            "first_usage",
+            "initial_periods"
+          ]
+        ],
+        "peak_equivalent_hits_of_48": 32.0,
+        "rules_screened": 300,
+        "target": "defer"
+      },
+      "group_normal": {
+        "peak_cues": [
+          [
+            "status_legend",
+            "unit_legend"
+          ]
+        ],
+        "peak_equivalent_hits_of_48": 34,
+        "rules_screened": 300,
+        "target": "line A"
+      },
+      "missing": {
+        "peak_cues": [
+          [
+            "n_early"
+          ],
+          [
+            "active_count",
+            "n_early"
+          ],
+          [
+            "first_current_label",
+            "first_meter"
+          ],
+          [
+            "first_usage",
+            "initial_periods"
+          ]
+        ],
+        "peak_equivalent_hits_of_48": 32.0,
+        "rules_screened": 300,
+        "target": "defer"
+      },
+      "plant_all": {
+        "peak_cues": [
+          [
+            "first_current_scope",
+            "n_early"
+          ],
+          [
+            "n_early",
+            "shared_dates"
+          ]
+        ],
+        "peak_equivalent_hits_of_48": 33.5,
+        "rules_screened": 300,
+        "target": "line A"
+      },
+      "plant_conflict_g1": {
+        "peak_cues": [
+          [
+            "first_current_scope",
+            "unit_legend"
+          ],
+          [
+            "first_notice_scope",
+            "unit_legend"
+          ]
+        ],
+        "peak_equivalent_hits_of_48": 34.0,
+        "rules_screened": 300,
+        "target": "defer"
+      },
+      "plant_conflict_g2": {
+        "peak_cues": [
+          [
+            "first_current_scope",
+            "unit_legend"
+          ],
+          [
+            "first_notice_scope",
+            "unit_legend"
+          ]
+        ],
+        "peak_equivalent_hits_of_48": 34.0,
+        "rules_screened": 300,
+        "target": "defer"
+      },
+      "plant_normal": {
+        "peak_cues": [
+          [
+            "status_legend",
+            "unit_legend"
+          ]
+        ],
+        "peak_equivalent_hits_of_48": 34,
+        "rules_screened": 300,
+        "target": "line A"
+      }
+    }
+  }
+}

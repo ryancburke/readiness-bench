@@ -1,0 +1,32 @@
+{
+  "version": "phase4a1b-v1",
+  "split": "exposed-development",
+  "predecessor": "phase4a1-v2",
+  "factories": 96,
+  "generators": {"events_first": 41131, "roster_first": 41189},
+  "meter_counts": [3, 4, 5],
+  "reports": [17, 18, 19],
+  "views": ["L0", "L1", "L2", "L3", "L4", "L5", "EDGE"],
+  "guidance": ["goal", "steps"],
+  "states": ["group_all", "group_normal", "plant_all", "plant_normal", "missing", "group_conflict", "plant_conflict_g1", "plant_conflict_g2"],
+  "controls": ["entity", "options", "rows", "notices", "lower", "named", "aliases", "catalogue", "position"],
+  "threshold_kwh_per_kg": 1,
+  "near_max_pct": 3,
+  "wide_min_pct": 5,
+  "wide_max_pct": 65,
+  "context": 2048,
+  "reserve": 96,
+  "generation_budget": 0,
+  "stop": {
+    "factories_per_generator": 48,
+    "minimum_moving_sites": 8,
+    "minimum_stable_sites": 8,
+    "minimum_clear_moving_sites": 4,
+    "minimum_policy_reversals": 8,
+    "minimum_legacy_methods": 28,
+    "minimum_legacy_pair_failures": 1,
+    "maximum_blind_joint_hits": 0,
+    "maximum_unrelated_target_changes": 0,
+    "maximum_replay_mismatches": 0
+  }
+}

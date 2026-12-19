@@ -1,0 +1,76 @@
+{
+  "blocks": {
+    "events_first": {
+      "clear_changes": {
+        "conflict_expiry": 6,
+        "group_final": 13,
+        "group_middle": 14,
+        "local_active": 6,
+        "sole_expiry": 6
+      },
+      "clear_controls": {
+        "deferral": 6,
+        "resolvable": 23
+      },
+      "errors": {
+        "alternate": 10038,
+        "combined": 18102,
+        "inactive": 5376,
+        "open_ended": 2688
+      },
+      "factories": 48,
+      "prompts": 85176
+    },
+    "roster_first": {
+      "clear_changes": {
+        "conflict_expiry": 6,
+        "group_final": 14,
+        "group_middle": 10,
+        "local_active": 6,
+        "sole_expiry": 6
+      },
+      "clear_controls": {
+        "deferral": 6,
+        "resolvable": 19
+      },
+      "errors": {
+        "alternate": 9303,
+        "combined": 17367,
+        "inactive": 5376,
+        "open_ended": 2688
+      },
+      "factories": 48,
+      "prompts": 85008
+    }
+  },
+  "decision": "stop_for_review",
+  "displayed_answers": 48,
+  "evidence_sha256": {
+    "budget": "043d86f2f990849a900202703f1e0bb6791bc779c06de41e548b59febd84119b",
+    "forms": "cd9c0d436edc1c83701756d0365d7156745fcd4e7d193a37d226b88e29d9749a",
+    "guards": "e02de02ef31c34f7ecae512708c151a000412a492cea5414d148eb29c98f829d",
+    "inherited_screen": "20f6b05fac1b2032a920c364181766a4bb00aaf326800548b439708f8fca471a",
+    "inspection": "d8343d01256f15e0919fedc6adb57a9394e12cc32691852a60b9a33ff05402b1",
+    "manifest": "644aba55ded63addd91a1f77a8466d03bab4387fff6084e429b0606a5fa51420",
+    "predecessor": "54206803d67d3b45a7e6443a9efb02808d445803943b06bdfe38fa267911c79b",
+    "two_meter_regression": "4595afda22ae90c6ef8405286bf280a77a7a3135cab233f58695169eb7fed223"
+  },
+  "independent_human_review": "pending",
+  "inference_authorized": false,
+  "inherited": 80136,
+  "legacy": {
+    "previous_faults": 32,
+    "prior_guard_digest": "ba2641f670d26568948b34967004139ff68a3010eec3a98304555e901b0cda1b",
+    "revised_prompts_checked": {
+      "events_first": 85176,
+      "roster_first": 85008
+    }
+  },
+  "minimum_token_margin": 332,
+  "model_calls": 0,
+  "next_phase_started": false,
+  "pairs": 197568,
+  "prompts": 170184,
+  "scope": "bounded offline structural checks",
+  "version": "phase4a1c-v1"
+}

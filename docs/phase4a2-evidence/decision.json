@@ -1,0 +1,25 @@
+{
+  "blind_forms": 14,
+  "business_thresholds": "proposal_only",
+  "confirmation_generated": false,
+  "decision": "stop_for_design_review",
+  "evidence_sha256": {
+    "audit": "170bb9f7e29b7c895e80cfb6de5aa8dcd8f1dd3db86b3ebe64259157e0777835",
+    "budget": "d44769bc6bd5dc54aad88fdfde26f22608f442bf9a1bc47bd1b2c2e4bc825c01",
+    "forms": "c4d71ab1770f8d0840959460fb9813d11240ca1478675a76b4bbf5cdbac50b97",
+    "inspection": "36ad18d9d95141502e0992dd5daad24860a2104a74d3572abc45a150dcfbf3dc",
+    "manifest": "1feb626bf1179f93d23f08299cfe8e4ea05caacdb759b7f7f3b0ab92d2efde86",
+    "mock": "68894ff35c4a50a249bc04260aa16fe88531788d5bfe5a44d3c1255f5d7a6938",
+    "planning": "8c0646bd528bfa7c7dca26798b43ca3f56d046c7dbf24c1c7614239186f9359b"
+  },
+  "generation_budget": 0,
+  "human_review": "pending",
+  "inference_authorized": false,
+  "matched_actions": 4032,
+  "model_calls": 0,
+  "predecessor": "closed_development_only",
+  "readers_per_rotation": 2,
+  "split": "exposed-development",
+  "total_prompts": 6544,
+  "version": "phase4a2-review-v1"
+}

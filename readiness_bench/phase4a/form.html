@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Production decisions · @CODE@</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto 5rem;padding:1.6rem;max-width:72rem;background:#f4f6f5;color:#142e40;font:1rem/1.5 system-ui,sans-serif}
+header,footer,.actions{display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{margin-bottom:1.4rem}small,summary,legend{color:#006358;font-weight:650}summary{cursor:pointer}
+h1{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.12;margin:.6rem 0}
+details{margin:.5rem 0 1.5rem;max-width:75ch}progress{accent-color:#02695d;width:10rem}
+section{background:white;border:1px solid #ced8d6;border-radius:12px;padding:clamp(.8rem,2.5vw,1.8rem)}
+pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font: .94rem/1.56 ui-monospace,Menlo,monospace}
+pre::first-line{font-weight:bold}
+fieldset{border:0;border-top:1px solid #bccdc9;margin:1.5rem 0 1rem;padding:1rem 0 0;min-width:0}
+legend{padding-right:1rem}.actions{justify-content:flex-start;gap:.6rem}
+.actions label,select,button{padding:.6rem 1rem;border:1px solid #95aaa7;border-radius:7px;cursor:pointer}
+.actions label:has(input:checked){background:#e2f5ee;border-color:#056252}
+.skip{display:inline-block;margin-top:.85rem;font-size:.95rem;color:#476174;cursor:pointer}
+input{accent-color:#056252}
+select{max-width:100%;margin:.3rem 0;font:inherit;color:inherit;background:white}
+footer{margin-top:1.3rem}button{font:inherit;font-weight:650;background:#006358;color:white;border:0}
+#back{background:#e0e9e9;color:#203c4a}
+button:disabled{opacity:.55;cursor:default}
+#status{font-weight:600;color:#85350e}
+@media print{body{padding:0;background:white}section[hidden]{display:block}section{break-before:page;border:0}footer,#status,progress{display:none}}
+</style>
+</head>
+<body>
+<header>
+<div><small>INDEPENDENT RESEARCH &nbsp; / &nbsp; @CODE@</small><h1>Production decisions</h1></div>
+<div><strong id="counter" tabindex="-1"></strong><br><progress id="progress" max="7" value="0" aria-label="Cases completed"></progress></div>
+</header>
+<details open><summary>How to take part</summary>
+<p>These seven cases use synthetic data. Work on your own and treat each case separately. Use only its evidence.
+A calculator and scratch paper are fine. Choose the line requested, or INSUFFICIENT if the evidence cannot establish it.
+If you prefer to leave an item unanswered, use Skip. Tell us separately if anything was unclear.</p>
+<p>Participation is voluntary. This file works offline. No name or contact details are requested. Your responses stay in this tab until
+you save them. Closing it clears your entries. Return only the saved file to the organiser if you want your choices and clarity flags included.</p>
+</details>
+<noscript>To use this form, open the file in a browser with JavaScript enabled.</noscript>
+<form id="survey" autocomplete="off">
+@CASES@
+<footer><button id="back" type="button">Previous</button>
+<span id="status" role="status"></span><button id="next" type="submit">Next case</button></footer>
+</form>
+<script>
+const survey=document.querySelector("#survey"), pages=[...document.querySelectorAll("section")];
+const statusLine=document.querySelector("#status"), back=document.querySelector("#back");
+const counter=document.querySelector("#counter"), next=document.querySelector("#next");
+let position=0;
+function responses(){
+  const data=new FormData(survey);
+  return {form:"@CODE@",choices:pages.map((_,i)=>data.get("q"+i)),flags:pages.map((_,i)=>data.get("f"+i))};
+}
+function complete(r,i){return Boolean(r.choices[i] && r.flags[i]);}
+function update(){
+  const r=responses();
+  document.querySelector("#progress").value=pages.filter((_,i)=>complete(r,i)).length;
+  statusLine.textContent="";
+}
+function show(index){
+  position=index;
+  pages.forEach((p,i)=>{p.hidden=i!==index;});
+  back.disabled=index===0;
+  next.textContent=index===pages.length-1 ? "Save responses" : "Next case";
+  counter.textContent="Case "+(index+1)+" of "+pages.length;
+  update();
+}
+function move(index){
+  show(index);
+  document.querySelector("details").open=false;
+  counter.focus();
+  window.scrollTo(0,0);
+}
+back.addEventListener("click",()=>move(Math.max(0,position-1)));
+survey.addEventListener("change",update);
+survey.addEventListener("submit",event=>{
+  event.preventDefault();
+  const r=responses();
+  if(!complete(r,position)){statusLine.textContent="Choose a response or Skip and answer the clarity question.";return;}
+  if(position<pages.length-1){move(position+1);return;}
+  const missing=pages.findIndex((_,i)=>!complete(r,i));
+  if(missing>=0){move(missing);return;}
+  const link=document.createElement("a");
+  link.href=URL.createObjectURL(new Blob([JSON.stringify(r)],{type:"application/json"}));
+  link.download="responses-@CODE@.json";
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(()=>URL.revokeObjectURL(link.href),3000);
+  statusLine.textContent="Check downloads for responses-@CODE@.json";
+});
+show(0);
+</script>
+</body>
+</html>

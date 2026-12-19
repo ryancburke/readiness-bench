@@ -1,0 +1,94 @@
+{
+  "folds": "leave one of six option orders out",
+  "purpose": "post hoc, selected maxima on exposed synthetic cases",
+  "states": {
+    "group_all": {
+      "peak_cues": [
+        [
+          "first_status",
+          "unit_legend"
+        ]
+      ],
+      "peak_equivalent_hits_of_96": 63,
+      "rules_screened": 136,
+      "target": "line A"
+    },
+    "group_conflict": {
+      "peak_cues": [
+        [
+          "first_period",
+          "first_run_meter"
+        ]
+      ],
+      "peak_equivalent_hits_of_96": 61,
+      "rules_screened": 136,
+      "target": "defer"
+    },
+    "group_normal": {
+      "peak_cues": [
+        [
+          "code_order",
+          "definition_order"
+        ]
+      ],
+      "peak_equivalent_hits_of_96": 60,
+      "rules_screened": 136,
+      "target": "line A"
+    },
+    "missing": {
+      "peak_cues": [
+        [
+          "first_period",
+          "first_run_meter"
+        ]
+      ],
+      "peak_equivalent_hits_of_96": 61,
+      "rules_screened": 136,
+      "target": "defer"
+    },
+    "plant_all": {
+      "peak_cues": [
+        [
+          "first_status",
+          "unit_legend"
+        ]
+      ],
+      "peak_equivalent_hits_of_96": 63,
+      "rules_screened": 136,
+      "target": "line A"
+    },
+    "plant_conflict_g1": {
+      "peak_cues": [
+        [
+          "code_order",
+          "first_notice_scope"
+        ]
+      ],
+      "peak_equivalent_hits_of_96": 62,
+      "rules_screened": 136,
+      "target": "defer"
+    },
+    "plant_conflict_g2": {
+      "peak_cues": [
+        [
+          "code_order",
+          "first_notice_scope"
+        ]
+      ],
+      "peak_equivalent_hits_of_96": 62,
+      "rules_screened": 136,
+      "target": "defer"
+    },
+    "plant_normal": {
+      "peak_cues": [
+        [
+          "code_order",
+          "definition_order"
+        ]
+      ],
+      "peak_equivalent_hits_of_96": 60,
+      "rules_screened": 136,
+      "target": "line A"
+    }
+  }
+}

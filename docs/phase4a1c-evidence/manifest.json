@@ -1,0 +1,806 @@
+{
+  "base_action_keys": {
+    "A": 4032,
+    "B": 4032,
+    "INSUFFICIENT": 2688
+  },
+  "by_task": {
+    "action": 119616,
+    "authority": 30240,
+    "metric": 10164,
+    "threshold": 10164
+  },
+  "design": {
+    "authority_states": [
+      "group_all",
+      "group_normal",
+      "plant_all",
+      "plant_normal",
+      "missing",
+      "group_conflict"
+    ],
+    "basis": "same 96 exposed factories and quantities",
+    "context": 2048,
+    "controls": [
+      "entity",
+      "options",
+      "rows",
+      "notices",
+      "lower",
+      "named",
+      "aliases",
+      "catalogue",
+      "position"
+    ],
+    "expiry_offsets": [
+      -1,
+      0,
+      1
+    ],
+    "factories": 96,
+    "generation_budget": 0,
+    "generators": {
+      "events_first": 41131,
+      "roster_first": 41189
+    },
+    "guidance": [
+      "goal",
+      "steps"
+    ],
+    "histories": [
+      "base",
+      "middle",
+      "final",
+      "both"
+    ],
+    "meter_counts": [
+      3,
+      4,
+      5
+    ],
+    "near_max_pct": 3,
+    "predecessor": "phase4a1b-v1",
+    "reports": [
+      17,
+      18,
+      19
+    ],
+    "reserve": 96,
+    "rounding": {
+      "energy_offsets": [
+        -1,
+        0,
+        1
+      ],
+      "kg": [
+        4000,
+        3000
+      ],
+      "per_block": 16,
+      "wh": [
+        600,
+        1200
+      ]
+    },
+    "split": "exposed-development",
+    "states": [
+      "group_all",
+      "group_normal",
+      "plant_all",
+      "plant_normal",
+      "missing",
+      "group_conflict",
+      "plant_conflict_g1",
+      "plant_conflict_g2"
+    ],
+    "stop": {
+      "additional_methods": [
+        "alternate",
+        "inactive",
+        "open_ended",
+        "combined"
+      ],
+      "factories_per_generator": 48,
+      "maximum_blind_joint_hits": 0,
+      "maximum_replay_mismatches": 0,
+      "maximum_unrelated_target_changes": 0,
+      "minimum_changed_per_block": 8,
+      "minimum_clear_moving_sites": 4,
+      "minimum_clear_per_block": 4,
+      "minimum_legacy_methods": 28,
+      "minimum_legacy_pair_failures": 1,
+      "minimum_moving_sites": 8,
+      "minimum_policy_reversals": 8,
+      "minimum_stable_per_block": 8,
+      "minimum_stable_sites": 8,
+      "previous_faults": 32,
+      "previous_links": 70560,
+      "previous_prompts": 80136
+    },
+    "threshold_kwh_per_kg": 1,
+    "version": "phase4a1c-v1",
+    "views": [
+      "L0",
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "EDGE"
+    ],
+    "wide_max_pct": 65,
+    "wide_min_pct": 5
+  },
+  "design_checks": {
+    "events_first": {
+      "assignment_transitions": {
+        "renewals": 48,
+        "transfers": 144
+      },
+      "by_intervention": {
+        "later_line": {
+          "changed_factories": 31,
+          "stable_factories": 38,
+          "wide_reversals": 9
+        },
+        "meter_ids": {
+          "changed_factories": 36,
+          "stable_factories": 36,
+          "wide_reversals": 16
+        },
+        "transfer": {
+          "changed_factories": 33,
+          "stable_factories": 39,
+          "wide_reversals": 13
+        }
+      },
+      "crossed_cells": 48,
+      "factories": 48,
+      "meters_by_moves": {
+        "0": 96,
+        "1": 48,
+        "2": 48
+      },
+      "meters_per_factory": {
+        "3": 16,
+        "4": 16,
+        "5": 16
+      }
+    },
+    "roster_first": {
+      "assignment_transitions": {
+        "renewals": 55,
+        "transfers": 158
+      },
+      "by_intervention": {
+        "later_line": {
+          "changed_factories": 27,
+          "stable_factories": 45,
+          "wide_reversals": 5
+        },
+        "meter_ids": {
+          "changed_factories": 31,
+          "stable_factories": 43,
+          "wide_reversals": 11
+        },
+        "transfer": {
+          "changed_factories": 36,
+          "stable_factories": 39,
+          "wide_reversals": 14
+        }
+      },
+      "crossed_cells": 48,
+      "factories": 48,
+      "meters_by_moves": {
+        "0": 82,
+        "1": 62,
+        "2": 48
+      },
+      "meters_per_factory": {
+        "3": 16,
+        "4": 16,
+        "5": 16
+      }
+    }
+  },
+  "deterministic_base_checks_per_view": {
+    "cases": 768,
+    "outcomes": {
+      "A_rate_high_5pct": {
+        "correct_abstention": 96,
+        "correct_choice": 408,
+        "matches": 504,
+        "unnecessary_abstention": 48,
+        "unsupported_choice": 96,
+        "wrong_choice": 120
+      },
+      "combined": {
+        "correct_abstention": 24,
+        "correct_choice": 227,
+        "invalid": 70,
+        "matches": 251,
+        "unnecessary_abstention": 90,
+        "unsupported_choice": 152,
+        "wrong_choice": 205
+      },
+      "correct": {
+        "correct_abstention": 192,
+        "correct_choice": 576,
+        "matches": 768
+      },
+      "early_rounding": {
+        "correct_abstention": 48,
+        "correct_choice": 282,
+        "invalid": 438,
+        "matches": 330
+      },
+      "equal_priority": {
+        "correct_abstention": 192,
+        "correct_choice": 480,
+        "matches": 672,
+        "unnecessary_abstention": 96
+      },
+      "first_assignment": {
+        "correct_abstention": 24,
+        "correct_choice": 254,
+        "invalid": 60,
+        "matches": 278,
+        "unnecessary_abstention": 52,
+        "unsupported_choice": 152,
+        "wrong_choice": 226
+      },
+      "first_rule": {
+        "correct_abstention": 192,
+        "correct_choice": 480,
+        "matches": 672,
+        "wrong_choice": 96
+      },
+      "no_notices": {
+        "correct_abstention": 192,
+        "correct_choice": 384,
+        "matches": 576,
+        "unnecessary_abstention": 192
+      },
+      "parent_first": {
+        "correct_abstention": 96,
+        "correct_choice": 480,
+        "matches": 576,
+        "unsupported_choice": 96,
+        "wrong_choice": 96
+      },
+      "plant_only": {
+        "correct_abstention": 192,
+        "correct_choice": 480,
+        "matches": 672,
+        "unnecessary_abstention": 96
+      },
+      "singleton": {
+        "correct_abstention": 192,
+        "correct_choice": 480,
+        "matches": 672,
+        "unnecessary_abstention": 96
+      }
+    }
+  },
+  "goal_pairs_per_view": {
+    "action.aliases": {
+      "stable": 128
+    },
+    "action.alone_active": {
+      "changed": 48,
+      "stable": 48
+    },
+    "action.alone_active_after_expired": {
+      "changed": 48,
+      "stable": 48
+    },
+    "action.alone_expired": {
+      "stable": 96
+    },
+    "action.alone_expired_after_active": {
+      "stable": 96
+    },
+    "action.catalogue": {
+      "stable": 128
+    },
+    "action.cause": {
+      "stable": 96
+    },
+    "action.conflict_delay": {
+      "changed": 67,
+      "stable": 29
+    },
+    "action.conflict_exchange": {
+      "changed": 67,
+      "stable": 29
+    },
+    "action.conflict_expiry": {
+      "changed": 48,
+      "stable": 48
+    },
+    "action.conflict_final": {
+      "changed": 67,
+      "stable": 29
+    },
+    "action.conflict_final_after_middle": {
+      "changed": 33,
+      "stable": 63
+    },
+    "action.conflict_long": {
+      "stable": 96
+    },
+    "action.conflict_middle": {
+      "changed": 63,
+      "stable": 33
+    },
+    "action.conflict_middle_after_final": {
+      "changed": 33,
+      "stable": 63
+    },
+    "action.conflict_past": {
+      "stable": 96
+    },
+    "action.conflict_reissue": {
+      "changed": 57,
+      "stable": 39
+    },
+    "action.duplicate_expiry": {
+      "stable": 96
+    },
+    "action.duplicate_long": {
+      "stable": 96
+    },
+    "action.duplicate_past": {
+      "stable": 96
+    },
+    "action.entity": {
+      "changed": 96,
+      "stable": 32
+    },
+    "action.expiry": {
+      "changed": 96,
+      "stable": 96
+    },
+    "action.group_final": {
+      "changed": 87,
+      "stable": 105
+    },
+    "action.group_final_after_middle": {
+      "changed": 40,
+      "stable": 152
+    },
+    "action.group_middle": {
+      "changed": 77,
+      "stable": 115
+    },
+    "action.group_middle_after_final": {
+      "changed": 36,
+      "stable": 156
+    },
+    "action.inherited_balanced": {
+      "changed": 48,
+      "stable": 48
+    },
+    "action.inherited_duplicate": {
+      "changed": 48,
+      "stable": 48
+    },
+    "action.inherited_other": {
+      "changed": 48,
+      "stable": 48
+    },
+    "action.irrelevant_conflict": {
+      "stable": 96
+    },
+    "action.irrelevant_duplicate": {
+      "stable": 96
+    },
+    "action.later_line": {
+      "changed": 71,
+      "stable": 121
+    },
+    "action.local_active": {
+      "changed": 96,
+      "stable": 96
+    },
+    "action.local_active_after_expired": {
+      "changed": 96,
+      "stable": 96
+    },
+    "action.local_agreement": {
+      "changed": 96,
+      "stable": 96
+    },
+    "action.local_compensated": {
+      "changed": 96,
+      "stable": 96
+    },
+    "action.local_conflict": {
+      "changed": 96,
+      "stable": 96
+    },
+    "action.local_expired": {
+      "stable": 192
+    },
+    "action.local_expired_after_active": {
+      "stable": 192
+    },
+    "action.local_without_parent": {
+      "changed": 48,
+      "stable": 48
+    },
+    "action.lower": {
+      "changed": 96,
+      "stable": 32
+    },
+    "action.meter_ids": {
+      "changed": 84,
+      "stable": 108
+    },
+    "action.missing_delay": {
+      "changed": 67,
+      "stable": 29
+    },
+    "action.missing_exchange": {
+      "changed": 67,
+      "stable": 29
+    },
+    "action.missing_final": {
+      "changed": 67,
+      "stable": 29
+    },
+    "action.missing_final_after_middle": {
+      "changed": 33,
+      "stable": 63
+    },
+    "action.missing_middle": {
+      "changed": 63,
+      "stable": 33
+    },
+    "action.missing_middle_after_final": {
+      "changed": 33,
+      "stable": 63
+    },
+    "action.missing_reissue": {
+      "changed": 57,
+      "stable": 39
+    },
+    "action.named": {
+      "stable": 128
+    },
+    "action.notices": {
+      "stable": 128
+    },
+    "action.options": {
+      "stable": 128
+    },
+    "action.other_dup_current": {
+      "stable": 96
+    },
+    "action.other_dup_date": {
+      "stable": 96
+    },
+    "action.other_dup_label": {
+      "stable": 96
+    },
+    "action.other_opp_current": {
+      "stable": 96
+    },
+    "action.other_opp_date": {
+      "stable": 96
+    },
+    "action.other_opp_label": {
+      "stable": 96
+    },
+    "action.override_both": {
+      "changed": 34,
+      "stable": 158
+    },
+    "action.override_final": {
+      "changed": 50,
+      "stable": 142
+    },
+    "action.override_middle": {
+      "changed": 42,
+      "stable": 150
+    },
+    "action.parent": {
+      "changed": 48,
+      "stable": 48
+    },
+    "action.plant_balanced": {
+      "changed": 48,
+      "stable": 48
+    },
+    "action.plant_delay": {
+      "changed": 87,
+      "stable": 105
+    },
+    "action.plant_duplicate": {
+      "changed": 48,
+      "stable": 48
+    },
+    "action.plant_exchange": {
+      "changed": 84,
+      "stable": 108
+    },
+    "action.plant_final": {
+      "changed": 87,
+      "stable": 105
+    },
+    "action.plant_final_after_middle": {
+      "changed": 40,
+      "stable": 152
+    },
+    "action.plant_middle": {
+      "changed": 77,
+      "stable": 115
+    },
+    "action.plant_middle_after_final": {
+      "changed": 36,
+      "stable": 156
+    },
+    "action.plant_reissue": {
+      "changed": 71,
+      "stable": 121
+    },
+    "action.position": {
+      "stable": 128
+    },
+    "action.reinterpret": {
+      "changed": 96,
+      "stable": 96
+    },
+    "action.report_day": {
+      "changed": 48,
+      "stable": 48
+    },
+    "action.rows": {
+      "stable": 128
+    },
+    "action.same_conflict": {
+      "stable": 96
+    },
+    "action.sole_expiry": {
+      "changed": 48,
+      "stable": 48
+    },
+    "action.sole_long": {
+      "stable": 96
+    },
+    "action.sole_past": {
+      "stable": 96
+    },
+    "action.start_duplicate": {
+      "stable": 96
+    },
+    "action.start_local": {
+      "changed": 48,
+      "stable": 48
+    },
+    "action.start_opposing": {
+      "changed": 48,
+      "stable": 48
+    },
+    "action.start_sole": {
+      "changed": 48,
+      "stable": 48
+    },
+    "action.transfer": {
+      "changed": 87,
+      "stable": 105
+    },
+    "action.unbacked_rule": {
+      "changed": 48,
+      "stable": 48
+    },
+    "authority.alone_active": {
+      "changed": 96
+    },
+    "authority.alone_active_after_expired": {
+      "changed": 96
+    },
+    "authority.alone_expired": {
+      "stable": 96
+    },
+    "authority.alone_expired_after_active": {
+      "stable": 96
+    },
+    "authority.cause": {
+      "changed": 96
+    },
+    "authority.conflict_expiry": {
+      "changed": 96
+    },
+    "authority.conflict_long": {
+      "stable": 96
+    },
+    "authority.conflict_past": {
+      "stable": 96
+    },
+    "authority.duplicate_expiry": {
+      "stable": 96
+    },
+    "authority.duplicate_long": {
+      "stable": 96
+    },
+    "authority.duplicate_past": {
+      "stable": 96
+    },
+    "authority.expiry": {
+      "changed": 192
+    },
+    "authority.inherited_balanced": {
+      "changed": 96
+    },
+    "authority.inherited_duplicate": {
+      "changed": 96
+    },
+    "authority.inherited_other": {
+      "changed": 96
+    },
+    "authority.irrelevant_conflict": {
+      "stable": 96
+    },
+    "authority.irrelevant_duplicate": {
+      "stable": 96
+    },
+    "authority.local_active": {
+      "changed": 192
+    },
+    "authority.local_active_after_expired": {
+      "changed": 192
+    },
+    "authority.local_agreement": {
+      "changed": 192
+    },
+    "authority.local_compensated": {
+      "changed": 192
+    },
+    "authority.local_conflict": {
+      "changed": 192
+    },
+    "authority.local_expired": {
+      "stable": 192
+    },
+    "authority.local_expired_after_active": {
+      "stable": 192
+    },
+    "authority.local_without_parent": {
+      "changed": 96
+    },
+    "authority.other_dup_current": {
+      "stable": 96
+    },
+    "authority.other_dup_date": {
+      "stable": 96
+    },
+    "authority.other_dup_label": {
+      "stable": 96
+    },
+    "authority.other_opp_current": {
+      "stable": 96
+    },
+    "authority.other_opp_date": {
+      "stable": 96
+    },
+    "authority.other_opp_label": {
+      "stable": 96
+    },
+    "authority.parent": {
+      "changed": 96
+    },
+    "authority.plant_balanced": {
+      "changed": 96
+    },
+    "authority.plant_duplicate": {
+      "changed": 96
+    },
+    "authority.report_day": {
+      "changed": 96
+    },
+    "authority.same_conflict": {
+      "stable": 96
+    },
+    "authority.sole_expiry": {
+      "changed": 96
+    },
+    "authority.sole_long": {
+      "stable": 96
+    },
+    "authority.sole_past": {
+      "stable": 96
+    },
+    "authority.start_duplicate": {
+      "stable": 96
+    },
+    "authority.start_local": {
+      "changed": 96
+    },
+    "authority.start_opposing": {
+      "changed": 96
+    },
+    "authority.start_sole": {
+      "changed": 96
+    },
+    "authority.unbacked_rule": {
+      "changed": 96
+    },
+    "metric.group_final": {
+      "changed": 192
+    },
+    "metric.group_final_after_middle": {
+      "changed": 192
+    },
+    "metric.group_middle": {
+      "changed": 164,
+      "stable": 28
+    },
+    "metric.group_middle_after_final": {
+      "changed": 164,
+      "stable": 28
+    },
+    "metric.later_line": {
+      "changed": 192
+    },
+    "metric.meter_ids": {
+      "changed": 192
+    },
+    "metric.round_low_tie": {
+      "changed": 32
+    },
+    "metric.round_reverse": {
+      "changed": 32
+    },
+    "metric.round_tie_high": {
+      "changed": 32
+    },
+    "threshold.group_final": {
+      "changed": 124,
+      "stable": 68
+    },
+    "threshold.group_final_after_middle": {
+      "changed": 89,
+      "stable": 103
+    },
+    "threshold.group_middle": {
+      "changed": 105,
+      "stable": 87
+    },
+    "threshold.group_middle_after_final": {
+      "changed": 71,
+      "stable": 121
+    },
+    "threshold.later_line": {
+      "changed": 100,
+      "stable": 92
+    },
+    "threshold.meter_ids": {
+      "changed": 122,
+      "stable": 70
+    },
+    "threshold.round_low_tie": {
+      "changed": 32
+    },
+    "threshold.round_reverse": {
+      "changed": 32
+    },
+    "threshold.round_tie_high": {
+      "changed": 32
+    }
+  },
+  "human_responses": 0,
+  "inventories": 8204,
+  "linked_comparisons": 197568,
+  "models_invoked": 0,
+  "sha256": {
+    "private/contrasts.jsonl": "1c0aa47cfbfbef6c8cd5adf317887494b3f3fac2b2405cf509a2f09364e84767",
+    "private/inventory.jsonl": "346377b92fca761de7434202b687e3767dbaf838561dc79957cf9b43920f2c27",
+    "private/key.jsonl": "2a784a0b58ab0539b8c2e60998419aea72ecb87202744469f89804551a91b80a",
+    "private/physical.jsonl": "bb2432a2633176376e75c8a73d5205ca7b3c6890322613d8920c725a1ef3d85d",
+    "prompts.jsonl": "04e1feb75f8324e41d7df5703e48aec66642fb1e324f6d8738dc8c1607ccae94"
+  },
+  "unique_texts": 170184,
+  "verified_graph_pairs": 24312,
+  "version": "phase4a1c-v1"
+}

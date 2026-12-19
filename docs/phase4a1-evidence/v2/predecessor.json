@@ -1,0 +1,15 @@
+{
+  "exact": {
+    "action": 21504,
+    "authority": 5376,
+    "metric": 2772,
+    "threshold": 2772
+  },
+  "purpose": "v1 calendar and end-only procedure",
+  "scheduled": {
+    "action": 21504,
+    "authority": 5376,
+    "metric": 2772,
+    "threshold": 2772
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "version": "phase4a-v2",
+  "split": "exposed-development",
+  "seed": 41001,
+  "sites": 96,
+  "views": ["L0", "L1", "L2", "L3", "L4", "L5", "EDGE"],
+  "states": ["ALL", "NORMAL", "UNKNOWN", "CONFLICT"],
+  "guidance": ["goal", "steps"],
+  "alternates": ["entity", "options", "rows", "aliases", "lower", "notices"],
+  "alternate_sites": [1, 26, 11, 20, 37, 6, 47, 16, 49, 74, 59, 68, 85, 54, 95, 64],
+  "red_means_normal": [1, 16, 20, 37, 54, 59, 74, 95],
+  "profiles": {
+    "stable": ["K0K0", "K0K0", "K0K1", "K1K0", "K1D1", "E0E0", "E0E0", "E0E0", "E0E1", "E1E0", "D0K1", "D1D0"],
+    "reversal": ["K0E1", "K1E0", "K1E0", "K1E1", "K1D0", "E0K1", "E0K1", "E1K0", "E1K1", "E1D1", "D0E1", "D1K1"]
+  },
+  "context": 2048,
+  "reserve": 32,
+  "generation_budget": 0
+}

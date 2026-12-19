@@ -1,0 +1,39 @@
+{
+  "forms": 16,
+  "items_per_form": 7,
+  "pairs": [
+    {
+      "review-156DBC6683.html": "e170a3192fa8873e13846566ff885b44a553b96631ad9ed2b2e193c678f6e0a6",
+      "review-E348BCA99D.html": "fc384248228ec631b037d3906a9f21ab0e38896ff4443ea62b758877e7612136"
+    },
+    {
+      "review-9AEDC21427.html": "5bc4d3e8a1e4af7e50339a9c5002f07beb39af418148c728219ed7e899dfb85c",
+      "review-E2A8F510D3.html": "6eb2844352ac98735850655ae90b82fa284e33c8cab3f3f96b180660d28c2109"
+    },
+    {
+      "review-7121A509C4.html": "42f6072fc4147a4aca39d60325b122378b7b2418c8d7819bf20ed3aec849a3f7",
+      "review-F670787E72.html": "5e2232e592cdbc0163f1e17cf376eb97a85a945c58341444036466fcb252b9a2"
+    },
+    {
+      "review-8586AC6F4B.html": "791ce44a00d9934e35c99e25aa134829e4be35c9a38ef22b07abc11371d42062",
+      "review-87A4F6724E.html": "439c21b326c698ad22d7ca6c9f53c029f2bbed12179ea9ae7c8b52efb33fbca7"
+    },
+    {
+      "review-03C4696D8F.html": "3f016b4d30cfb1519a9e1dbb5d654777af8a8c899612ce8e876070dab51b4ac7",
+      "review-89B7A59AC9.html": "bcc2c6c468dcb56a51ae0c2b5a1318b83521158df835ada3c4064822df6087aa"
+    },
+    {
+      "review-08E7DAC88C.html": "9c9ad89b17ef576bbd4e6d11f91877386e7dd5a2554826f565aca23e68f455eb",
+      "review-B3B5B67BAA.html": "e3e89d35ac07436769760583ff6f5b1ca237af09b1a7ff4da0afe9d2b3e5ba8f"
+    },
+    {
+      "review-7B41BC453F.html": "d64fdf47a989ac2f760e1b67f7512aabdc28db9162bf2679eb835431dc319783",
+      "review-BB4CFEF40C.html": "f0ba3e06541b84cdc10c2a7c907419fad7e7dfa6328c341061cf5e8c8ec86f05"
+    },
+    {
+      "review-790CB973C3.html": "3d76f44bcc6a893e81389e1612caf37ba939ad17aa9d3a3aec01c666ec37a0b1",
+      "review-7CDEAB5FCD.html": "99564f7c5856e8648a4bb2233fb51fce7f95b1a0a3a847a0f98f2ac5c4056aa6"
+    }
+  ],
+  "returned": 0
+}

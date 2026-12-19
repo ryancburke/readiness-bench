@@ -1,0 +1,215 @@
+{
+  "action_targets": {
+    "A": 14,
+    "B": 14,
+    "INSUFFICIENT": 8
+  },
+  "contains_answers": true,
+  "displayed_answers_verified": 48,
+  "examples": [
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "meter_ids",
+      "site": 20,
+      "task": "action",
+      "view": "L5"
+    },
+    {
+      "changed": false,
+      "guidance": "goal",
+      "kind": "meter_ids",
+      "site": 61,
+      "task": "action",
+      "view": "L0"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "later_line",
+      "site": 93,
+      "task": "action",
+      "view": "L4"
+    },
+    {
+      "changed": false,
+      "guidance": "steps",
+      "kind": "later_line",
+      "site": 41,
+      "task": "action",
+      "view": "L3"
+    },
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "transfer",
+      "site": 69,
+      "task": "action",
+      "view": "L1"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "local_agreement",
+      "site": 24,
+      "task": "action",
+      "view": "L5"
+    },
+    {
+      "changed": false,
+      "guidance": "steps",
+      "kind": "local_agreement",
+      "site": 58,
+      "task": "action",
+      "view": "L2"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "local_without_parent",
+      "site": 80,
+      "task": "action",
+      "view": "L4"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "unbacked_rule",
+      "site": 21,
+      "task": "action",
+      "view": "EDGE"
+    },
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "plant_balanced",
+      "site": 72,
+      "task": "action",
+      "view": "L0"
+    },
+    {
+      "changed": false,
+      "guidance": "goal",
+      "kind": "plant_duplicate",
+      "site": 40,
+      "task": "action",
+      "view": "L2"
+    },
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "inherited_duplicate",
+      "site": 29,
+      "task": "action",
+      "view": "L4"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "inherited_balanced",
+      "site": 84,
+      "task": "action",
+      "view": "L1"
+    },
+    {
+      "changed": false,
+      "guidance": "steps",
+      "kind": "irrelevant_duplicate",
+      "site": 82,
+      "task": "action",
+      "view": "L5"
+    },
+    {
+      "changed": false,
+      "guidance": "goal",
+      "kind": "irrelevant_conflict",
+      "site": 35,
+      "task": "action",
+      "view": "EDGE"
+    },
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "start_sole",
+      "site": 26,
+      "task": "action",
+      "view": "L3"
+    },
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "start_opposing",
+      "site": 73,
+      "task": "action",
+      "view": "L4"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "report_day",
+      "site": 19,
+      "task": "action",
+      "view": "L5"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "plant_duplicate",
+      "site": 75,
+      "task": "authority",
+      "view": "L5"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "inherited_other",
+      "site": 47,
+      "task": "authority",
+      "view": "L3"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "later_line",
+      "site": 68,
+      "task": "metric",
+      "view": "L1"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "meter_ids",
+      "site": 86,
+      "task": "metric",
+      "view": "L4"
+    },
+    {
+      "guidance": "goal",
+      "kind": "boundary",
+      "site": 5,
+      "task": "metric and threshold",
+      "view": "L4"
+    },
+    {
+      "guidance": "goal",
+      "kind": "boundary",
+      "site": 8,
+      "task": "metric and threshold",
+      "view": "L4"
+    }
+  ],
+  "guidance": {
+    "goal": 9,
+    "steps": 9
+  },
+  "orders": {
+    "ABI": 3,
+    "AIB": 3,
+    "BAI": 3,
+    "BIA": 3,
+    "IAB": 3,
+    "IBA": 3
+  },
+  "pairs": 24,
+  "sha256": "fe0ccaf8d70cf8b283223ebd0da6aa92e8d743637bce449d473b31d61bef5176"
+}

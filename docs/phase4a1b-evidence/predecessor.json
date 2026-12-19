@@ -1,0 +1,21 @@
+{
+  "legacy_faults": 28,
+  "observed": {
+    "action": 41664,
+    "authority": 8736,
+    "metric": 5460,
+    "threshold": 5460
+  },
+  "pairs": 51744,
+  "predecessor": "phase4a1-v2",
+  "reproduced": {
+    "action": 41664,
+    "authority": 8736,
+    "metric": 5460,
+    "threshold": 5460
+  },
+  "synchronized_renewals": {
+    "attempted": 34,
+    "wrong_line": 17
+  }
+}

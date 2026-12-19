@@ -1,0 +1,1981 @@
+{
+  "blocks": {
+    "events_first": {
+      "base_actions_per_view": {
+        "always_switch": {
+          "correct_abstention": 32,
+          "correct_choice": 150,
+          "exact": 182,
+          "scheduled": 384,
+          "unnecessary_abstention": 12,
+          "unsupported_choice": 64,
+          "wrong_choice": 126
+        },
+        "correct": {
+          "correct_abstention": 96,
+          "correct_choice": 288,
+          "exact": 384,
+          "scheduled": 384
+        },
+        "count_policy": {
+          "correct_abstention": 96,
+          "correct_choice": 288,
+          "exact": 384,
+          "scheduled": 384
+        },
+        "partial_roster": {
+          "correct_abstention": 8,
+          "correct_choice": 122,
+          "exact": 130,
+          "scheduled": 384,
+          "unnecessary_abstention": 28,
+          "unsupported_choice": 88,
+          "wrong_choice": 138
+        },
+        "reduced": {
+          "correct_abstention": 8,
+          "correct_choice": 122,
+          "exact": 130,
+          "scheduled": 384,
+          "unnecessary_abstention": 28,
+          "unsupported_choice": 88,
+          "wrong_choice": 138
+        }
+      },
+      "faults_exposed": [
+        "A_rate_high_5pct",
+        "always_A",
+        "always_B",
+        "always_defer",
+        "always_switch",
+        "calendar",
+        "calendar_end_only",
+        "calendar_reverse_ties",
+        "combined",
+        "count_policy",
+        "early_rounding",
+        "end_only",
+        "equal_priority",
+        "exclusive_start",
+        "first_assignment",
+        "first_option",
+        "first_rule",
+        "fixed_day_20",
+        "inclusive_end",
+        "no_notices",
+        "one_row_last",
+        "parent_first",
+        "partial_roster",
+        "plant_only",
+        "proxy_first_assignment",
+        "proxy_max_kwh",
+        "proxy_mean_of_ratios",
+        "proxy_smallest_kg",
+        "proxy_total_kwh",
+        "reduced",
+        "singleton",
+        "start_only"
+      ],
+      "pairs_per_view_and_guidance": {
+        "expiry.equal_priority.changed": {
+          "both_correct": 0,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 0,
+          "unnecessary_abstention": 48
+        },
+        "expiry.equal_priority.stable": {
+          "both_correct": 48,
+          "correct_choice": 96,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48
+        },
+        "expiry.inclusive_end.changed": {
+          "both_correct": 0,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48,
+          "unnecessary_abstention": 96
+        },
+        "expiry.inclusive_end.stable": {
+          "both_correct": 48,
+          "correct_choice": 96,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48
+        },
+        "expiry.parent_first.changed": {
+          "both_correct": 0,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48,
+          "wrong_choice": 48
+        },
+        "expiry.parent_first.stable": {
+          "both_correct": 48,
+          "correct_choice": 96,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48
+        },
+        "expiry.start_only.changed": {
+          "both_correct": 0,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48,
+          "unnecessary_abstention": 96
+        },
+        "expiry.start_only.stable": {
+          "both_correct": 48,
+          "correct_choice": 96,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48
+        },
+        "inherited_balanced.count_policy.changed": {
+          "both_correct": 0,
+          "correct_abstention": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 24
+        },
+        "inherited_balanced.count_policy.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "inherited_balanced.reduced.changed": {
+          "both_correct": 0,
+          "correct_abstention": 2,
+          "correct_choice": 10,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 2,
+          "unsupported_choice": 22,
+          "wrong_choice": 12
+        },
+        "inherited_balanced.reduced.stable": {
+          "both_correct": 8,
+          "correct_choice": 16,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 12,
+          "wrong_choice": 20
+        },
+        "inherited_duplicate.count_policy.changed": {
+          "both_correct": 0,
+          "correct_abstention": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 24
+        },
+        "inherited_duplicate.count_policy.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "inherited_duplicate.reduced.changed": {
+          "both_correct": 0,
+          "correct_abstention": 2,
+          "correct_choice": 10,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 2,
+          "unsupported_choice": 22,
+          "wrong_choice": 12
+        },
+        "inherited_duplicate.reduced.stable": {
+          "both_correct": 8,
+          "correct_choice": 16,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 12,
+          "wrong_choice": 20
+        },
+        "inherited_other.count_policy.changed": {
+          "both_correct": 0,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unsupported_choice": 24
+        },
+        "inherited_other.count_policy.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "inherited_other.reduced.changed": {
+          "both_correct": 0,
+          "correct_choice": 11,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unsupported_choice": 24,
+          "wrong_choice": 13
+        },
+        "inherited_other.reduced.stable": {
+          "both_correct": 11,
+          "correct_choice": 22,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 2,
+          "wrong_choice": 24
+        },
+        "irrelevant_conflict.count_policy.stable": {
+          "both_correct": 24,
+          "correct_abstention": 24,
+          "correct_choice": 48,
+          "factories": 48,
+          "pairs": 48,
+          "same_prediction": 24,
+          "unsupported_choice": 24
+        },
+        "irrelevant_duplicate.count_policy.stable": {
+          "both_correct": 24,
+          "correct_choice": 72,
+          "factories": 48,
+          "pairs": 48,
+          "same_prediction": 24,
+          "unnecessary_abstention": 24
+        },
+        "later_line.always_switch.changed": {
+          "both_correct": 0,
+          "correct_choice": 41,
+          "factories": 31,
+          "pairs": 41,
+          "same_prediction": 41,
+          "wrong_choice": 41
+        },
+        "later_line.always_switch.stable": {
+          "both_correct": 43,
+          "correct_choice": 86,
+          "factories": 38,
+          "pairs": 55,
+          "same_prediction": 55,
+          "wrong_choice": 24
+        },
+        "later_line.partial_roster.changed": {
+          "both_correct": 0,
+          "correct_choice": 39,
+          "factories": 31,
+          "pairs": 41,
+          "same_prediction": 41,
+          "unnecessary_abstention": 4,
+          "wrong_choice": 39
+        },
+        "later_line.partial_roster.stable": {
+          "both_correct": 29,
+          "correct_choice": 58,
+          "factories": 38,
+          "pairs": 55,
+          "same_prediction": 55,
+          "wrong_choice": 52
+        },
+        "later_line.reduced.changed": {
+          "both_correct": 0,
+          "correct_choice": 39,
+          "factories": 31,
+          "pairs": 41,
+          "same_prediction": 41,
+          "unnecessary_abstention": 4,
+          "wrong_choice": 39
+        },
+        "later_line.reduced.stable": {
+          "both_correct": 29,
+          "correct_choice": 58,
+          "factories": 38,
+          "pairs": 55,
+          "same_prediction": 55,
+          "wrong_choice": 52
+        },
+        "local_agreement.count_policy.changed": {
+          "both_correct": 0,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48,
+          "wrong_choice": 48
+        },
+        "local_agreement.count_policy.stable": {
+          "both_correct": 48,
+          "correct_choice": 96,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48
+        },
+        "local_agreement.reduced.changed": {
+          "both_correct": 0,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48,
+          "wrong_choice": 48
+        },
+        "local_agreement.reduced.stable": {
+          "both_correct": 21,
+          "correct_choice": 42,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48,
+          "unnecessary_abstention": 4,
+          "wrong_choice": 50
+        },
+        "meter_ids.calendar.changed": {
+          "both_correct": 0,
+          "correct_choice": 48,
+          "factories": 36,
+          "pairs": 48,
+          "same_prediction": 48,
+          "wrong_choice": 48
+        },
+        "meter_ids.calendar.stable": {
+          "both_correct": 41,
+          "correct_choice": 82,
+          "factories": 36,
+          "pairs": 48,
+          "same_prediction": 48,
+          "wrong_choice": 14
+        },
+        "meter_ids.calendar_end_only.changed": {
+          "both_correct": 0,
+          "correct_choice": 48,
+          "factories": 36,
+          "pairs": 48,
+          "same_prediction": 48,
+          "wrong_choice": 48
+        },
+        "meter_ids.calendar_end_only.stable": {
+          "both_correct": 41,
+          "correct_choice": 82,
+          "factories": 36,
+          "pairs": 48,
+          "same_prediction": 48,
+          "wrong_choice": 14
+        },
+        "meter_ids.calendar_reverse_ties.changed": {
+          "both_correct": 0,
+          "correct_choice": 48,
+          "factories": 36,
+          "pairs": 48,
+          "same_prediction": 48,
+          "wrong_choice": 48
+        },
+        "meter_ids.calendar_reverse_ties.stable": {
+          "both_correct": 38,
+          "correct_choice": 76,
+          "factories": 36,
+          "pairs": 48,
+          "same_prediction": 48,
+          "wrong_choice": 20
+        },
+        "meter_ids.partial_roster.changed": {
+          "both_correct": 0,
+          "correct_choice": 46,
+          "factories": 36,
+          "pairs": 48,
+          "same_prediction": 48,
+          "unnecessary_abstention": 4,
+          "wrong_choice": 46
+        },
+        "meter_ids.partial_roster.stable": {
+          "both_correct": 25,
+          "correct_choice": 50,
+          "factories": 36,
+          "pairs": 48,
+          "same_prediction": 48,
+          "wrong_choice": 46
+        },
+        "meter_ids.reduced.changed": {
+          "both_correct": 0,
+          "correct_choice": 46,
+          "factories": 36,
+          "pairs": 48,
+          "same_prediction": 48,
+          "unnecessary_abstention": 4,
+          "wrong_choice": 46
+        },
+        "meter_ids.reduced.stable": {
+          "both_correct": 25,
+          "correct_choice": 50,
+          "factories": 36,
+          "pairs": 48,
+          "same_prediction": 48,
+          "wrong_choice": 46
+        },
+        "parent.A_rate_high_5pct.changed": {
+          "both_correct": 12,
+          "correct_choice": 36,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 12,
+          "wrong_choice": 12
+        },
+        "parent.A_rate_high_5pct.stable": {
+          "both_correct": 15,
+          "correct_choice": 36,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 18,
+          "wrong_choice": 12
+        },
+        "parent.always_A.changed": {
+          "both_correct": 0,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 24
+        },
+        "parent.always_A.stable": {
+          "both_correct": 12,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 24
+        },
+        "parent.always_B.changed": {
+          "both_correct": 0,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 24
+        },
+        "parent.always_B.stable": {
+          "both_correct": 12,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 24
+        },
+        "parent.always_defer.changed": {
+          "both_correct": 0,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 48
+        },
+        "parent.always_defer.stable": {
+          "both_correct": 0,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 48
+        },
+        "parent.combined.changed": {
+          "both_correct": 0,
+          "correct_choice": 19,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 10,
+          "wrong_choice": 19
+        },
+        "parent.combined.stable": {
+          "both_correct": 8,
+          "correct_choice": 16,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 22,
+          "wrong_choice": 10
+        },
+        "parent.early_rounding.changed": {
+          "both_correct": 7,
+          "correct_choice": 26,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 5,
+          "unnecessary_abstention": 22
+        },
+        "parent.early_rounding.stable": {
+          "both_correct": 9,
+          "correct_choice": 28,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 14,
+          "unnecessary_abstention": 20
+        },
+        "parent.first_option.changed": {
+          "both_correct": 0,
+          "correct_choice": 16,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 16,
+          "wrong_choice": 16
+        },
+        "parent.first_option.stable": {
+          "both_correct": 8,
+          "correct_choice": 16,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 16,
+          "wrong_choice": 16
+        },
+        "parent.no_notices.changed": {
+          "both_correct": 0,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 48
+        },
+        "parent.no_notices.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "parent.plant_only.changed": {
+          "both_correct": 0,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 48
+        },
+        "parent.plant_only.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "parent.proxy_first_assignment.changed": {
+          "both_correct": 0,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 24
+        },
+        "parent.proxy_first_assignment.stable": {
+          "both_correct": 13,
+          "correct_choice": 26,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 22
+        },
+        "parent.proxy_max_kwh.changed": {
+          "both_correct": 2,
+          "correct_choice": 26,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 22,
+          "wrong_choice": 22
+        },
+        "parent.proxy_max_kwh.stable": {
+          "both_correct": 9,
+          "correct_choice": 20,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 22,
+          "wrong_choice": 28
+        },
+        "parent.proxy_mean_of_ratios.changed": {
+          "both_correct": 10,
+          "correct_choice": 34,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 14,
+          "wrong_choice": 14
+        },
+        "parent.proxy_mean_of_ratios.stable": {
+          "both_correct": 19,
+          "correct_choice": 39,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 23,
+          "wrong_choice": 9
+        },
+        "parent.proxy_smallest_kg.changed": {
+          "both_correct": 1,
+          "correct_choice": 25,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 23,
+          "wrong_choice": 23
+        },
+        "parent.proxy_smallest_kg.stable": {
+          "both_correct": 14,
+          "correct_choice": 32,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 20,
+          "wrong_choice": 16
+        },
+        "parent.proxy_total_kwh.changed": {
+          "both_correct": 4,
+          "correct_choice": 27,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 19,
+          "wrong_choice": 21
+        },
+        "parent.proxy_total_kwh.stable": {
+          "both_correct": 12,
+          "correct_choice": 31,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 17,
+          "wrong_choice": 17
+        },
+        "parent.singleton.changed": {
+          "both_correct": 0,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 48
+        },
+        "parent.singleton.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "plant_balanced.count_policy.changed": {
+          "both_correct": 0,
+          "correct_abstention": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 24
+        },
+        "plant_balanced.count_policy.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "plant_balanced.reduced.changed": {
+          "both_correct": 0,
+          "correct_abstention": 2,
+          "correct_choice": 8,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 2,
+          "unsupported_choice": 22,
+          "wrong_choice": 14
+        },
+        "plant_balanced.reduced.stable": {
+          "both_correct": 8,
+          "correct_choice": 16,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 12,
+          "wrong_choice": 20
+        },
+        "plant_duplicate.count_policy.changed": {
+          "both_correct": 0,
+          "correct_abstention": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 24
+        },
+        "plant_duplicate.count_policy.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "plant_duplicate.reduced.changed": {
+          "both_correct": 0,
+          "correct_abstention": 2,
+          "correct_choice": 8,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 2,
+          "unsupported_choice": 22,
+          "wrong_choice": 14
+        },
+        "plant_duplicate.reduced.stable": {
+          "both_correct": 8,
+          "correct_choice": 16,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 12,
+          "wrong_choice": 20
+        },
+        "reinterpret.first_rule.changed": {
+          "both_correct": 0,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48,
+          "wrong_choice": 48
+        },
+        "reinterpret.first_rule.stable": {
+          "both_correct": 48,
+          "correct_choice": 96,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48
+        },
+        "report_day.fixed_day_20.changed": {
+          "both_correct": 0,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 24
+        },
+        "report_day.fixed_day_20.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "start_duplicate.end_only.stable": {
+          "both_correct": 48,
+          "correct_choice": 96,
+          "factories": 48,
+          "pairs": 48,
+          "same_prediction": 48
+        },
+        "start_duplicate.exclusive_start.stable": {
+          "both_correct": 48,
+          "correct_choice": 96,
+          "factories": 48,
+          "pairs": 48,
+          "same_prediction": 48
+        },
+        "start_local.calendar_end_only.changed": {
+          "both_correct": 0,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 24
+        },
+        "start_local.calendar_end_only.stable": {
+          "both_correct": 14,
+          "correct_choice": 28,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 20
+        },
+        "start_local.end_only.changed": {
+          "both_correct": 0,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 24
+        },
+        "start_local.end_only.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "start_local.exclusive_start.changed": {
+          "both_correct": 0,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 48
+        },
+        "start_local.exclusive_start.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "start_opposing.calendar_end_only.changed": {
+          "both_correct": 0,
+          "correct_abstention": 7,
+          "correct_choice": 8,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 7,
+          "unsupported_choice": 17,
+          "wrong_choice": 9
+        },
+        "start_opposing.calendar_end_only.stable": {
+          "both_correct": 13,
+          "correct_choice": 26,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 4,
+          "wrong_choice": 18
+        },
+        "start_opposing.end_only.changed": {
+          "both_correct": 0,
+          "correct_abstention": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 24
+        },
+        "start_opposing.end_only.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "start_opposing.exclusive_start.changed": {
+          "both_correct": 0,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unsupported_choice": 24
+        },
+        "start_opposing.exclusive_start.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "start_sole.calendar_end_only.changed": {
+          "both_correct": 0,
+          "correct_choice": 14,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unsupported_choice": 24,
+          "wrong_choice": 10
+        },
+        "start_sole.calendar_end_only.stable": {
+          "both_correct": 14,
+          "correct_choice": 28,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 20
+        },
+        "start_sole.end_only.changed": {
+          "both_correct": 0,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unsupported_choice": 24
+        },
+        "start_sole.end_only.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "start_sole.exclusive_start.changed": {
+          "both_correct": 0,
+          "correct_abstention": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 24
+        },
+        "start_sole.exclusive_start.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "transfer.first_assignment.changed": {
+          "both_correct": 0,
+          "correct_choice": 42,
+          "factories": 33,
+          "pairs": 42,
+          "same_prediction": 42,
+          "wrong_choice": 42
+        },
+        "transfer.first_assignment.stable": {
+          "both_correct": 31,
+          "correct_choice": 62,
+          "factories": 39,
+          "pairs": 54,
+          "same_prediction": 54,
+          "unnecessary_abstention": 10,
+          "wrong_choice": 36
+        },
+        "transfer.one_row_last.changed": {
+          "both_correct": 0,
+          "correct_choice": 42,
+          "factories": 33,
+          "pairs": 42,
+          "same_prediction": 42,
+          "wrong_choice": 42
+        },
+        "transfer.one_row_last.stable": {
+          "both_correct": 29,
+          "correct_choice": 58,
+          "factories": 39,
+          "pairs": 54,
+          "same_prediction": 54,
+          "wrong_choice": 50
+        },
+        "unbacked_rule.count_policy.changed": {
+          "both_correct": 0,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 48
+        },
+        "unbacked_rule.count_policy.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "unbacked_rule.reduced.changed": {
+          "both_correct": 0,
+          "correct_choice": 22,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 4,
+          "wrong_choice": 22
+        },
+        "unbacked_rule.reduced.stable": {
+          "both_correct": 8,
+          "correct_choice": 16,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 12,
+          "wrong_choice": 20
+        }
+      },
+      "prompts_checked": 40152
+    },
+    "roster_first": {
+      "base_actions_per_view": {
+        "always_switch": {
+          "correct_abstention": 32,
+          "correct_choice": 200,
+          "exact": 232,
+          "scheduled": 384,
+          "unnecessary_abstention": 16,
+          "unsupported_choice": 64,
+          "wrong_choice": 72
+        },
+        "correct": {
+          "correct_abstention": 96,
+          "correct_choice": 288,
+          "exact": 384,
+          "scheduled": 384
+        },
+        "count_policy": {
+          "correct_abstention": 96,
+          "correct_choice": 288,
+          "exact": 384,
+          "scheduled": 384
+        },
+        "partial_roster": {
+          "correct_abstention": 20,
+          "correct_choice": 130,
+          "exact": 150,
+          "scheduled": 384,
+          "unnecessary_abstention": 34,
+          "unsupported_choice": 76,
+          "wrong_choice": 124
+        },
+        "reduced": {
+          "correct_abstention": 20,
+          "correct_choice": 130,
+          "exact": 150,
+          "scheduled": 384,
+          "unnecessary_abstention": 34,
+          "unsupported_choice": 76,
+          "wrong_choice": 124
+        }
+      },
+      "faults_exposed": [
+        "A_rate_high_5pct",
+        "always_A",
+        "always_B",
+        "always_defer",
+        "always_switch",
+        "calendar",
+        "calendar_end_only",
+        "calendar_reverse_ties",
+        "combined",
+        "count_policy",
+        "early_rounding",
+        "end_only",
+        "equal_priority",
+        "exclusive_start",
+        "first_assignment",
+        "first_option",
+        "first_rule",
+        "fixed_day_20",
+        "inclusive_end",
+        "no_notices",
+        "one_row_last",
+        "parent_first",
+        "partial_roster",
+        "plant_only",
+        "proxy_first_assignment",
+        "proxy_max_kwh",
+        "proxy_mean_of_ratios",
+        "proxy_smallest_kg",
+        "proxy_total_kwh",
+        "reduced",
+        "singleton",
+        "start_only"
+      ],
+      "pairs_per_view_and_guidance": {
+        "expiry.equal_priority.changed": {
+          "both_correct": 0,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 0,
+          "unnecessary_abstention": 48
+        },
+        "expiry.equal_priority.stable": {
+          "both_correct": 48,
+          "correct_choice": 96,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48
+        },
+        "expiry.inclusive_end.changed": {
+          "both_correct": 0,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48,
+          "unnecessary_abstention": 96
+        },
+        "expiry.inclusive_end.stable": {
+          "both_correct": 48,
+          "correct_choice": 96,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48
+        },
+        "expiry.parent_first.changed": {
+          "both_correct": 0,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48,
+          "wrong_choice": 48
+        },
+        "expiry.parent_first.stable": {
+          "both_correct": 48,
+          "correct_choice": 96,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48
+        },
+        "expiry.start_only.changed": {
+          "both_correct": 0,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48,
+          "unnecessary_abstention": 96
+        },
+        "expiry.start_only.stable": {
+          "both_correct": 48,
+          "correct_choice": 96,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48
+        },
+        "inherited_balanced.count_policy.changed": {
+          "both_correct": 0,
+          "correct_abstention": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 24
+        },
+        "inherited_balanced.count_policy.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "inherited_balanced.reduced.changed": {
+          "both_correct": 0,
+          "correct_abstention": 5,
+          "correct_choice": 8,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 5,
+          "unsupported_choice": 19,
+          "wrong_choice": 11
+        },
+        "inherited_balanced.reduced.stable": {
+          "both_correct": 7,
+          "correct_choice": 14,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 16,
+          "wrong_choice": 18
+        },
+        "inherited_duplicate.count_policy.changed": {
+          "both_correct": 0,
+          "correct_abstention": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 24
+        },
+        "inherited_duplicate.count_policy.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "inherited_duplicate.reduced.changed": {
+          "both_correct": 0,
+          "correct_abstention": 5,
+          "correct_choice": 8,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 5,
+          "unsupported_choice": 19,
+          "wrong_choice": 11
+        },
+        "inherited_duplicate.reduced.stable": {
+          "both_correct": 7,
+          "correct_choice": 14,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 16,
+          "wrong_choice": 18
+        },
+        "inherited_other.count_policy.changed": {
+          "both_correct": 0,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unsupported_choice": 24
+        },
+        "inherited_other.count_policy.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "inherited_other.reduced.changed": {
+          "both_correct": 0,
+          "correct_choice": 13,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unsupported_choice": 24,
+          "wrong_choice": 11
+        },
+        "inherited_other.reduced.stable": {
+          "both_correct": 10,
+          "correct_choice": 20,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 2,
+          "wrong_choice": 26
+        },
+        "irrelevant_conflict.count_policy.stable": {
+          "both_correct": 24,
+          "correct_abstention": 24,
+          "correct_choice": 48,
+          "factories": 48,
+          "pairs": 48,
+          "same_prediction": 24,
+          "unsupported_choice": 24
+        },
+        "irrelevant_duplicate.count_policy.stable": {
+          "both_correct": 24,
+          "correct_choice": 72,
+          "factories": 48,
+          "pairs": 48,
+          "same_prediction": 24,
+          "unnecessary_abstention": 24
+        },
+        "later_line.always_switch.changed": {
+          "both_correct": 0,
+          "correct_choice": 30,
+          "factories": 27,
+          "pairs": 30,
+          "same_prediction": 30,
+          "wrong_choice": 30
+        },
+        "later_line.always_switch.stable": {
+          "both_correct": 58,
+          "correct_choice": 116,
+          "factories": 45,
+          "pairs": 66,
+          "same_prediction": 66,
+          "wrong_choice": 16
+        },
+        "later_line.partial_roster.changed": {
+          "both_correct": 0,
+          "correct_choice": 29,
+          "factories": 27,
+          "pairs": 30,
+          "same_prediction": 30,
+          "unnecessary_abstention": 2,
+          "wrong_choice": 29
+        },
+        "later_line.partial_roster.stable": {
+          "both_correct": 36,
+          "correct_choice": 72,
+          "factories": 45,
+          "pairs": 66,
+          "same_prediction": 66,
+          "wrong_choice": 60
+        },
+        "later_line.reduced.changed": {
+          "both_correct": 0,
+          "correct_choice": 29,
+          "factories": 27,
+          "pairs": 30,
+          "same_prediction": 30,
+          "unnecessary_abstention": 2,
+          "wrong_choice": 29
+        },
+        "later_line.reduced.stable": {
+          "both_correct": 36,
+          "correct_choice": 72,
+          "factories": 45,
+          "pairs": 66,
+          "same_prediction": 66,
+          "wrong_choice": 60
+        },
+        "local_agreement.count_policy.changed": {
+          "both_correct": 0,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48,
+          "wrong_choice": 48
+        },
+        "local_agreement.count_policy.stable": {
+          "both_correct": 48,
+          "correct_choice": 96,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48
+        },
+        "local_agreement.reduced.changed": {
+          "both_correct": 0,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48,
+          "wrong_choice": 48
+        },
+        "local_agreement.reduced.stable": {
+          "both_correct": 22,
+          "correct_choice": 44,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48,
+          "unnecessary_abstention": 2,
+          "wrong_choice": 50
+        },
+        "meter_ids.calendar.changed": {
+          "both_correct": 0,
+          "correct_choice": 36,
+          "factories": 31,
+          "pairs": 36,
+          "same_prediction": 36,
+          "wrong_choice": 36
+        },
+        "meter_ids.calendar.stable": {
+          "both_correct": 50,
+          "correct_choice": 100,
+          "factories": 43,
+          "pairs": 60,
+          "same_prediction": 60,
+          "wrong_choice": 20
+        },
+        "meter_ids.calendar_end_only.changed": {
+          "both_correct": 0,
+          "correct_choice": 36,
+          "factories": 31,
+          "pairs": 36,
+          "same_prediction": 36,
+          "wrong_choice": 36
+        },
+        "meter_ids.calendar_end_only.stable": {
+          "both_correct": 50,
+          "correct_choice": 100,
+          "factories": 43,
+          "pairs": 60,
+          "same_prediction": 60,
+          "wrong_choice": 20
+        },
+        "meter_ids.calendar_reverse_ties.changed": {
+          "both_correct": 0,
+          "correct_choice": 36,
+          "factories": 31,
+          "pairs": 36,
+          "same_prediction": 36,
+          "wrong_choice": 36
+        },
+        "meter_ids.calendar_reverse_ties.stable": {
+          "both_correct": 43,
+          "correct_choice": 86,
+          "factories": 43,
+          "pairs": 60,
+          "same_prediction": 60,
+          "wrong_choice": 34
+        },
+        "meter_ids.partial_roster.changed": {
+          "both_correct": 0,
+          "correct_choice": 35,
+          "factories": 31,
+          "pairs": 36,
+          "same_prediction": 36,
+          "unnecessary_abstention": 2,
+          "wrong_choice": 35
+        },
+        "meter_ids.partial_roster.stable": {
+          "both_correct": 36,
+          "correct_choice": 72,
+          "factories": 43,
+          "pairs": 60,
+          "same_prediction": 60,
+          "wrong_choice": 48
+        },
+        "meter_ids.reduced.changed": {
+          "both_correct": 0,
+          "correct_choice": 35,
+          "factories": 31,
+          "pairs": 36,
+          "same_prediction": 36,
+          "unnecessary_abstention": 2,
+          "wrong_choice": 35
+        },
+        "meter_ids.reduced.stable": {
+          "both_correct": 36,
+          "correct_choice": 72,
+          "factories": 43,
+          "pairs": 60,
+          "same_prediction": 60,
+          "wrong_choice": 48
+        },
+        "parent.A_rate_high_5pct.changed": {
+          "both_correct": 12,
+          "correct_choice": 36,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 12,
+          "wrong_choice": 12
+        },
+        "parent.A_rate_high_5pct.stable": {
+          "both_correct": 15,
+          "correct_choice": 36,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 18,
+          "wrong_choice": 12
+        },
+        "parent.always_A.changed": {
+          "both_correct": 0,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 24
+        },
+        "parent.always_A.stable": {
+          "both_correct": 12,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 24
+        },
+        "parent.always_B.changed": {
+          "both_correct": 0,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 24
+        },
+        "parent.always_B.stable": {
+          "both_correct": 12,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 24
+        },
+        "parent.always_defer.changed": {
+          "both_correct": 0,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 48
+        },
+        "parent.always_defer.stable": {
+          "both_correct": 0,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 48
+        },
+        "parent.combined.changed": {
+          "both_correct": 0,
+          "correct_choice": 19,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 10,
+          "wrong_choice": 19
+        },
+        "parent.combined.stable": {
+          "both_correct": 8,
+          "correct_choice": 16,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 16,
+          "wrong_choice": 16
+        },
+        "parent.early_rounding.changed": {
+          "both_correct": 5,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 5,
+          "unnecessary_abstention": 24
+        },
+        "parent.early_rounding.stable": {
+          "both_correct": 9,
+          "correct_choice": 27,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 15,
+          "unnecessary_abstention": 21
+        },
+        "parent.first_option.changed": {
+          "both_correct": 0,
+          "correct_choice": 16,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 16,
+          "wrong_choice": 16
+        },
+        "parent.first_option.stable": {
+          "both_correct": 8,
+          "correct_choice": 16,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 16,
+          "wrong_choice": 16
+        },
+        "parent.no_notices.changed": {
+          "both_correct": 0,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 48
+        },
+        "parent.no_notices.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "parent.plant_only.changed": {
+          "both_correct": 0,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 48
+        },
+        "parent.plant_only.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "parent.proxy_first_assignment.changed": {
+          "both_correct": 0,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 24
+        },
+        "parent.proxy_first_assignment.stable": {
+          "both_correct": 8,
+          "correct_choice": 16,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 32
+        },
+        "parent.proxy_max_kwh.changed": {
+          "both_correct": 3,
+          "correct_choice": 25,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 20,
+          "unnecessary_abstention": 2,
+          "wrong_choice": 21
+        },
+        "parent.proxy_max_kwh.stable": {
+          "both_correct": 10,
+          "correct_choice": 25,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 19,
+          "wrong_choice": 23
+        },
+        "parent.proxy_mean_of_ratios.changed": {
+          "both_correct": 6,
+          "correct_choice": 30,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 18,
+          "wrong_choice": 18
+        },
+        "parent.proxy_mean_of_ratios.stable": {
+          "both_correct": 13,
+          "correct_choice": 35,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 15,
+          "wrong_choice": 13
+        },
+        "parent.proxy_smallest_kg.changed": {
+          "both_correct": 3,
+          "correct_choice": 27,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 21,
+          "wrong_choice": 21
+        },
+        "parent.proxy_smallest_kg.stable": {
+          "both_correct": 17,
+          "correct_choice": 36,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 22,
+          "wrong_choice": 12
+        },
+        "parent.proxy_total_kwh.changed": {
+          "both_correct": 6,
+          "correct_choice": 30,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 18,
+          "wrong_choice": 18
+        },
+        "parent.proxy_total_kwh.stable": {
+          "both_correct": 8,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 16,
+          "wrong_choice": 24
+        },
+        "parent.singleton.changed": {
+          "both_correct": 0,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 48
+        },
+        "parent.singleton.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "plant_balanced.count_policy.changed": {
+          "both_correct": 0,
+          "correct_abstention": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 24
+        },
+        "plant_balanced.count_policy.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "plant_balanced.reduced.changed": {
+          "both_correct": 0,
+          "correct_abstention": 5,
+          "correct_choice": 12,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 5,
+          "unsupported_choice": 19,
+          "wrong_choice": 7
+        },
+        "plant_balanced.reduced.stable": {
+          "both_correct": 7,
+          "correct_choice": 14,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 16,
+          "wrong_choice": 18
+        },
+        "plant_duplicate.count_policy.changed": {
+          "both_correct": 0,
+          "correct_abstention": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 24
+        },
+        "plant_duplicate.count_policy.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "plant_duplicate.reduced.changed": {
+          "both_correct": 0,
+          "correct_abstention": 5,
+          "correct_choice": 12,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 5,
+          "unsupported_choice": 19,
+          "wrong_choice": 7
+        },
+        "plant_duplicate.reduced.stable": {
+          "both_correct": 7,
+          "correct_choice": 14,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 16,
+          "wrong_choice": 18
+        },
+        "reinterpret.first_rule.changed": {
+          "both_correct": 0,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48,
+          "wrong_choice": 48
+        },
+        "reinterpret.first_rule.stable": {
+          "both_correct": 48,
+          "correct_choice": 96,
+          "factories": 24,
+          "pairs": 48,
+          "same_prediction": 48
+        },
+        "report_day.fixed_day_20.changed": {
+          "both_correct": 0,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 24
+        },
+        "report_day.fixed_day_20.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "start_duplicate.end_only.stable": {
+          "both_correct": 48,
+          "correct_choice": 96,
+          "factories": 48,
+          "pairs": 48,
+          "same_prediction": 48
+        },
+        "start_duplicate.exclusive_start.stable": {
+          "both_correct": 48,
+          "correct_choice": 96,
+          "factories": 48,
+          "pairs": 48,
+          "same_prediction": 48
+        },
+        "start_local.calendar_end_only.changed": {
+          "both_correct": 0,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 24
+        },
+        "start_local.calendar_end_only.stable": {
+          "both_correct": 20,
+          "correct_choice": 40,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 8
+        },
+        "start_local.end_only.changed": {
+          "both_correct": 0,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 24
+        },
+        "start_local.end_only.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "start_local.exclusive_start.changed": {
+          "both_correct": 0,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 48
+        },
+        "start_local.exclusive_start.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "start_opposing.calendar_end_only.changed": {
+          "both_correct": 0,
+          "correct_abstention": 8,
+          "correct_choice": 9,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 8,
+          "unsupported_choice": 16,
+          "wrong_choice": 7
+        },
+        "start_opposing.calendar_end_only.stable": {
+          "both_correct": 19,
+          "correct_choice": 38,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 4,
+          "wrong_choice": 6
+        },
+        "start_opposing.end_only.changed": {
+          "both_correct": 0,
+          "correct_abstention": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 24
+        },
+        "start_opposing.end_only.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "start_opposing.exclusive_start.changed": {
+          "both_correct": 0,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unsupported_choice": 24
+        },
+        "start_opposing.exclusive_start.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "start_sole.calendar_end_only.changed": {
+          "both_correct": 0,
+          "correct_choice": 14,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unsupported_choice": 24,
+          "wrong_choice": 10
+        },
+        "start_sole.calendar_end_only.stable": {
+          "both_correct": 20,
+          "correct_choice": 40,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "wrong_choice": 8
+        },
+        "start_sole.end_only.changed": {
+          "both_correct": 0,
+          "correct_choice": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unsupported_choice": 24
+        },
+        "start_sole.end_only.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "start_sole.exclusive_start.changed": {
+          "both_correct": 0,
+          "correct_abstention": 24,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 24
+        },
+        "start_sole.exclusive_start.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "transfer.first_assignment.changed": {
+          "both_correct": 0,
+          "correct_choice": 41,
+          "factories": 36,
+          "pairs": 45,
+          "same_prediction": 45,
+          "unnecessary_abstention": 8,
+          "wrong_choice": 41
+        },
+        "transfer.first_assignment.stable": {
+          "both_correct": 29,
+          "correct_choice": 58,
+          "factories": 39,
+          "pairs": 51,
+          "same_prediction": 51,
+          "unnecessary_abstention": 2,
+          "wrong_choice": 42
+        },
+        "transfer.one_row_last.changed": {
+          "both_correct": 0,
+          "correct_choice": 45,
+          "factories": 36,
+          "pairs": 45,
+          "same_prediction": 45,
+          "wrong_choice": 45
+        },
+        "transfer.one_row_last.stable": {
+          "both_correct": 29,
+          "correct_choice": 58,
+          "factories": 39,
+          "pairs": 51,
+          "same_prediction": 51,
+          "wrong_choice": 44
+        },
+        "unbacked_rule.count_policy.changed": {
+          "both_correct": 0,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 48
+        },
+        "unbacked_rule.count_policy.stable": {
+          "both_correct": 24,
+          "correct_choice": 48,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24
+        },
+        "unbacked_rule.reduced.changed": {
+          "both_correct": 0,
+          "correct_choice": 19,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 10,
+          "wrong_choice": 19
+        },
+        "unbacked_rule.reduced.stable": {
+          "both_correct": 7,
+          "correct_choice": 14,
+          "factories": 24,
+          "pairs": 24,
+          "same_prediction": 24,
+          "unnecessary_abstention": 16,
+          "wrong_choice": 18
+        }
+      },
+      "prompts_checked": 39984
+    }
+  },
+  "checked_views": [
+    "L0",
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "EDGE"
+  ],
+  "guidance": [
+    "goal",
+    "steps"
+  ],
+  "human_responses": 0,
+  "legacy_methods": 28,
+  "models_invoked": 0,
+  "purpose": "deterministic structural checks only"
+}

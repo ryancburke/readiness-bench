@@ -12,6 +12,124 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 4A.2 · Experimental design for review
+
+**Phase 4A.1 is closed for development. Inference is on hold.** The
+[design and worked examples](docs/phase4a2-design.md) keep the original
+guidance question and propose a separate test of whether a different
+model can meet the same decision standard with less prepared data.
+The [analysis plan](docs/phase4a2-analysis.md) separates reliability,
+unsupported choices, uncertainty and cost. Its numerical assumptions
+are proposals. No model or reader outcomes have been collected in 4A.2.
+
+The offline rehearsal uses 48 new synthetic factories, 4,032 matched
+actions and 2,512 separate diagnostics. A private inspection page and
+[blinded worksheets](docs/phase4a2-readers.md) use separate factories.
+Use a new output directory. The [replay guide](docs/phase4a2-replay.md)
+covers verification, optional historical checks and reader returns.
+
+```sh
+python3 -B -m readiness_bench.phase4a2 create runs/local-design-4a2
+python3 -B -m readiness_bench.phase4a2 verify runs/local-design-4a2
+```
+
+[Closure decisions](docs/phase4a2-decisions.md) ·
+[Design receipt](docs/phase4a2-evidence/decision.json) ·
+[Assumed risk and cost examples](docs/phase4a2-evidence/planning.json)
+
+## Phase 4A.1c · Archived structural benchmark
+
+The [six corrections](docs/phase4a1c-results.md) retain all 80,136 texts from
+4A.1b. They vary later meter destinations, separate live and expired labels,
+test inherited expiry and combine assignment changes with different sources
+of authority. Numerical controls include exact reversals hidden by rounding.
+
+A procedure that solved the entire preceding panel now makes 20,944 action
+errors on the expanded schedule. This is a deterministic check on the same
+96 synthetic factories. It says nothing about actual model performance.
+The [stopping rule](docs/phase4a1c-stop.md) closes this round for review.
+Independent human feedback remains pending. The separate Phase 4A.2
+design preserves these results.
+
+[Rebuild the panel and inspect 24 pairs](docs/phase4a1c-replay.md) ·
+[Pair checks](docs/phase4a1c-evidence/guards.json) ·
+[Decision record](docs/phase4a1c-evidence/stop.json)
+
+## Phase 4A.1b · Meter histories and policy checks
+
+**Stopped for review.** A procedure that ignored later meter IDs and local rule
+labels recovered all 61,320 answers in the previous panel. The separate 4A.1b
+panel holds the first assignment fixed, varies later assignments and tests
+which policy actually governs. Two scheduling methods each generate 48
+synthetic factories with three to five observed meters.
+
+The policy shortcut still gets all 768 base actions right in one view with
+one guidance condition. It gets both actions right on **0 of 96** decisive
+local agreement pairs. Report these comparisons separately. These are checks
+of hand-written procedures. No model or human performance was measured.
+
+[Results and review guide](docs/phase4a1b-results.md) ·
+[Stopping rule](docs/phase4a1b-stop.md) ·
+[Replay offline](docs/phase4a1b-replay.md) ·
+[Decision record](docs/phase4a1b-evidence/stop.json)
+
+## Phase 4A.1 v2 · Revised benchmark for review
+
+The [six corrections and evidence](docs/phase4a1-corrections.md) address a
+procedure that recovered every v1 target while dropping assignment meter
+identifiers and notice start dates. The new panel varies both fields in
+isolation. It keeps the same energy-intensity question, seven representations
+and 96 synthetic development factories. All new checks are offline.
+
+Ignoring notice starts still answers 736 of 768 base actions correctly.
+On the decisive sole-notice pairs it makes 32 unsupported decisions across
+16 factories. These are deterministic diagnostics. There are no new model
+results or human responses. Phase 4A.2 awaits review.
+
+[Rebuild and inspect v2](docs/phase4a1-v2-replay.md) ·
+[Pair checks](docs/phase4a1-evidence/v2/guards.json) ·
+[Verified manifest](docs/phase4a1-evidence/v2/manifest.json)
+
+## Phase 4A.1 v1 · Original instrument validity review
+
+The [offline successor](docs/phase4a1-validity.md) keeps the energy-intensity
+question and introduces paired changes to the parent, dates, authority
+and rule meanings. Independent probes check the governing rule, exact
+totals, rounding, thresholds, ties and empty eligible sets. The previously
+perfect combined shortcut now matches 408 of 768 base actions. This is a
+deterministic diagnostic on a new case mix. No inference has been run.
+
+[Rebuild the panel and review materials](docs/phase4a1-replay.md) ·
+[Verified counts](docs/phase4a1-evidence/manifest.json) ·
+[Residual cue screen](docs/phase4a1-evidence/screen.json)
+
+The 32,424 presentations come from 96 synthetic development factories.
+Human clarity review is pending. The coordinator's inspection page
+contains answers. Only the individual blinded worksheets are for readers.
+The original panel and commands remain available below.
+
+## Phase 4A · Offline readiness instrument for review
+
+The [development instrument](docs/phase4a-instrument.md) compares a coded
+export, descriptive fields, a dictionary, explicit joins, a governed metric
+and a typed knowledge graph. A seventh view exposes the graph as an
+equivalent edge table. Two independent evaluators reproduce the applicable
+rules, exact totals and supported action from the visible evidence.
+
+Version 2 has 96 development factories and 8,064 prompt texts. A first
+draft let presentation and authority predict whether to defer in every
+conflict case. The revised design balances those features. No inference
+or human performance data are included.
+
+Use the [offline runbook](docs/phase4a-replay.md) to reproduce the panel,
+compare two views in a local inspection page and generate the
+[blinded volunteer forms](docs/phase4a-review.md). Only the volunteer
+files should go to readers. The inspector contains reference answers.
+
+[Verified counts](docs/phase4a-evidence/v2/manifest.json) ·
+[Token measurements](docs/phase4a-evidence/v2/budget.json) ·
+[Design](readiness_bench/phase4a/design.json)
+
 ## Phase 3G · Qwen 14B and the direction of comparison
 
 The [576-call local diagnostic](docs/phase3g-results.md) crossed the

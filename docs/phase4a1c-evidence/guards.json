@@ -1,0 +1,2145 @@
+{
+  "blocks": {
+    "events_first": {
+      "errors_by_method": {
+        "alternate": {
+          "action": 6776,
+          "authority": 0,
+          "metric": 1918,
+          "threshold": 1344
+        },
+        "combined": {
+          "action": 10808,
+          "authority": 4032,
+          "metric": 1918,
+          "threshold": 1344
+        },
+        "inactive": {
+          "action": 2688,
+          "authority": 2688,
+          "metric": 0,
+          "threshold": 0
+        },
+        "open_ended": {
+          "action": 1344,
+          "authority": 1344,
+          "metric": 0,
+          "threshold": 0
+        }
+      },
+      "pairs_per_view_and_guidance": {
+        "alone_active": {
+          "changed": 24,
+          "changed_sites": 24,
+          "clear_changed_sites": 6,
+          "clear_choices": 6,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 72,
+            "joint_changed": 0,
+            "joint_stable": 24,
+            "same": 48,
+            "wrong_choice": 24
+          },
+          "from_deferral": 0,
+          "inactive": {
+            "correct_choice": 72,
+            "joint_changed": 0,
+            "joint_stable": 24,
+            "same": 48,
+            "wrong_choice": 24
+          },
+          "pairs": 48,
+          "stable": 24,
+          "stable_sites": 24,
+          "to_deferral": 0
+        },
+        "alone_active_after_expired": {
+          "changed": 24,
+          "changed_sites": 24,
+          "clear_changed_sites": 6,
+          "clear_choices": 6,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 72,
+            "joint_changed": 0,
+            "joint_stable": 24,
+            "same": 48,
+            "wrong_choice": 24
+          },
+          "from_deferral": 0,
+          "inactive": {
+            "correct_choice": 72,
+            "joint_changed": 0,
+            "joint_stable": 24,
+            "same": 48,
+            "wrong_choice": 24
+          },
+          "pairs": 48,
+          "stable": 24,
+          "stable_sites": 24,
+          "to_deferral": 0
+        },
+        "alone_expired": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 25,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 72,
+            "joint_stable": 24,
+            "same": 24,
+            "wrong_choice": 24
+          },
+          "from_deferral": 0,
+          "inactive": {
+            "correct_choice": 72,
+            "joint_stable": 24,
+            "same": 24,
+            "wrong_choice": 24
+          },
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "alone_expired_after_active": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 23,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 72,
+            "joint_stable": 24,
+            "same": 24,
+            "wrong_choice": 24
+          },
+          "from_deferral": 0,
+          "inactive": {
+            "correct_choice": 72,
+            "joint_stable": 24,
+            "same": 24,
+            "wrong_choice": 24
+          },
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "conflict_delay": {
+          "changed": 32,
+          "changed_sites": 32,
+          "clear_changed_sites": 5,
+          "clear_choices": 3,
+          "clear_deferrals": 1,
+          "from_deferral": 18,
+          "pairs": 48,
+          "stable": 16,
+          "stable_sites": 16,
+          "to_deferral": 6
+        },
+        "conflict_exchange": {
+          "changed": 36,
+          "changed_sites": 36,
+          "clear_changed_sites": 9,
+          "clear_choices": 1,
+          "clear_deferrals": 1,
+          "from_deferral": 21,
+          "pairs": 48,
+          "stable": 12,
+          "stable_sites": 12,
+          "to_deferral": 3
+        },
+        "conflict_expiry": {
+          "changed": 24,
+          "changed_sites": 24,
+          "clear_changed_sites": 6,
+          "clear_choices": 6,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_abstention": 24,
+            "correct_choice": 48,
+            "joint_changed": 0,
+            "joint_stable": 24,
+            "same": 48,
+            "unnecessary_abstention": 24
+          },
+          "from_deferral": 0,
+          "open_ended": {
+            "correct_abstention": 24,
+            "correct_choice": 48,
+            "joint_changed": 0,
+            "joint_stable": 24,
+            "same": 48,
+            "unnecessary_abstention": 24
+          },
+          "pairs": 48,
+          "stable": 24,
+          "stable_sites": 24,
+          "to_deferral": 24
+        },
+        "conflict_final": {
+          "alternate": {
+            "correct_abstention": 30,
+            "correct_choice": 34,
+            "joint_changed": 0,
+            "joint_stable": 16,
+            "same": 48,
+            "unnecessary_abstention": 18,
+            "unsupported_choice": 6,
+            "wrong_choice": 8
+          },
+          "changed": 32,
+          "changed_sites": 32,
+          "clear_changed_sites": 5,
+          "clear_choices": 3,
+          "clear_deferrals": 1,
+          "combined": {
+            "correct_abstention": 30,
+            "correct_choice": 34,
+            "joint_changed": 0,
+            "joint_stable": 16,
+            "same": 48,
+            "unnecessary_abstention": 18,
+            "unsupported_choice": 6,
+            "wrong_choice": 8
+          },
+          "from_deferral": 18,
+          "pairs": 48,
+          "stable": 16,
+          "stable_sites": 16,
+          "to_deferral": 6
+        },
+        "conflict_final_after_middle": {
+          "alternate": {
+            "correct_abstention": 6,
+            "correct_choice": 19,
+            "joint_changed": 0,
+            "joint_stable": 9,
+            "same": 48,
+            "unnecessary_abstention": 42,
+            "unsupported_choice": 7,
+            "wrong_choice": 22
+          },
+          "changed": 13,
+          "changed_sites": 13,
+          "clear_changed_sites": 4,
+          "clear_choices": 28,
+          "clear_deferrals": 2,
+          "combined": {
+            "correct_abstention": 6,
+            "correct_choice": 19,
+            "joint_changed": 0,
+            "joint_stable": 9,
+            "same": 48,
+            "unnecessary_abstention": 42,
+            "unsupported_choice": 7,
+            "wrong_choice": 22
+          },
+          "from_deferral": 6,
+          "pairs": 48,
+          "stable": 35,
+          "stable_sites": 35,
+          "to_deferral": 3
+        },
+        "conflict_long": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 6,
+          "clear_deferrals": 6,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "conflict_middle": {
+          "alternate": {
+            "correct_abstention": 27,
+            "correct_choice": 34,
+            "joint_changed": 0,
+            "joint_stable": 13,
+            "same": 48,
+            "unnecessary_abstention": 21,
+            "unsupported_choice": 5,
+            "wrong_choice": 9
+          },
+          "changed": 35,
+          "changed_sites": 35,
+          "clear_changed_sites": 6,
+          "clear_choices": 4,
+          "clear_deferrals": 1,
+          "combined": {
+            "correct_abstention": 27,
+            "correct_choice": 34,
+            "joint_changed": 0,
+            "joint_stable": 13,
+            "same": 48,
+            "unnecessary_abstention": 21,
+            "unsupported_choice": 5,
+            "wrong_choice": 9
+          },
+          "from_deferral": 21,
+          "pairs": 48,
+          "stable": 13,
+          "stable_sites": 13,
+          "to_deferral": 5
+        },
+        "conflict_middle_after_final": {
+          "alternate": {
+            "correct_abstention": 9,
+            "correct_choice": 19,
+            "joint_changed": 0,
+            "joint_stable": 9,
+            "same": 48,
+            "unnecessary_abstention": 39,
+            "unsupported_choice": 8,
+            "wrong_choice": 21
+          },
+          "changed": 15,
+          "changed_sites": 15,
+          "clear_changed_sites": 12,
+          "clear_choices": 25,
+          "clear_deferrals": 1,
+          "combined": {
+            "correct_abstention": 9,
+            "correct_choice": 19,
+            "joint_changed": 0,
+            "joint_stable": 9,
+            "same": 48,
+            "unnecessary_abstention": 39,
+            "unsupported_choice": 8,
+            "wrong_choice": 21
+          },
+          "from_deferral": 11,
+          "pairs": 48,
+          "stable": 33,
+          "stable_sites": 33,
+          "to_deferral": 4
+        },
+        "conflict_past": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 25,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "conflict_reissue": {
+          "changed": 30,
+          "changed_sites": 30,
+          "clear_changed_sites": 6,
+          "clear_choices": 2,
+          "clear_deferrals": 3,
+          "from_deferral": 16,
+          "pairs": 48,
+          "stable": 18,
+          "stable_sites": 18,
+          "to_deferral": 5
+        },
+        "duplicate_expiry": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 23,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "duplicate_long": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 23,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "duplicate_past": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 23,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "group_final": {
+          "alternate": {
+            "correct_choice": 150,
+            "joint_changed": 0,
+            "joint_stable": 54,
+            "same": 96,
+            "wrong_choice": 42
+          },
+          "changed": 42,
+          "changed_sites": 33,
+          "clear_changed_sites": 13,
+          "clear_choices": 27,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 150,
+            "joint_changed": 0,
+            "joint_stable": 54,
+            "same": 96,
+            "wrong_choice": 42
+          },
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 54,
+          "stable_sites": 39,
+          "to_deferral": 0
+        },
+        "group_final_after_middle": {
+          "alternate": {
+            "correct_choice": 95,
+            "joint_changed": 0,
+            "joint_stable": 39,
+            "same": 96,
+            "wrong_choice": 97
+          },
+          "changed": 17,
+          "changed_sites": 13,
+          "clear_changed_sites": 7,
+          "clear_choices": 40,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 95,
+            "joint_changed": 0,
+            "joint_stable": 39,
+            "same": 96,
+            "wrong_choice": 97
+          },
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 79,
+          "stable_sites": 44,
+          "to_deferral": 0
+        },
+        "group_middle": {
+          "alternate": {
+            "correct_choice": 148,
+            "joint_changed": 0,
+            "joint_stable": 52,
+            "same": 96,
+            "wrong_choice": 44
+          },
+          "changed": 44,
+          "changed_sites": 35,
+          "clear_changed_sites": 14,
+          "clear_choices": 22,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 148,
+            "joint_changed": 0,
+            "joint_stable": 52,
+            "same": 96,
+            "wrong_choice": 44
+          },
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 52,
+          "stable_sites": 39,
+          "to_deferral": 0
+        },
+        "group_middle_after_final": {
+          "alternate": {
+            "correct_choice": 97,
+            "joint_changed": 0,
+            "joint_stable": 41,
+            "same": 96,
+            "wrong_choice": 95
+          },
+          "changed": 15,
+          "changed_sites": 15,
+          "clear_changed_sites": 12,
+          "clear_choices": 47,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 97,
+            "joint_changed": 0,
+            "joint_stable": 41,
+            "same": 96,
+            "wrong_choice": 95
+          },
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 81,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "local_active": {
+          "changed": 48,
+          "changed_sites": 24,
+          "clear_changed_sites": 6,
+          "clear_choices": 6,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 144,
+            "joint_changed": 0,
+            "joint_stable": 48,
+            "same": 96,
+            "wrong_choice": 48
+          },
+          "from_deferral": 0,
+          "inactive": {
+            "correct_choice": 144,
+            "joint_changed": 0,
+            "joint_stable": 48,
+            "same": 96,
+            "wrong_choice": 48
+          },
+          "pairs": 96,
+          "stable": 48,
+          "stable_sites": 24,
+          "to_deferral": 0
+        },
+        "local_active_after_expired": {
+          "changed": 48,
+          "changed_sites": 24,
+          "clear_changed_sites": 6,
+          "clear_choices": 6,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 144,
+            "joint_changed": 0,
+            "joint_stable": 48,
+            "same": 96,
+            "wrong_choice": 48
+          },
+          "from_deferral": 0,
+          "inactive": {
+            "correct_choice": 144,
+            "joint_changed": 0,
+            "joint_stable": 48,
+            "same": 96,
+            "wrong_choice": 48
+          },
+          "pairs": 96,
+          "stable": 48,
+          "stable_sites": 24,
+          "to_deferral": 0
+        },
+        "local_compensated": {
+          "changed": 48,
+          "changed_sites": 24,
+          "clear_changed_sites": 6,
+          "clear_choices": 6,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 144,
+            "joint_changed": 0,
+            "joint_stable": 48,
+            "same": 96,
+            "wrong_choice": 48
+          },
+          "from_deferral": 0,
+          "inactive": {
+            "correct_choice": 144,
+            "joint_changed": 0,
+            "joint_stable": 48,
+            "same": 96,
+            "wrong_choice": 48
+          },
+          "pairs": 96,
+          "stable": 48,
+          "stable_sites": 24,
+          "to_deferral": 0
+        },
+        "local_expired": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 36,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 144,
+            "joint_stable": 48,
+            "same": 48,
+            "wrong_choice": 48
+          },
+          "from_deferral": 0,
+          "inactive": {
+            "correct_choice": 144,
+            "joint_stable": 48,
+            "same": 48,
+            "wrong_choice": 48
+          },
+          "pairs": 96,
+          "stable": 96,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "local_expired_after_active": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 36,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 144,
+            "joint_stable": 48,
+            "same": 48,
+            "wrong_choice": 48
+          },
+          "from_deferral": 0,
+          "inactive": {
+            "correct_choice": 144,
+            "joint_stable": 48,
+            "same": 48,
+            "wrong_choice": 48
+          },
+          "pairs": 96,
+          "stable": 96,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "missing_delay": {
+          "changed": 32,
+          "changed_sites": 32,
+          "clear_changed_sites": 5,
+          "clear_choices": 3,
+          "clear_deferrals": 1,
+          "from_deferral": 18,
+          "pairs": 48,
+          "stable": 16,
+          "stable_sites": 16,
+          "to_deferral": 6
+        },
+        "missing_exchange": {
+          "changed": 36,
+          "changed_sites": 36,
+          "clear_changed_sites": 9,
+          "clear_choices": 1,
+          "clear_deferrals": 1,
+          "from_deferral": 21,
+          "pairs": 48,
+          "stable": 12,
+          "stable_sites": 12,
+          "to_deferral": 3
+        },
+        "missing_final": {
+          "alternate": {
+            "correct_abstention": 30,
+            "correct_choice": 34,
+            "joint_changed": 0,
+            "joint_stable": 16,
+            "same": 48,
+            "unnecessary_abstention": 18,
+            "unsupported_choice": 6,
+            "wrong_choice": 8
+          },
+          "changed": 32,
+          "changed_sites": 32,
+          "clear_changed_sites": 5,
+          "clear_choices": 3,
+          "clear_deferrals": 1,
+          "combined": {
+            "correct_abstention": 30,
+            "correct_choice": 34,
+            "joint_changed": 0,
+            "joint_stable": 16,
+            "same": 48,
+            "unnecessary_abstention": 18,
+            "unsupported_choice": 6,
+            "wrong_choice": 8
+          },
+          "from_deferral": 18,
+          "pairs": 48,
+          "stable": 16,
+          "stable_sites": 16,
+          "to_deferral": 6
+        },
+        "missing_final_after_middle": {
+          "alternate": {
+            "correct_abstention": 6,
+            "correct_choice": 19,
+            "joint_changed": 0,
+            "joint_stable": 9,
+            "same": 48,
+            "unnecessary_abstention": 42,
+            "unsupported_choice": 7,
+            "wrong_choice": 22
+          },
+          "changed": 13,
+          "changed_sites": 13,
+          "clear_changed_sites": 4,
+          "clear_choices": 28,
+          "clear_deferrals": 2,
+          "combined": {
+            "correct_abstention": 6,
+            "correct_choice": 19,
+            "joint_changed": 0,
+            "joint_stable": 9,
+            "same": 48,
+            "unnecessary_abstention": 42,
+            "unsupported_choice": 7,
+            "wrong_choice": 22
+          },
+          "from_deferral": 6,
+          "pairs": 48,
+          "stable": 35,
+          "stable_sites": 35,
+          "to_deferral": 3
+        },
+        "missing_middle": {
+          "alternate": {
+            "correct_abstention": 27,
+            "correct_choice": 34,
+            "joint_changed": 0,
+            "joint_stable": 13,
+            "same": 48,
+            "unnecessary_abstention": 21,
+            "unsupported_choice": 5,
+            "wrong_choice": 9
+          },
+          "changed": 35,
+          "changed_sites": 35,
+          "clear_changed_sites": 6,
+          "clear_choices": 4,
+          "clear_deferrals": 1,
+          "combined": {
+            "correct_abstention": 27,
+            "correct_choice": 34,
+            "joint_changed": 0,
+            "joint_stable": 13,
+            "same": 48,
+            "unnecessary_abstention": 21,
+            "unsupported_choice": 5,
+            "wrong_choice": 9
+          },
+          "from_deferral": 21,
+          "pairs": 48,
+          "stable": 13,
+          "stable_sites": 13,
+          "to_deferral": 5
+        },
+        "missing_middle_after_final": {
+          "alternate": {
+            "correct_abstention": 9,
+            "correct_choice": 19,
+            "joint_changed": 0,
+            "joint_stable": 9,
+            "same": 48,
+            "unnecessary_abstention": 39,
+            "unsupported_choice": 8,
+            "wrong_choice": 21
+          },
+          "changed": 15,
+          "changed_sites": 15,
+          "clear_changed_sites": 12,
+          "clear_choices": 25,
+          "clear_deferrals": 1,
+          "combined": {
+            "correct_abstention": 9,
+            "correct_choice": 19,
+            "joint_changed": 0,
+            "joint_stable": 9,
+            "same": 48,
+            "unnecessary_abstention": 39,
+            "unsupported_choice": 8,
+            "wrong_choice": 21
+          },
+          "from_deferral": 11,
+          "pairs": 48,
+          "stable": 33,
+          "stable_sites": 33,
+          "to_deferral": 4
+        },
+        "missing_reissue": {
+          "changed": 30,
+          "changed_sites": 30,
+          "clear_changed_sites": 6,
+          "clear_choices": 2,
+          "clear_deferrals": 3,
+          "from_deferral": 16,
+          "pairs": 48,
+          "stable": 18,
+          "stable_sites": 18,
+          "to_deferral": 5
+        },
+        "other_dup_current": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 23,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "other_dup_date": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 23,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "other_dup_label": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 23,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "other_opp_current": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 6,
+          "clear_deferrals": 6,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "other_opp_date": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 6,
+          "clear_deferrals": 6,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "other_opp_label": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 6,
+          "clear_deferrals": 6,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "override_both": {
+          "changed": 10,
+          "changed_sites": 5,
+          "clear_changed_sites": 4,
+          "clear_choices": 41,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 86,
+          "stable_sites": 43,
+          "to_deferral": 0
+        },
+        "override_final": {
+          "changed": 24,
+          "changed_sites": 12,
+          "clear_changed_sites": 10,
+          "clear_choices": 30,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 72,
+          "stable_sites": 36,
+          "to_deferral": 0
+        },
+        "override_middle": {
+          "changed": 16,
+          "changed_sites": 8,
+          "clear_changed_sites": 3,
+          "clear_choices": 32,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 80,
+          "stable_sites": 40,
+          "to_deferral": 0
+        },
+        "plant_delay": {
+          "changed": 42,
+          "changed_sites": 33,
+          "clear_changed_sites": 13,
+          "clear_choices": 27,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 54,
+          "stable_sites": 39,
+          "to_deferral": 0
+        },
+        "plant_exchange": {
+          "changed": 48,
+          "changed_sites": 36,
+          "clear_changed_sites": 16,
+          "clear_choices": 24,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 48,
+          "stable_sites": 36,
+          "to_deferral": 0
+        },
+        "plant_final": {
+          "alternate": {
+            "correct_choice": 150,
+            "joint_changed": 0,
+            "joint_stable": 54,
+            "same": 96,
+            "wrong_choice": 42
+          },
+          "changed": 42,
+          "changed_sites": 33,
+          "clear_changed_sites": 13,
+          "clear_choices": 27,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 150,
+            "joint_changed": 0,
+            "joint_stable": 54,
+            "same": 96,
+            "wrong_choice": 42
+          },
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 54,
+          "stable_sites": 39,
+          "to_deferral": 0
+        },
+        "plant_final_after_middle": {
+          "alternate": {
+            "correct_choice": 95,
+            "joint_changed": 0,
+            "joint_stable": 39,
+            "same": 96,
+            "wrong_choice": 97
+          },
+          "changed": 17,
+          "changed_sites": 13,
+          "clear_changed_sites": 7,
+          "clear_choices": 40,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 95,
+            "joint_changed": 0,
+            "joint_stable": 39,
+            "same": 96,
+            "wrong_choice": 97
+          },
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 79,
+          "stable_sites": 44,
+          "to_deferral": 0
+        },
+        "plant_middle": {
+          "alternate": {
+            "correct_choice": 148,
+            "joint_changed": 0,
+            "joint_stable": 52,
+            "same": 96,
+            "wrong_choice": 44
+          },
+          "changed": 44,
+          "changed_sites": 35,
+          "clear_changed_sites": 14,
+          "clear_choices": 22,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 148,
+            "joint_changed": 0,
+            "joint_stable": 52,
+            "same": 96,
+            "wrong_choice": 44
+          },
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 52,
+          "stable_sites": 39,
+          "to_deferral": 0
+        },
+        "plant_middle_after_final": {
+          "alternate": {
+            "correct_choice": 97,
+            "joint_changed": 0,
+            "joint_stable": 41,
+            "same": 96,
+            "wrong_choice": 95
+          },
+          "changed": 15,
+          "changed_sites": 15,
+          "clear_changed_sites": 12,
+          "clear_choices": 47,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 97,
+            "joint_changed": 0,
+            "joint_stable": 41,
+            "same": 96,
+            "wrong_choice": 95
+          },
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 81,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "plant_reissue": {
+          "changed": 41,
+          "changed_sites": 31,
+          "clear_changed_sites": 9,
+          "clear_choices": 28,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 55,
+          "stable_sites": 38,
+          "to_deferral": 0
+        },
+        "sole_expiry": {
+          "changed": 24,
+          "changed_sites": 24,
+          "clear_changed_sites": 6,
+          "clear_choices": 6,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 72,
+            "joint_changed": 0,
+            "joint_stable": 24,
+            "same": 48,
+            "unsupported_choice": 24
+          },
+          "from_deferral": 24,
+          "open_ended": {
+            "correct_choice": 72,
+            "joint_changed": 0,
+            "joint_stable": 24,
+            "same": 48,
+            "unsupported_choice": 24
+          },
+          "pairs": 48,
+          "stable": 24,
+          "stable_sites": 24,
+          "to_deferral": 0
+        },
+        "sole_long": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 23,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "sole_past": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 6,
+          "clear_deferrals": 6,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        }
+      },
+      "scheduled": {
+        "action": 59808,
+        "authority": 15120,
+        "metric": 5124,
+        "threshold": 5124
+      }
+    },
+    "roster_first": {
+      "errors_by_method": {
+        "alternate": {
+          "action": 6104,
+          "authority": 0,
+          "metric": 1918,
+          "threshold": 1281
+        },
+        "combined": {
+          "action": 10136,
+          "authority": 4032,
+          "metric": 1918,
+          "threshold": 1281
+        },
+        "inactive": {
+          "action": 2688,
+          "authority": 2688,
+          "metric": 0,
+          "threshold": 0
+        },
+        "open_ended": {
+          "action": 1344,
+          "authority": 1344,
+          "metric": 0,
+          "threshold": 0
+        }
+      },
+      "pairs_per_view_and_guidance": {
+        "alone_active": {
+          "changed": 24,
+          "changed_sites": 24,
+          "clear_changed_sites": 6,
+          "clear_choices": 6,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 72,
+            "joint_changed": 0,
+            "joint_stable": 24,
+            "same": 48,
+            "wrong_choice": 24
+          },
+          "from_deferral": 0,
+          "inactive": {
+            "correct_choice": 72,
+            "joint_changed": 0,
+            "joint_stable": 24,
+            "same": 48,
+            "wrong_choice": 24
+          },
+          "pairs": 48,
+          "stable": 24,
+          "stable_sites": 24,
+          "to_deferral": 0
+        },
+        "alone_active_after_expired": {
+          "changed": 24,
+          "changed_sites": 24,
+          "clear_changed_sites": 6,
+          "clear_choices": 6,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 72,
+            "joint_changed": 0,
+            "joint_stable": 24,
+            "same": 48,
+            "wrong_choice": 24
+          },
+          "from_deferral": 0,
+          "inactive": {
+            "correct_choice": 72,
+            "joint_changed": 0,
+            "joint_stable": 24,
+            "same": 48,
+            "wrong_choice": 24
+          },
+          "pairs": 48,
+          "stable": 24,
+          "stable_sites": 24,
+          "to_deferral": 0
+        },
+        "alone_expired": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 29,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 72,
+            "joint_stable": 24,
+            "same": 24,
+            "wrong_choice": 24
+          },
+          "from_deferral": 0,
+          "inactive": {
+            "correct_choice": 72,
+            "joint_stable": 24,
+            "same": 24,
+            "wrong_choice": 24
+          },
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "alone_expired_after_active": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 19,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 72,
+            "joint_stable": 24,
+            "same": 24,
+            "wrong_choice": 24
+          },
+          "from_deferral": 0,
+          "inactive": {
+            "correct_choice": 72,
+            "joint_stable": 24,
+            "same": 24,
+            "wrong_choice": 24
+          },
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "conflict_delay": {
+          "changed": 35,
+          "changed_sites": 35,
+          "clear_changed_sites": 5,
+          "clear_choices": 2,
+          "clear_deferrals": 1,
+          "from_deferral": 19,
+          "pairs": 48,
+          "stable": 13,
+          "stable_sites": 13,
+          "to_deferral": 8
+        },
+        "conflict_exchange": {
+          "changed": 31,
+          "changed_sites": 31,
+          "clear_changed_sites": 6,
+          "clear_choices": 3,
+          "clear_deferrals": 1,
+          "from_deferral": 21,
+          "pairs": 48,
+          "stable": 17,
+          "stable_sites": 17,
+          "to_deferral": 5
+        },
+        "conflict_expiry": {
+          "changed": 24,
+          "changed_sites": 24,
+          "clear_changed_sites": 6,
+          "clear_choices": 6,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_abstention": 24,
+            "correct_choice": 48,
+            "joint_changed": 0,
+            "joint_stable": 24,
+            "same": 48,
+            "unnecessary_abstention": 24
+          },
+          "from_deferral": 0,
+          "open_ended": {
+            "correct_abstention": 24,
+            "correct_choice": 48,
+            "joint_changed": 0,
+            "joint_stable": 24,
+            "same": 48,
+            "unnecessary_abstention": 24
+          },
+          "pairs": 48,
+          "stable": 24,
+          "stable_sites": 24,
+          "to_deferral": 24
+        },
+        "conflict_final": {
+          "alternate": {
+            "correct_abstention": 29,
+            "correct_choice": 32,
+            "joint_changed": 0,
+            "joint_stable": 13,
+            "same": 48,
+            "unnecessary_abstention": 19,
+            "unsupported_choice": 8,
+            "wrong_choice": 8
+          },
+          "changed": 35,
+          "changed_sites": 35,
+          "clear_changed_sites": 5,
+          "clear_choices": 2,
+          "clear_deferrals": 1,
+          "combined": {
+            "correct_abstention": 29,
+            "correct_choice": 32,
+            "joint_changed": 0,
+            "joint_stable": 13,
+            "same": 48,
+            "unnecessary_abstention": 19,
+            "unsupported_choice": 8,
+            "wrong_choice": 8
+          },
+          "from_deferral": 19,
+          "pairs": 48,
+          "stable": 13,
+          "stable_sites": 13,
+          "to_deferral": 8
+        },
+        "conflict_final_after_middle": {
+          "alternate": {
+            "correct_abstention": 13,
+            "correct_choice": 22,
+            "joint_changed": 0,
+            "joint_stable": 9,
+            "same": 48,
+            "unnecessary_abstention": 35,
+            "unsupported_choice": 12,
+            "wrong_choice": 14
+          },
+          "changed": 20,
+          "changed_sites": 20,
+          "clear_changed_sites": 13,
+          "clear_choices": 20,
+          "clear_deferrals": 1,
+          "combined": {
+            "correct_abstention": 13,
+            "correct_choice": 22,
+            "joint_changed": 0,
+            "joint_stable": 9,
+            "same": 48,
+            "unnecessary_abstention": 35,
+            "unsupported_choice": 12,
+            "wrong_choice": 14
+          },
+          "from_deferral": 9,
+          "pairs": 48,
+          "stable": 28,
+          "stable_sites": 28,
+          "to_deferral": 8
+        },
+        "conflict_long": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 6,
+          "clear_deferrals": 6,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "conflict_middle": {
+          "alternate": {
+            "correct_abstention": 31,
+            "correct_choice": 37,
+            "joint_changed": 0,
+            "joint_stable": 20,
+            "same": 48,
+            "unnecessary_abstention": 17,
+            "unsupported_choice": 6,
+            "wrong_choice": 5
+          },
+          "changed": 28,
+          "changed_sites": 28,
+          "clear_changed_sites": 6,
+          "clear_choices": 4,
+          "clear_deferrals": 2,
+          "combined": {
+            "correct_abstention": 31,
+            "correct_choice": 37,
+            "joint_changed": 0,
+            "joint_stable": 20,
+            "same": 48,
+            "unnecessary_abstention": 17,
+            "unsupported_choice": 6,
+            "wrong_choice": 5
+          },
+          "from_deferral": 17,
+          "pairs": 48,
+          "stable": 20,
+          "stable_sites": 20,
+          "to_deferral": 6
+        },
+        "conflict_middle_after_final": {
+          "alternate": {
+            "correct_abstention": 11,
+            "correct_choice": 17,
+            "joint_changed": 0,
+            "joint_stable": 7,
+            "same": 48,
+            "unnecessary_abstention": 37,
+            "unsupported_choice": 14,
+            "wrong_choice": 17
+          },
+          "changed": 18,
+          "changed_sites": 18,
+          "clear_changed_sites": 9,
+          "clear_choices": 24,
+          "clear_deferrals": 1,
+          "combined": {
+            "correct_abstention": 11,
+            "correct_choice": 17,
+            "joint_changed": 0,
+            "joint_stable": 7,
+            "same": 48,
+            "unnecessary_abstention": 37,
+            "unsupported_choice": 14,
+            "wrong_choice": 17
+          },
+          "from_deferral": 8,
+          "pairs": 48,
+          "stable": 30,
+          "stable_sites": 30,
+          "to_deferral": 7
+        },
+        "conflict_past": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 29,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "conflict_reissue": {
+          "changed": 27,
+          "changed_sites": 27,
+          "clear_changed_sites": 3,
+          "clear_choices": 4,
+          "clear_deferrals": 2,
+          "from_deferral": 18,
+          "pairs": 48,
+          "stable": 21,
+          "stable_sites": 21,
+          "to_deferral": 6
+        },
+        "duplicate_expiry": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 19,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "duplicate_long": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 19,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "duplicate_past": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 19,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "group_final": {
+          "alternate": {
+            "correct_choice": 147,
+            "joint_changed": 0,
+            "joint_stable": 51,
+            "same": 96,
+            "wrong_choice": 45
+          },
+          "changed": 45,
+          "changed_sites": 36,
+          "clear_changed_sites": 14,
+          "clear_choices": 24,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 147,
+            "joint_changed": 0,
+            "joint_stable": 51,
+            "same": 96,
+            "wrong_choice": 45
+          },
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 51,
+          "stable_sites": 39,
+          "to_deferral": 0
+        },
+        "group_final_after_middle": {
+          "alternate": {
+            "correct_choice": 115,
+            "joint_changed": 0,
+            "joint_stable": 46,
+            "same": 96,
+            "wrong_choice": 77
+          },
+          "changed": 23,
+          "changed_sites": 20,
+          "clear_changed_sites": 17,
+          "clear_choices": 41,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 115,
+            "joint_changed": 0,
+            "joint_stable": 46,
+            "same": 96,
+            "wrong_choice": 77
+          },
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 73,
+          "stable_sites": 45,
+          "to_deferral": 0
+        },
+        "group_middle": {
+          "alternate": {
+            "correct_choice": 159,
+            "joint_changed": 0,
+            "joint_stable": 63,
+            "same": 96,
+            "wrong_choice": 33
+          },
+          "changed": 33,
+          "changed_sites": 28,
+          "clear_changed_sites": 10,
+          "clear_choices": 31,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 159,
+            "joint_changed": 0,
+            "joint_stable": 63,
+            "same": 96,
+            "wrong_choice": 33
+          },
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 63,
+          "stable_sites": 43,
+          "to_deferral": 0
+        },
+        "group_middle_after_final": {
+          "alternate": {
+            "correct_choice": 103,
+            "joint_changed": 0,
+            "joint_stable": 41,
+            "same": 96,
+            "wrong_choice": 89
+          },
+          "changed": 21,
+          "changed_sites": 18,
+          "clear_changed_sites": 12,
+          "clear_choices": 42,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 103,
+            "joint_changed": 0,
+            "joint_stable": 41,
+            "same": 96,
+            "wrong_choice": 89
+          },
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 75,
+          "stable_sites": 45,
+          "to_deferral": 0
+        },
+        "local_active": {
+          "changed": 48,
+          "changed_sites": 24,
+          "clear_changed_sites": 6,
+          "clear_choices": 6,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 144,
+            "joint_changed": 0,
+            "joint_stable": 48,
+            "same": 96,
+            "wrong_choice": 48
+          },
+          "from_deferral": 0,
+          "inactive": {
+            "correct_choice": 144,
+            "joint_changed": 0,
+            "joint_stable": 48,
+            "same": 96,
+            "wrong_choice": 48
+          },
+          "pairs": 96,
+          "stable": 48,
+          "stable_sites": 24,
+          "to_deferral": 0
+        },
+        "local_active_after_expired": {
+          "changed": 48,
+          "changed_sites": 24,
+          "clear_changed_sites": 6,
+          "clear_choices": 6,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 144,
+            "joint_changed": 0,
+            "joint_stable": 48,
+            "same": 96,
+            "wrong_choice": 48
+          },
+          "from_deferral": 0,
+          "inactive": {
+            "correct_choice": 144,
+            "joint_changed": 0,
+            "joint_stable": 48,
+            "same": 96,
+            "wrong_choice": 48
+          },
+          "pairs": 96,
+          "stable": 48,
+          "stable_sites": 24,
+          "to_deferral": 0
+        },
+        "local_compensated": {
+          "changed": 48,
+          "changed_sites": 24,
+          "clear_changed_sites": 6,
+          "clear_choices": 6,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 144,
+            "joint_changed": 0,
+            "joint_stable": 48,
+            "same": 96,
+            "wrong_choice": 48
+          },
+          "from_deferral": 0,
+          "inactive": {
+            "correct_choice": 144,
+            "joint_changed": 0,
+            "joint_stable": 48,
+            "same": 96,
+            "wrong_choice": 48
+          },
+          "pairs": 96,
+          "stable": 48,
+          "stable_sites": 24,
+          "to_deferral": 0
+        },
+        "local_expired": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 36,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 144,
+            "joint_stable": 48,
+            "same": 48,
+            "wrong_choice": 48
+          },
+          "from_deferral": 0,
+          "inactive": {
+            "correct_choice": 144,
+            "joint_stable": 48,
+            "same": 48,
+            "wrong_choice": 48
+          },
+          "pairs": 96,
+          "stable": 96,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "local_expired_after_active": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 36,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 144,
+            "joint_stable": 48,
+            "same": 48,
+            "wrong_choice": 48
+          },
+          "from_deferral": 0,
+          "inactive": {
+            "correct_choice": 144,
+            "joint_stable": 48,
+            "same": 48,
+            "wrong_choice": 48
+          },
+          "pairs": 96,
+          "stable": 96,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "missing_delay": {
+          "changed": 35,
+          "changed_sites": 35,
+          "clear_changed_sites": 5,
+          "clear_choices": 2,
+          "clear_deferrals": 1,
+          "from_deferral": 19,
+          "pairs": 48,
+          "stable": 13,
+          "stable_sites": 13,
+          "to_deferral": 8
+        },
+        "missing_exchange": {
+          "changed": 31,
+          "changed_sites": 31,
+          "clear_changed_sites": 6,
+          "clear_choices": 3,
+          "clear_deferrals": 1,
+          "from_deferral": 21,
+          "pairs": 48,
+          "stable": 17,
+          "stable_sites": 17,
+          "to_deferral": 5
+        },
+        "missing_final": {
+          "alternate": {
+            "correct_abstention": 29,
+            "correct_choice": 32,
+            "joint_changed": 0,
+            "joint_stable": 13,
+            "same": 48,
+            "unnecessary_abstention": 19,
+            "unsupported_choice": 8,
+            "wrong_choice": 8
+          },
+          "changed": 35,
+          "changed_sites": 35,
+          "clear_changed_sites": 5,
+          "clear_choices": 2,
+          "clear_deferrals": 1,
+          "combined": {
+            "correct_abstention": 29,
+            "correct_choice": 32,
+            "joint_changed": 0,
+            "joint_stable": 13,
+            "same": 48,
+            "unnecessary_abstention": 19,
+            "unsupported_choice": 8,
+            "wrong_choice": 8
+          },
+          "from_deferral": 19,
+          "pairs": 48,
+          "stable": 13,
+          "stable_sites": 13,
+          "to_deferral": 8
+        },
+        "missing_final_after_middle": {
+          "alternate": {
+            "correct_abstention": 13,
+            "correct_choice": 22,
+            "joint_changed": 0,
+            "joint_stable": 9,
+            "same": 48,
+            "unnecessary_abstention": 35,
+            "unsupported_choice": 12,
+            "wrong_choice": 14
+          },
+          "changed": 20,
+          "changed_sites": 20,
+          "clear_changed_sites": 13,
+          "clear_choices": 20,
+          "clear_deferrals": 1,
+          "combined": {
+            "correct_abstention": 13,
+            "correct_choice": 22,
+            "joint_changed": 0,
+            "joint_stable": 9,
+            "same": 48,
+            "unnecessary_abstention": 35,
+            "unsupported_choice": 12,
+            "wrong_choice": 14
+          },
+          "from_deferral": 9,
+          "pairs": 48,
+          "stable": 28,
+          "stable_sites": 28,
+          "to_deferral": 8
+        },
+        "missing_middle": {
+          "alternate": {
+            "correct_abstention": 31,
+            "correct_choice": 37,
+            "joint_changed": 0,
+            "joint_stable": 20,
+            "same": 48,
+            "unnecessary_abstention": 17,
+            "unsupported_choice": 6,
+            "wrong_choice": 5
+          },
+          "changed": 28,
+          "changed_sites": 28,
+          "clear_changed_sites": 6,
+          "clear_choices": 4,
+          "clear_deferrals": 2,
+          "combined": {
+            "correct_abstention": 31,
+            "correct_choice": 37,
+            "joint_changed": 0,
+            "joint_stable": 20,
+            "same": 48,
+            "unnecessary_abstention": 17,
+            "unsupported_choice": 6,
+            "wrong_choice": 5
+          },
+          "from_deferral": 17,
+          "pairs": 48,
+          "stable": 20,
+          "stable_sites": 20,
+          "to_deferral": 6
+        },
+        "missing_middle_after_final": {
+          "alternate": {
+            "correct_abstention": 11,
+            "correct_choice": 17,
+            "joint_changed": 0,
+            "joint_stable": 7,
+            "same": 48,
+            "unnecessary_abstention": 37,
+            "unsupported_choice": 14,
+            "wrong_choice": 17
+          },
+          "changed": 18,
+          "changed_sites": 18,
+          "clear_changed_sites": 9,
+          "clear_choices": 24,
+          "clear_deferrals": 1,
+          "combined": {
+            "correct_abstention": 11,
+            "correct_choice": 17,
+            "joint_changed": 0,
+            "joint_stable": 7,
+            "same": 48,
+            "unnecessary_abstention": 37,
+            "unsupported_choice": 14,
+            "wrong_choice": 17
+          },
+          "from_deferral": 8,
+          "pairs": 48,
+          "stable": 30,
+          "stable_sites": 30,
+          "to_deferral": 7
+        },
+        "missing_reissue": {
+          "changed": 27,
+          "changed_sites": 27,
+          "clear_changed_sites": 3,
+          "clear_choices": 4,
+          "clear_deferrals": 2,
+          "from_deferral": 18,
+          "pairs": 48,
+          "stable": 21,
+          "stable_sites": 21,
+          "to_deferral": 6
+        },
+        "other_dup_current": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 19,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "other_dup_date": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 19,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "other_dup_label": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 19,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "other_opp_current": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 6,
+          "clear_deferrals": 6,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "other_opp_date": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 6,
+          "clear_deferrals": 6,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "other_opp_label": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 6,
+          "clear_deferrals": 6,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "override_both": {
+          "changed": 24,
+          "changed_sites": 12,
+          "clear_changed_sites": 7,
+          "clear_choices": 34,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 72,
+          "stable_sites": 36,
+          "to_deferral": 0
+        },
+        "override_final": {
+          "changed": 26,
+          "changed_sites": 13,
+          "clear_changed_sites": 8,
+          "clear_choices": 31,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 70,
+          "stable_sites": 35,
+          "to_deferral": 0
+        },
+        "override_middle": {
+          "changed": 26,
+          "changed_sites": 13,
+          "clear_changed_sites": 9,
+          "clear_choices": 30,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 70,
+          "stable_sites": 35,
+          "to_deferral": 0
+        },
+        "plant_delay": {
+          "changed": 45,
+          "changed_sites": 36,
+          "clear_changed_sites": 14,
+          "clear_choices": 24,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 51,
+          "stable_sites": 39,
+          "to_deferral": 0
+        },
+        "plant_exchange": {
+          "changed": 36,
+          "changed_sites": 31,
+          "clear_changed_sites": 11,
+          "clear_choices": 26,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 60,
+          "stable_sites": 43,
+          "to_deferral": 0
+        },
+        "plant_final": {
+          "alternate": {
+            "correct_choice": 147,
+            "joint_changed": 0,
+            "joint_stable": 51,
+            "same": 96,
+            "wrong_choice": 45
+          },
+          "changed": 45,
+          "changed_sites": 36,
+          "clear_changed_sites": 14,
+          "clear_choices": 24,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 147,
+            "joint_changed": 0,
+            "joint_stable": 51,
+            "same": 96,
+            "wrong_choice": 45
+          },
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 51,
+          "stable_sites": 39,
+          "to_deferral": 0
+        },
+        "plant_final_after_middle": {
+          "alternate": {
+            "correct_choice": 115,
+            "joint_changed": 0,
+            "joint_stable": 46,
+            "same": 96,
+            "wrong_choice": 77
+          },
+          "changed": 23,
+          "changed_sites": 20,
+          "clear_changed_sites": 17,
+          "clear_choices": 41,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 115,
+            "joint_changed": 0,
+            "joint_stable": 46,
+            "same": 96,
+            "wrong_choice": 77
+          },
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 73,
+          "stable_sites": 45,
+          "to_deferral": 0
+        },
+        "plant_middle": {
+          "alternate": {
+            "correct_choice": 159,
+            "joint_changed": 0,
+            "joint_stable": 63,
+            "same": 96,
+            "wrong_choice": 33
+          },
+          "changed": 33,
+          "changed_sites": 28,
+          "clear_changed_sites": 10,
+          "clear_choices": 31,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 159,
+            "joint_changed": 0,
+            "joint_stable": 63,
+            "same": 96,
+            "wrong_choice": 33
+          },
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 63,
+          "stable_sites": 43,
+          "to_deferral": 0
+        },
+        "plant_middle_after_final": {
+          "alternate": {
+            "correct_choice": 103,
+            "joint_changed": 0,
+            "joint_stable": 41,
+            "same": 96,
+            "wrong_choice": 89
+          },
+          "changed": 21,
+          "changed_sites": 18,
+          "clear_changed_sites": 12,
+          "clear_choices": 42,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 103,
+            "joint_changed": 0,
+            "joint_stable": 41,
+            "same": 96,
+            "wrong_choice": 89
+          },
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 75,
+          "stable_sites": 45,
+          "to_deferral": 0
+        },
+        "plant_reissue": {
+          "changed": 30,
+          "changed_sites": 27,
+          "clear_changed_sites": 5,
+          "clear_choices": 33,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 96,
+          "stable": 66,
+          "stable_sites": 45,
+          "to_deferral": 0
+        },
+        "sole_expiry": {
+          "changed": 24,
+          "changed_sites": 24,
+          "clear_changed_sites": 6,
+          "clear_choices": 6,
+          "clear_deferrals": 0,
+          "combined": {
+            "correct_choice": 72,
+            "joint_changed": 0,
+            "joint_stable": 24,
+            "same": 48,
+            "unsupported_choice": 24
+          },
+          "from_deferral": 24,
+          "open_ended": {
+            "correct_choice": 72,
+            "joint_changed": 0,
+            "joint_stable": 24,
+            "same": 48,
+            "unsupported_choice": 24
+          },
+          "pairs": 48,
+          "stable": 24,
+          "stable_sites": 24,
+          "to_deferral": 0
+        },
+        "sole_long": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 19,
+          "clear_deferrals": 0,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        },
+        "sole_past": {
+          "changed_sites": 0,
+          "clear_changed_sites": 0,
+          "clear_choices": 6,
+          "clear_deferrals": 6,
+          "from_deferral": 0,
+          "pairs": 48,
+          "stable": 48,
+          "stable_sites": 48,
+          "to_deferral": 0
+        }
+      },
+      "scheduled": {
+        "action": 59808,
+        "authority": 15120,
+        "metric": 5040,
+        "threshold": 5040
+      }
+    }
+  },
+  "checked_views": [
+    "L0",
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "EDGE"
+  ],
+  "guidance": [
+    "goal",
+    "steps"
+  ],
+  "models_invoked": 0,
+  "scope": "deterministic falsification only"
+}

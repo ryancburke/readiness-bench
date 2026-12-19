@@ -1,0 +1,68 @@
+{
+  "version": "phase4a1-v2",
+  "split": "exposed-development",
+  "predecessor": "phase4a1-v1",
+  "seed": 41102,
+  "factories": 96,
+  "views": [
+    "L0",
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "EDGE"
+  ],
+  "guidance": [
+    "goal",
+    "steps"
+  ],
+  "states": [
+    "group_all",
+    "group_normal",
+    "plant_all",
+    "plant_normal",
+    "missing",
+    "group_conflict",
+    "plant_conflict_g1",
+    "plant_conflict_g2"
+  ],
+  "controls": [
+    "entity",
+    "options",
+    "rows",
+    "notices",
+    "lower",
+    "named",
+    "aliases",
+    "catalogue",
+    "position"
+  ],
+  "control_sites_per_winner_pair": 4,
+  "near_max_pct": 3,
+  "wide_min_pct": 5,
+  "wide_max_pct": 65,
+  "threshold_kwh_per_kg": 1,
+  "context": 2048,
+  "reserve": 96,
+  "generation_budget": 0,
+  "report_days": [
+    17,
+    18,
+    19
+  ],
+  "boundary_sites": 24,
+  "notice_profiles": [
+    "sole",
+    "opposing",
+    "duplicate"
+  ],
+  "extra_contrasts": [
+    "meter_ids",
+    "start_sole",
+    "start_opposing",
+    "start_duplicate",
+    "start_local",
+    "report_day"
+  ]
+}
