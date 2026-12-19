@@ -1,0 +1,217 @@
+{
+  "action_targets": {
+    "A": 14,
+    "B": 14,
+    "INSUFFICIENT": 8
+  },
+  "contains_answers": true,
+  "displayed_answers_verified": 48,
+  "examples": [
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "group_middle",
+      "site": 4,
+      "task": "action",
+      "view": "L5"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "group_final",
+      "site": 61,
+      "task": "action",
+      "view": "L0"
+    },
+    {
+      "changed": false,
+      "guidance": "goal",
+      "kind": "group_middle_after_final",
+      "site": 82,
+      "task": "action",
+      "view": "L4"
+    },
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "plant_final",
+      "site": 35,
+      "task": "action",
+      "view": "L3"
+    },
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "missing_middle",
+      "site": 50,
+      "task": "action",
+      "view": "L1"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "conflict_final",
+      "site": 21,
+      "task": "action",
+      "view": "L5"
+    },
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "local_active",
+      "site": 65,
+      "task": "action",
+      "view": "L2"
+    },
+    {
+      "changed": false,
+      "guidance": "goal",
+      "kind": "local_expired",
+      "site": 94,
+      "task": "action",
+      "view": "L4"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "local_compensated",
+      "site": 25,
+      "task": "action",
+      "view": "EDGE"
+    },
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "alone_active",
+      "site": 80,
+      "task": "action",
+      "view": "L0"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "sole_expiry",
+      "site": 29,
+      "task": "action",
+      "view": "L2"
+    },
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "conflict_expiry",
+      "site": 24,
+      "task": "action",
+      "view": "L4"
+    },
+    {
+      "changed": false,
+      "guidance": "goal",
+      "kind": "duplicate_expiry",
+      "site": 69,
+      "task": "action",
+      "view": "L1"
+    },
+    {
+      "changed": false,
+      "guidance": "steps",
+      "kind": "other_dup_date",
+      "site": 81,
+      "task": "action",
+      "view": "L5"
+    },
+    {
+      "changed": false,
+      "guidance": "goal",
+      "kind": "other_opp_date",
+      "site": 26,
+      "task": "action",
+      "view": "EDGE"
+    },
+    {
+      "changed": false,
+      "guidance": "steps",
+      "kind": "sole_past",
+      "site": 19,
+      "task": "action",
+      "view": "L3"
+    },
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "plant_exchange",
+      "site": 84,
+      "task": "action",
+      "view": "L4"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "override_middle",
+      "site": 30,
+      "task": "action",
+      "view": "L5"
+    },
+    {
+      "changed": false,
+      "guidance": "goal",
+      "kind": "alone_expired_after_active",
+      "site": 53,
+      "task": "authority",
+      "view": "L5"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "conflict_expiry",
+      "site": 17,
+      "task": "authority",
+      "view": "L3"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "group_final",
+      "site": 93,
+      "task": "metric",
+      "view": "L1"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "round_reverse",
+      "site": 1,
+      "task": "metric",
+      "view": "L4"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "round_reverse",
+      "site": 58,
+      "task": "threshold",
+      "view": "L4"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "round_reverse",
+      "site": 6,
+      "task": "threshold",
+      "view": "L5"
+    }
+  ],
+  "guidance": {
+    "goal": 9,
+    "steps": 9
+  },
+  "orders": {
+    "ABI": 3,
+    "AIB": 3,
+    "BAI": 3,
+    "BIA": 3,
+    "IAB": 3,
+    "IBA": 3
+  },
+  "pairs": 24,
+  "sha256": "d0772f5c646e0f5838e6dfa9349ebab0a224da8f5aef31e8a6386cb5a91e09ed"
+}
