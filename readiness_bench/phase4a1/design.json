@@ -7,7 +7,7 @@
   "views": ["L0", "L1", "L2", "L3", "L4", "L5", "EDGE"],
   "guidance": ["goal", "steps"],
   "states": ["group_all", "group_normal", "plant_all", "plant_normal", "missing", "group_conflict", "plant_conflict_g1", "plant_conflict_g2"],
-  "controls": ["entity", "options", "rows", "notices", "lower", "named", "aliases", "catalogue"],
+  "controls": ["entity", "options", "rows", "notices", "lower", "named", "aliases", "catalogue", "position"],
   "control_sites_per_winner_pair": 4,
   "near_max_pct": 3,
   "wide_min_pct": 5,

@@ -35,6 +35,7 @@ class Case:
     task: str
     parsed: Parsed
     reversed_rules: bool
+    notices_first: bool
 
 
 def reverse_note(note: str) -> str:
@@ -61,11 +62,18 @@ def exchange(lines: list[str], view: str) -> None:
     lines[start:end] = lines[mid:end] + lines[start:mid]
 
 
-def prompt(data: Evidence, view: str, display: Display, reverse: bool, task="action") -> str:
+def prompt(data: Evidence, view: str, display: Display, reverse: bool, task="action", *, notices_first=False) -> str:
     """No keys, site, generator information, files or response history."""
     lines = render(data, view, display).split("\n")
     if reverse:
         exchange(lines, view)
+    if notices_first:
+        if view in ("L5", "EDGE"):
+            start = lines.index(v.GRAPH if view == "L5" else v.EDGE)+1
+            notices = next(i for i, line in enumerate(lines) if " type Notice" in line)
+        else:
+            start, notices = lines.index("Runs"), lines.index("Notices")
+        lines[start:-1] = lines[notices:-1] + lines[start:notices]
     if task != "action":
         if task not in PROBES or display.lower or display.steps:
             raise ValueError("invalid diagnostic task or display")
@@ -87,6 +95,12 @@ def decode(text: str) -> Case:
             lines = [v.QUESTION.format(direction="higher"), v.CONTRACT, v.GOAL,
                      *lines[1:-1], v.OPTIONS.format("A, B, INSUFFICIENT")]
             break
+    first = False
+    if "Notices" in lines and "Runs" in lines:
+        notices, runs = lines.index("Notices"), lines.index("Runs")
+        if notices < runs:
+            first = True
+            lines[notices:-1] = lines[runs:-1] + lines[notices:runs]
     if v.LINEAGE in lines:
         idx = lines.index(v.LINEAGE)+1
         if idx >= len(lines):
@@ -98,8 +112,9 @@ def decode(text: str) -> Case:
     else:
         parsed = read("\n".join(lines))
         if v.RULE_HEADER in lines:
-            first = lines[lines.index(v.RULE_HEADER)+1].split()[0]
+            name = lines[lines.index(v.RULE_HEADER)+1].split()[0]
         else:
-            first = next(line.split()[0] for line in lines if " type Rule" in line)
-        reverse = first == parsed.names[1]
-    return Case(task, parsed, reverse)
+            name = next(line.split()[0] for line in lines if " type Rule" in line)
+            first = parsed.triples[0][2] == "Notice"
+        reverse = name == parsed.names[1]
+    return Case(task, parsed, reverse, first)

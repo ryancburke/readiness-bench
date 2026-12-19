@@ -41,6 +41,8 @@ def altered(item: Item, site: Site, variant: str) -> Item:
         truth = source("group_normal" if state == "group_all" else "group_all", site.physical())
     elif variant == "catalogue":
         reverse = not reverse
+    elif variant == "position":
+        return replace(item, variant=variant)
     elif variant == "named":
         style = replace(style, names=RULES)
     elif variant == "aliases":
