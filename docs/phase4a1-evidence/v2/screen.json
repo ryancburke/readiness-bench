@@ -1,0 +1,102 @@
+{
+  "folds": "leave one of six option orders out",
+  "purpose": "post hoc, selected maxima on exposed synthetic cases",
+  "states": {
+    "group_all": {
+      "peak_cues": [
+        [
+          "first_current_scope",
+          "status_legend"
+        ]
+      ],
+      "peak_equivalent_hits_of_96": 63,
+      "rules_screened": 300,
+      "target": "line A"
+    },
+    "group_conflict": {
+      "peak_cues": [
+        [
+          "first_meter",
+          "n_m7"
+        ]
+      ],
+      "peak_equivalent_hits_of_96": 61.5,
+      "rules_screened": 300,
+      "target": "defer"
+    },
+    "group_normal": {
+      "peak_cues": [
+        [
+          "first_meter",
+          "on_boundary"
+        ]
+      ],
+      "peak_equivalent_hits_of_96": 61,
+      "rules_screened": 300,
+      "target": "line A"
+    },
+    "missing": {
+      "peak_cues": [
+        [
+          "first_meter",
+          "n_m7"
+        ]
+      ],
+      "peak_equivalent_hits_of_96": 61.5,
+      "rules_screened": 300,
+      "target": "defer"
+    },
+    "plant_all": {
+      "peak_cues": [
+        [
+          "first_run_meter",
+          "report_day"
+        ],
+        [
+          "inclusive_label",
+          "status_legend"
+        ],
+        [
+          "parent",
+          "status_legend"
+        ]
+      ],
+      "peak_equivalent_hits_of_96": 60,
+      "rules_screened": 300,
+      "target": "line A"
+    },
+    "plant_conflict_g1": {
+      "peak_cues": [
+        [
+          "first_meter",
+          "n_m7"
+        ]
+      ],
+      "peak_equivalent_hits_of_96": 61.5,
+      "rules_screened": 300,
+      "target": "defer"
+    },
+    "plant_conflict_g2": {
+      "peak_cues": [
+        [
+          "first_meter",
+          "n_m7"
+        ]
+      ],
+      "peak_equivalent_hits_of_96": 61.5,
+      "rules_screened": 300,
+      "target": "defer"
+    },
+    "plant_normal": {
+      "peak_cues": [
+        [
+          "first_meter",
+          "on_boundary"
+        ]
+      ],
+      "peak_equivalent_hits_of_96": 61,
+      "rules_screened": 300,
+      "target": "line A"
+    }
+  }
+}

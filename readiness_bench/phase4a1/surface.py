@@ -9,9 +9,9 @@ from .generate import ORDERS, STATES
 from .text import decode
 
 
-def cues(text: str):
+def cues(text: str, decoder=decode, additional=None):
     """Categorical features of one public L0 form. No energy or kg values."""
-    case = decode(text)
+    case = decoder(text)
     parsed = case.parsed
     f = parsed.facts
     move = f.assignments[0]
@@ -26,15 +26,16 @@ def cues(text: str):
                               first_current_label=labels[active[0].rule],
                               definition_order=case.reversed_rules, inclusive_label=parsed.names[0],
                               code_order=header.split()[-1], status_legend="P=production" in text,
-                              unit_legend="MFG_OP_QTY_03=output_kg" in text)
+                              unit_legend="MFG_OP_QTY_03=output_kg" in text,
+                              **(additional(f) if additional else {}))
 
 
-def screen(panel):
+def screen(panel, *, decoder=decode, additional=None):
     grouped = defaultdict(list)
     for p, k in panel:
         if (k["view"], k["task"], k["variant"], k["guidance"]) != ("L0", "action", "base", "goal"):
             continue
-        order, features = cues(p["prompt"])
+        order, features = cues(p["prompt"], decoder, additional)
         target = k["expected"] == ("A" if k["state"] in STATES[:4] else ABSTAIN)
         grouped[k["state"]].append((order, features, target))
     results = {}

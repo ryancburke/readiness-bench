@@ -35,7 +35,10 @@ def checked(text, item, view, target, *, decoder=decode):
 
 
 def build() -> dict[str, bytes]:
-    return assemble(sites(), PLAN, design, items, lambda site, task, rows: validate_links(rows))
+    def core_links(site, task, rows):
+        return validate_links(rows) if task in ("action", "authority") else ()
+
+    return assemble(sites(), PLAN, design, items, core_links)
 
 
 def assemble(factories, plan, audit_design, enumerate_items, links_for, *, decoder=decode,
@@ -80,8 +83,7 @@ def assemble(factories, plan, audit_design, enumerate_items, links_for, *, decod
                                worlds=[w._asdict() for w in item.source.worlds])
                 pairs.append((public, private))
                 sizes[item.task] += 1
-                if audit_links or item.task in ("action", "authority"):
-                    indexed[item.task, view, guidance][item.state, item.variant] = (text, private)
+                indexed[item.task, view, guidance][item.state, item.variant] = (text, private)
                 if item.task == "action" and item.variant == "base":
                     actions[target] += 1
                     if view == "L5" and guidance == "goal":

@@ -31,7 +31,8 @@ def starts(site: Factory, base: Item):
         rows = tuple(n._replace(start=day+delta, end=31) if n == local else n for n in notices)
         data = replace(f, notices=rows)
         yield replace(base, variant=name, data=data, source=base.source if delta else override)
-    yield replace(base, variant="report_day", data=replace(data, report=day+1), source=override)
+        if delta:
+            yield replace(base, variant="report_day", data=replace(data, report=day+1), source=override)
 
 
 def items(site: Factory):

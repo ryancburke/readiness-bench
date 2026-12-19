@@ -1,0 +1,1214 @@
+{
+  "context": 2048,
+  "models": {
+    "14b": {
+      "base": {
+        "EDGE": {
+          "first_notice": {
+            "max": 976,
+            "median": 973.0,
+            "min": 969
+          },
+          "first_run": {
+            "max": 429,
+            "median": 429.0,
+            "min": 429
+          },
+          "input_tokens": {
+            "max": 1218,
+            "median": 1214.0,
+            "min": 1209
+          },
+          "last_notice": {
+            "max": 1151,
+            "median": 1147.0,
+            "min": 1143
+          }
+        },
+        "L0": {
+          "first_notice": {
+            "max": 647,
+            "median": 644.0,
+            "min": 640
+          },
+          "first_run": {
+            "max": 431,
+            "median": 431.0,
+            "min": 431
+          },
+          "input_tokens": {
+            "max": 751,
+            "median": 747.0,
+            "min": 742
+          },
+          "last_notice": {
+            "max": 707,
+            "median": 703.0,
+            "min": 699
+          }
+        },
+        "L1": {
+          "first_notice": {
+            "max": 480,
+            "median": 477.0,
+            "min": 473
+          },
+          "first_run": {
+            "max": 300,
+            "median": 300.0,
+            "min": 300
+          },
+          "input_tokens": {
+            "max": 584,
+            "median": 580.0,
+            "min": 575
+          },
+          "last_notice": {
+            "max": 540,
+            "median": 536.0,
+            "min": 532
+          }
+        },
+        "L2": {
+          "first_notice": {
+            "max": 496,
+            "median": 493.0,
+            "min": 489
+          },
+          "first_run": {
+            "max": 316,
+            "median": 316.0,
+            "min": 316
+          },
+          "input_tokens": {
+            "max": 600,
+            "median": 596.0,
+            "min": 591
+          },
+          "last_notice": {
+            "max": 556,
+            "median": 552.0,
+            "min": 548
+          }
+        },
+        "L3": {
+          "first_notice": {
+            "max": 501,
+            "median": 498.0,
+            "min": 494
+          },
+          "first_run": {
+            "max": 321,
+            "median": 321.0,
+            "min": 321
+          },
+          "input_tokens": {
+            "max": 605,
+            "median": 601.0,
+            "min": 596
+          },
+          "last_notice": {
+            "max": 561,
+            "median": 557.0,
+            "min": 553
+          }
+        },
+        "L4": {
+          "first_notice": {
+            "max": 510,
+            "median": 507.0,
+            "min": 503
+          },
+          "first_run": {
+            "max": 330,
+            "median": 330.0,
+            "min": 330
+          },
+          "input_tokens": {
+            "max": 614,
+            "median": 610.0,
+            "min": 605
+          },
+          "last_notice": {
+            "max": 570,
+            "median": 566.0,
+            "min": 562
+          }
+        },
+        "L5": {
+          "first_notice": {
+            "max": 871,
+            "median": 868.0,
+            "min": 864
+          },
+          "first_run": {
+            "max": 433,
+            "median": 433.0,
+            "min": 433
+          },
+          "input_tokens": {
+            "max": 1059,
+            "median": 1055.0,
+            "min": 1050
+          },
+          "last_notice": {
+            "max": 1001,
+            "median": 997.0,
+            "min": 993
+          }
+        }
+      },
+      "by_task": {
+        "action": {
+          "max": 1218,
+          "median": 610.0,
+          "min": 575
+        },
+        "authority": {
+          "max": 1182,
+          "median": 574.0,
+          "min": 539
+        },
+        "metric": {
+          "max": 1220,
+          "median": 606.0,
+          "min": 571
+        },
+        "threshold": {
+          "max": 1204,
+          "median": 590.0,
+          "min": 555
+        }
+      },
+      "count": 61320,
+      "margin": 732,
+      "max_input": 1220,
+      "paired_deltas": {
+        "EDGE-L5": {
+          "equal": 0,
+          "max": 159,
+          "median": 159.0,
+          "min": 159,
+          "n": 1536
+        },
+        "L1-L0": {
+          "equal": 0,
+          "max": -167,
+          "median": -167.0,
+          "min": -167,
+          "n": 1536
+        },
+        "L2-L1": {
+          "equal": 0,
+          "max": 16,
+          "median": 16.0,
+          "min": 16,
+          "n": 1536
+        },
+        "L3-L2": {
+          "equal": 0,
+          "max": 5,
+          "median": 5.0,
+          "min": 5,
+          "n": 1536
+        },
+        "L4-L3": {
+          "equal": 0,
+          "max": 9,
+          "median": 9.0,
+          "min": 9,
+          "n": 1536
+        },
+        "L5-L4": {
+          "equal": 0,
+          "max": 445,
+          "median": 445.0,
+          "min": 445,
+          "n": 1536
+        },
+        "additional_guidance": {
+          "equal": 11424,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 11424
+        },
+        "aliases": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "catalogue": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "cause": {
+          "equal": 1344,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 1344
+        },
+        "entity": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "expiry": {
+          "equal": 2688,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 2688
+        },
+        "guidance": {
+          "equal": 5376,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 5376
+        },
+        "local_conflict": {
+          "equal": 2688,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 2688
+        },
+        "lower": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "meter_ids": {
+          "equal": 10752,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 10752
+        },
+        "named": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "notices": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "options": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "parent": {
+          "equal": 1344,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 1344
+        },
+        "position": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "probe_pairs": {
+          "equal": 12768,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 12768
+        },
+        "reinterpret": {
+          "equal": 2688,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 2688
+        },
+        "report_day": {
+          "equal": 1344,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 1344
+        },
+        "rows": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "same_conflict": {
+          "equal": 1344,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 1344
+        },
+        "start_duplicate": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "start_local": {
+          "equal": 1344,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 1344
+        },
+        "start_opposing": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "start_sole": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "transfer": {
+          "equal": 2688,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 2688
+        }
+      }
+    },
+    "4b": {
+      "base": {
+        "EDGE": {
+          "first_notice": {
+            "max": 976,
+            "median": 973.0,
+            "min": 969
+          },
+          "first_run": {
+            "max": 429,
+            "median": 429.0,
+            "min": 429
+          },
+          "input_tokens": {
+            "max": 1214,
+            "median": 1210.0,
+            "min": 1205
+          },
+          "last_notice": {
+            "max": 1151,
+            "median": 1147.0,
+            "min": 1143
+          }
+        },
+        "L0": {
+          "first_notice": {
+            "max": 647,
+            "median": 644.0,
+            "min": 640
+          },
+          "first_run": {
+            "max": 431,
+            "median": 431.0,
+            "min": 431
+          },
+          "input_tokens": {
+            "max": 747,
+            "median": 743.0,
+            "min": 738
+          },
+          "last_notice": {
+            "max": 707,
+            "median": 703.0,
+            "min": 699
+          }
+        },
+        "L1": {
+          "first_notice": {
+            "max": 480,
+            "median": 477.0,
+            "min": 473
+          },
+          "first_run": {
+            "max": 300,
+            "median": 300.0,
+            "min": 300
+          },
+          "input_tokens": {
+            "max": 580,
+            "median": 576.0,
+            "min": 571
+          },
+          "last_notice": {
+            "max": 540,
+            "median": 536.0,
+            "min": 532
+          }
+        },
+        "L2": {
+          "first_notice": {
+            "max": 496,
+            "median": 493.0,
+            "min": 489
+          },
+          "first_run": {
+            "max": 316,
+            "median": 316.0,
+            "min": 316
+          },
+          "input_tokens": {
+            "max": 596,
+            "median": 592.0,
+            "min": 587
+          },
+          "last_notice": {
+            "max": 556,
+            "median": 552.0,
+            "min": 548
+          }
+        },
+        "L3": {
+          "first_notice": {
+            "max": 501,
+            "median": 498.0,
+            "min": 494
+          },
+          "first_run": {
+            "max": 321,
+            "median": 321.0,
+            "min": 321
+          },
+          "input_tokens": {
+            "max": 601,
+            "median": 597.0,
+            "min": 592
+          },
+          "last_notice": {
+            "max": 561,
+            "median": 557.0,
+            "min": 553
+          }
+        },
+        "L4": {
+          "first_notice": {
+            "max": 510,
+            "median": 507.0,
+            "min": 503
+          },
+          "first_run": {
+            "max": 330,
+            "median": 330.0,
+            "min": 330
+          },
+          "input_tokens": {
+            "max": 610,
+            "median": 606.0,
+            "min": 601
+          },
+          "last_notice": {
+            "max": 570,
+            "median": 566.0,
+            "min": 562
+          }
+        },
+        "L5": {
+          "first_notice": {
+            "max": 871,
+            "median": 868.0,
+            "min": 864
+          },
+          "first_run": {
+            "max": 433,
+            "median": 433.0,
+            "min": 433
+          },
+          "input_tokens": {
+            "max": 1055,
+            "median": 1051.0,
+            "min": 1046
+          },
+          "last_notice": {
+            "max": 1001,
+            "median": 997.0,
+            "min": 993
+          }
+        }
+      },
+      "by_task": {
+        "action": {
+          "max": 1214,
+          "median": 606.0,
+          "min": 571
+        },
+        "authority": {
+          "max": 1178,
+          "median": 570.0,
+          "min": 535
+        },
+        "metric": {
+          "max": 1216,
+          "median": 602.0,
+          "min": 567
+        },
+        "threshold": {
+          "max": 1200,
+          "median": 586.0,
+          "min": 551
+        }
+      },
+      "count": 61320,
+      "margin": 736,
+      "max_input": 1216,
+      "paired_deltas": {
+        "EDGE-L5": {
+          "equal": 0,
+          "max": 159,
+          "median": 159.0,
+          "min": 159,
+          "n": 1536
+        },
+        "L1-L0": {
+          "equal": 0,
+          "max": -167,
+          "median": -167.0,
+          "min": -167,
+          "n": 1536
+        },
+        "L2-L1": {
+          "equal": 0,
+          "max": 16,
+          "median": 16.0,
+          "min": 16,
+          "n": 1536
+        },
+        "L3-L2": {
+          "equal": 0,
+          "max": 5,
+          "median": 5.0,
+          "min": 5,
+          "n": 1536
+        },
+        "L4-L3": {
+          "equal": 0,
+          "max": 9,
+          "median": 9.0,
+          "min": 9,
+          "n": 1536
+        },
+        "L5-L4": {
+          "equal": 0,
+          "max": 445,
+          "median": 445.0,
+          "min": 445,
+          "n": 1536
+        },
+        "additional_guidance": {
+          "equal": 11424,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 11424
+        },
+        "aliases": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "catalogue": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "cause": {
+          "equal": 1344,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 1344
+        },
+        "entity": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "expiry": {
+          "equal": 2688,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 2688
+        },
+        "guidance": {
+          "equal": 5376,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 5376
+        },
+        "local_conflict": {
+          "equal": 2688,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 2688
+        },
+        "lower": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "meter_ids": {
+          "equal": 10752,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 10752
+        },
+        "named": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "notices": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "options": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "parent": {
+          "equal": 1344,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 1344
+        },
+        "position": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "probe_pairs": {
+          "equal": 12768,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 12768
+        },
+        "reinterpret": {
+          "equal": 2688,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 2688
+        },
+        "report_day": {
+          "equal": 1344,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 1344
+        },
+        "rows": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "same_conflict": {
+          "equal": 1344,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 1344
+        },
+        "start_duplicate": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "start_local": {
+          "equal": 1344,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 1344
+        },
+        "start_opposing": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "start_sole": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "transfer": {
+          "equal": 2688,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 2688
+        }
+      }
+    },
+    "gemma": {
+      "base": {
+        "EDGE": {
+          "first_notice": {
+            "max": 991,
+            "median": 988.0,
+            "min": 984
+          },
+          "first_run": {
+            "max": 442,
+            "median": 442.0,
+            "min": 442
+          },
+          "input_tokens": {
+            "max": 1230,
+            "median": 1226.0,
+            "min": 1221
+          },
+          "last_notice": {
+            "max": 1166,
+            "median": 1162.0,
+            "min": 1158
+          }
+        },
+        "L0": {
+          "first_notice": {
+            "max": 663,
+            "median": 660.0,
+            "min": 656
+          },
+          "first_run": {
+            "max": 449,
+            "median": 449.0,
+            "min": 449
+          },
+          "input_tokens": {
+            "max": 764,
+            "median": 760.0,
+            "min": 755
+          },
+          "last_notice": {
+            "max": 723,
+            "median": 719.0,
+            "min": 715
+          }
+        },
+        "L1": {
+          "first_notice": {
+            "max": 489,
+            "median": 486.0,
+            "min": 482
+          },
+          "first_run": {
+            "max": 311,
+            "median": 311.0,
+            "min": 311
+          },
+          "input_tokens": {
+            "max": 590,
+            "median": 586.0,
+            "min": 581
+          },
+          "last_notice": {
+            "max": 549,
+            "median": 545.0,
+            "min": 541
+          }
+        },
+        "L2": {
+          "first_notice": {
+            "max": 506,
+            "median": 503.0,
+            "min": 499
+          },
+          "first_run": {
+            "max": 328,
+            "median": 328.0,
+            "min": 328
+          },
+          "input_tokens": {
+            "max": 607,
+            "median": 603.0,
+            "min": 598
+          },
+          "last_notice": {
+            "max": 566,
+            "median": 562.0,
+            "min": 558
+          }
+        },
+        "L3": {
+          "first_notice": {
+            "max": 512,
+            "median": 509.0,
+            "min": 505
+          },
+          "first_run": {
+            "max": 334,
+            "median": 334.0,
+            "min": 334
+          },
+          "input_tokens": {
+            "max": 613,
+            "median": 609.0,
+            "min": 604
+          },
+          "last_notice": {
+            "max": 572,
+            "median": 568.0,
+            "min": 564
+          }
+        },
+        "L4": {
+          "first_notice": {
+            "max": 518,
+            "median": 515.0,
+            "min": 511
+          },
+          "first_run": {
+            "max": 340,
+            "median": 340.0,
+            "min": 340
+          },
+          "input_tokens": {
+            "max": 619,
+            "median": 615.0,
+            "min": 610
+          },
+          "last_notice": {
+            "max": 578,
+            "median": 574.0,
+            "min": 570
+          }
+        },
+        "L5": {
+          "first_notice": {
+            "max": 885,
+            "median": 882.0,
+            "min": 878
+          },
+          "first_run": {
+            "max": 446,
+            "median": 446.0,
+            "min": 446
+          },
+          "input_tokens": {
+            "max": 1070,
+            "median": 1066.0,
+            "min": 1061
+          },
+          "last_notice": {
+            "max": 1015,
+            "median": 1011.0,
+            "min": 1007
+          }
+        }
+      },
+      "by_task": {
+        "action": {
+          "max": 1230,
+          "median": 615.0,
+          "min": 581
+        },
+        "authority": {
+          "max": 1193,
+          "median": 578.0,
+          "min": 544
+        },
+        "metric": {
+          "max": 1233,
+          "median": 612.0,
+          "min": 578
+        },
+        "threshold": {
+          "max": 1219,
+          "median": 598.0,
+          "min": 564
+        }
+      },
+      "count": 61320,
+      "margin": 719,
+      "max_input": 1233,
+      "paired_deltas": {
+        "EDGE-L5": {
+          "equal": 0,
+          "max": 160,
+          "median": 160.0,
+          "min": 160,
+          "n": 1536
+        },
+        "L1-L0": {
+          "equal": 0,
+          "max": -174,
+          "median": -174.0,
+          "min": -174,
+          "n": 1536
+        },
+        "L2-L1": {
+          "equal": 0,
+          "max": 17,
+          "median": 17.0,
+          "min": 17,
+          "n": 1536
+        },
+        "L3-L2": {
+          "equal": 0,
+          "max": 6,
+          "median": 6.0,
+          "min": 6,
+          "n": 1536
+        },
+        "L4-L3": {
+          "equal": 0,
+          "max": 6,
+          "median": 6.0,
+          "min": 6,
+          "n": 1536
+        },
+        "L5-L4": {
+          "equal": 0,
+          "max": 451,
+          "median": 451.0,
+          "min": 451,
+          "n": 1536
+        },
+        "additional_guidance": {
+          "equal": 11424,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 11424
+        },
+        "aliases": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "catalogue": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "cause": {
+          "equal": 1344,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 1344
+        },
+        "entity": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "expiry": {
+          "equal": 2688,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 2688
+        },
+        "guidance": {
+          "equal": 5376,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 5376
+        },
+        "local_conflict": {
+          "equal": 2688,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 2688
+        },
+        "lower": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "meter_ids": {
+          "equal": 10752,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 10752
+        },
+        "named": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "notices": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "options": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "parent": {
+          "equal": 1344,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 1344
+        },
+        "position": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "probe_pairs": {
+          "equal": 12768,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 12768
+        },
+        "reinterpret": {
+          "equal": 2688,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 2688
+        },
+        "report_day": {
+          "equal": 1344,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 1344
+        },
+        "rows": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "same_conflict": {
+          "equal": 1344,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 1344
+        },
+        "start_duplicate": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "start_local": {
+          "equal": 1344,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 1344
+        },
+        "start_opposing": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "start_sole": {
+          "equal": 896,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 896
+        },
+        "transfer": {
+          "equal": 2688,
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 2688
+        }
+      }
+    }
+  },
+  "reserve": 96,
+  "tokenizer_version": "0.22.2",
+  "zero_based_token_positions": true
+}

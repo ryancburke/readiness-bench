@@ -65,6 +65,10 @@ class PanelTests(unittest.TestCase):
         self.assertTrue(all(len(v) == 1 for v in inventories.values()))
         self.assertTrue(all(v == set(VIEWS) for v in views.values()))
 
+    def test_v1_calendar_and_end_only_shortcut_reproduces_before_correction(self):
+        from readiness_bench.phase4a1.v2.guards import prior
+        self.assertEqual(prior(self.panel), json.loads((PROOF/"v2"/"predecessor.json").read_bytes()))
+
     def test_text_counterfactuals_require_distinguishing_evidence(self):
         linked = defaultdict(Counter)
         for link in self.links:

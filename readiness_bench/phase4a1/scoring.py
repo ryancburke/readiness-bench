@@ -94,7 +94,7 @@ def factory_checks(keys, outcomes):
     return dict(counts)
 
 
-def summary(keys, links, data: bytes):
+def summary(keys, links, data: bytes, *, detail=False):
     by_id = {k["id"]: k for k in keys}
     responses = parse(data, by_id)
     groups, by_state, paired = (defaultdict(Counter) for _ in range(3))
@@ -107,18 +107,30 @@ def summary(keys, links, data: bytes):
         tally(groups[name], k, result, answer)
         if k["variant"] == "base":
             tally(by_state[name+"."+k["state"]], k, result, answer)
+    by_site = defaultdict(list)
     for link in links:
         a, b = link["first"], link["second"]
         left, right = by_id[a], by_id[b]
         require(left["site"] == right["site"] == link["site"]
                 and (left["expected"] != right["expected"]) == link["changes"], "invalid pairing")
         key = ".".join(link[k] for k in ("task", "view", "guidance", "kind"))
-        c = paired[key+(".changed" if link["changes"] else ".stable")]
+        label = key+(".changed" if link["changes"] else ".stable")
+        c = paired[label]
         c["scheduled_pairs"] += 1
-        c["both_correct"] += all(outcomes[i] in (*CORRECT, "correct") for i in (a, b))
+        both = all(outcomes[i] in (*CORRECT, "correct") for i in (a, b))
+        c["both_correct"] += both
+        if detail:
+            require(all(left[k] == right[k] == link[k] for k in ("view", "guidance", "task")),
+                    "cross-condition comparison")
+            by_site[label, link["site"]].append(both)
+            for role, i in (("first", a), ("second", b)):
+                c[role+"_"+outcomes[i]] += 1
         valid = answers[a] is not None and answers[b] is not None
         c["both_valid"] += valid
         c["same_reply"] += valid and answers[a] == answers[b]
+    for (label, _), successes in by_site.items():
+        paired[label]["factories"] += 1
+        paired[label]["factories_all_pairs_correct"] += all(successes)
     return dict(purpose="offline diagnostic scoring only", provenance_label=responses.source,
                 responses_sha256=sha(data), scheduled=len(keys), received=len(responses.records),
                 physical_factories=len(sites), outcomes_by_task_variant_view_guidance=dict(groups),

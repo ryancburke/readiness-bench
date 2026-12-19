@@ -11,10 +11,10 @@ from .generate import PLAN, ROOT, VIEWS
 from .panel import PROOF, load, PUBLIC
 
 
-def report(root: Path, receipt: Path = PROOF/"receipts.json"):
-    panel, links = load(root)
+def report(root: Path, receipt: Path = PROOF/"receipts.json", *, pins=ROOT, extras=()):
+    panel, links = load(root, pins=pins)
     raw = receipt.read_bytes()
-    require(sha(raw) == (ROOT/"receipts.sha256").read_text().strip(), "unverified token receipt")
+    require(sha(raw) == (pins/"receipts.sha256").read_text().strip(), "unverified token receipt")
     stored = json.loads(raw)
     require(sha((root/PUBLIC).read_bytes()) == stored["public_sha256"], "wrong input schedule")
     require(set(stored["measurements"]) == {"4b", "14b", "gemma"}, "missing tokenizer")
@@ -22,13 +22,15 @@ def report(root: Path, receipt: Path = PROOF/"receipts.json"):
     results = {}
     for model, record in stored["measurements"].items():
         views, deltas, tasks = (defaultdict(list) for _ in range(3))
-        lengths, base = {}, {}
+        lengths, base, guided = {}, {}, {}
         for (msg, key), row in zip(panel, record["rows"], strict=True):
             n, start, notice, last = row
             ordered = 0 < notice < last < start < n if key["variant"] == "position" else 0 < start < notice < last < n
             require(ordered and n <= limit, "bad record positions or budget")
             lengths[msg["id"]] = n
             tasks[key["task"]].append(n)
+            if extras and key["task"] == "action" and key["variant"] not in PLAN["controls"]:
+                guided[key["site"], key["state"], key["guidance"], key["view"], key["variant"]] = n
             if key["task"] == "action" and key["variant"] == "base":
                 views[key["view"]].append(row)
                 base[key["site"], key["state"], key["guidance"], key["view"]] = n
@@ -38,11 +40,17 @@ def report(root: Path, receipt: Path = PROOF/"receipts.json"):
             if view != "L0":
                 previous = VIEWS[VIEWS.index(view)-1]
                 deltas[view+"-"+previous].append(n-base[site, state, guidance, previous])
+        for (site, state, guidance, view, variant), n in guided.items():
+            if variant != "base" and guidance == "steps":
+                deltas["additional_guidance"].append(n-guided[site, state, "goal", view, variant])
         for pair in links:
             if pair["task"] == "action":
                 deltas[pair["kind"]].append(lengths[pair["second"]]-lengths[pair["first"]])
+            elif extras:
+                deltas["probe_pairs"].append(lengths[pair["second"]]-lengths[pair["first"]])
+        required = (*extras, "additional_guidance", "probe_pairs") if extras else ()
         for name in ("guidance", *PLAN["controls"], "parent", "expiry", "transfer", "reinterpret",
-                     "cause", "same_conflict", "local_conflict"):
+                     "cause", "same_conflict", "local_conflict", *required):
             require(deltas[name] and not any(deltas[name]), f"unmatched token lengths for {name}")
         fields = ("input_tokens", "first_run", "first_notice", "last_notice")
         results[model] = dict(
