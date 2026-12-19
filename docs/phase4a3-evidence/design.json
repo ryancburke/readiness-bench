@@ -1,0 +1,138 @@
+{
+  "allocation": {
+    "chain": {
+      "double_count_errors": 24,
+      "ignore_bridge_errors": 24,
+      "ignore_coverage_errors": 96,
+      "one_field_pairs": 192
+    },
+    "direct": {
+      "double_count_errors": 24,
+      "ignore_bridge_errors": 0,
+      "ignore_coverage_errors": 96,
+      "one_field_pairs": 192
+    }
+  },
+  "anchor": {
+    "calendar": {
+      "absent_vote_errors": 0,
+      "agree_vote_errors": 0,
+      "dispute_vote_errors": 0,
+      "duplicate_vote_errors": 24,
+      "expiry_core_errors": 38,
+      "expiry_decisive_errors": 24,
+      "irrelevant_vote_errors": 24,
+      "membership_changes": 12,
+      "membership_invariant": 12,
+      "repair_changes": 18,
+      "repair_invariant": 6,
+      "revision_changes": 11,
+      "revision_invariant": 37,
+      "vote_core_errors": 24,
+      "vote_decisive_errors": 24
+    },
+    "dispatch": {
+      "absent_vote_errors": 0,
+      "agree_vote_errors": 0,
+      "dispute_vote_errors": 0,
+      "duplicate_vote_errors": 24,
+      "expiry_core_errors": 38,
+      "expiry_decisive_errors": 24,
+      "irrelevant_vote_errors": 24,
+      "membership_changes": 12,
+      "membership_invariant": 12,
+      "repair_changes": 19,
+      "repair_invariant": 5,
+      "revision_changes": 15,
+      "revision_invariant": 33,
+      "vote_core_errors": 24,
+      "vote_decisive_errors": 24
+    }
+  },
+  "balance": {
+    "calendar": {
+      "correct_slots": {
+        "1": 48,
+        "2": 48,
+        "3": 48
+      },
+      "per_view_and_guidance": {
+        "A": 60,
+        "B": 60,
+        "INSUFFICIENT": 24
+      },
+      "units": 24
+    },
+    "chain": {
+      "correct_slots": {
+        "1": 48,
+        "2": 48,
+        "3": 48,
+        "4": 48
+      },
+      "per_view_and_guidance": {
+        "A": 48,
+        "B": 48,
+        "NONE": 48,
+        "REVIEW": 48
+      },
+      "units": 24
+    },
+    "direct": {
+      "correct_slots": {
+        "1": 48,
+        "2": 48,
+        "3": 48,
+        "4": 48
+      },
+      "per_view_and_guidance": {
+        "A": 48,
+        "B": 48,
+        "NONE": 48,
+        "REVIEW": 48
+      },
+      "units": 24
+    },
+    "dispatch": {
+      "correct_slots": {
+        "1": 48,
+        "2": 48,
+        "3": 48
+      },
+      "per_view_and_guidance": {
+        "A": 60,
+        "B": 60,
+        "INSUFFICIENT": 24
+      },
+      "units": 24
+    }
+  },
+  "families": {
+    "allocation": {
+      "matched": 5376,
+      "network": 1152,
+      "packing": 96,
+      "presentation": 1120,
+      "probe": 384,
+      "service": 1536
+    },
+    "anchor": {
+      "matched": 4032,
+      "meaning": 112,
+      "packing": 48,
+      "presentation": 784,
+      "priority": 1440,
+      "probe": 264,
+      "repair": 432,
+      "revision": 1440,
+      "service": 1152
+    }
+  },
+  "matched": 9408,
+  "predecessor": {
+    "commit": "2053264652c803cf20964ac83282bb6ec80e2ed5",
+    "decision": "267fd664f01d46fb78027732c91b0b7c4dd7930f8b78db6b890a95cbb662f9bf",
+    "manifest": "1feb626bf1179f93d23f08299cfe8e4ea05caacdb759b7f7f3b0ab92d2efde86"
+  },
+  "total": 19368
+}

@@ -1,0 +1,35 @@
+{
+  "status": "illustrative_only",
+  "family_error": 0.05,
+  "limits": {
+    "success_min": 0.90, "wrong_max": 0.05, "unnecessary_max": 0.05,
+    "unavailable_max": 0.02, "unsupported_max": 0.02, "combined_max": 0.03,
+    "joint_min": 0.85, "accuracy_harm": 0.03, "unsupported_harm": 0.01
+  },
+  "weights": {
+    "anchor": {"supplied": 0.41, "missing": 0.10, "conflict": 0.10, "priority": 0.10, "revision": 0.04, "certification": 0.08, "repair_pending": 0.12, "repair_confirmed": 0.05},
+    "allocation": {"covered": 0.20, "expired": 0.10, "backup": 0.10, "unknown": 0.10, "incomplete": 0.10, "robust": 0.10, "uneconomic": 0.10, "neither_covered": 0.10, "network": 0.10}
+  },
+  "costs": {
+    "review_gbp": 100, "review": 1, "evidence_acquisition": 0.5,
+    "wrong_line": 10, "unsupported": 25, "unavailable_with_fallback": 2, "ineligible": 25,
+    "manual_residual_error_cost": 0.1, "target_fraction_of_manual": 0.80,
+    "annual_workloads": [1000, 10000, 100000], "anchor_share": 0.60, "life_years": 3,
+    "layers": {
+      "L2": {"setup": 0, "maintenance": 0, "serving": 0},
+      "L4": {"setup": 450, "maintenance": 50, "serving": 0.01},
+      "L5": {"setup": 600, "maintenance": 90, "serving": 0.02},
+      "rules": {"setup": 900, "maintenance": 70, "serving": 0.005}
+    },
+    "models": {
+      "4b": {"setup": 0, "maintenance": 0, "serving": 0.02},
+      "14b": {"setup": 90, "maintenance": 20, "serving": 0.06}
+    },
+    "scenarios": {
+      "new": {"setup_scale": 1, "maintenance_scale": 1, "serving_scale": 1, "reuse": 1, "harm_scale": 1},
+      "existing_catalogue": {"setup_scale": 1, "maintenance_scale": 1, "serving_scale": 1, "reuse": 1, "harm_scale": 1, "sunk": "L4"},
+      "four_workflows": {"setup_scale": 1, "maintenance_scale": 1, "serving_scale": 1, "reuse": 4, "harm_scale": 1},
+      "stress": {"setup_scale": 2, "maintenance_scale": 1.5, "serving_scale": 2, "reuse": 1, "harm_scale": 3}
+    }
+  }
+}

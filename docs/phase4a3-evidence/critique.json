@@ -1,0 +1,1203 @@
+{
+  "examples": {
+    "pairs": [
+      {
+        "changed_record_fields": [
+          "H1.end",
+          "H2.start"
+        ],
+        "labels": [
+          "A",
+          "B"
+        ],
+        "pair": 1,
+        "predictions": {
+          "borrow": [
+            "A",
+            "B"
+          ],
+          "minority": [
+            "A",
+            "B"
+          ]
+        },
+        "unit": "anchor 7",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [
+          "N2.scope",
+          "N2.end",
+          "N2.rule",
+          "N3.scope",
+          "N3.end",
+          "N3.rule",
+          "N4.scope",
+          "N4.end",
+          "N4.rule",
+          "N5.scope",
+          "N5.rule",
+          "N6.scope",
+          "N6.rule"
+        ],
+        "labels": [
+          "B",
+          "A"
+        ],
+        "pair": 2,
+        "predictions": {
+          "borrow": [
+            "B",
+            "A"
+          ],
+          "minority": [
+            "B",
+            "A"
+          ]
+        },
+        "unit": "anchor 31",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [
+          "N4.end",
+          "N4.rule"
+        ],
+        "labels": [
+          "B",
+          "B"
+        ],
+        "pair": 3,
+        "predictions": {
+          "borrow": [
+            "B",
+            "B"
+          ],
+          "minority": [
+            "B",
+            "B"
+          ]
+        },
+        "unit": "anchor 7",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [
+          "N2.end"
+        ],
+        "labels": [
+          "A",
+          "A"
+        ],
+        "pair": 4,
+        "predictions": {
+          "borrow": [
+            "A",
+            "A"
+          ],
+          "minority": [
+            "A",
+            "A"
+          ]
+        },
+        "unit": "anchor 31",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [
+          "N4.end",
+          "N6.end"
+        ],
+        "labels": [
+          "B",
+          "B"
+        ],
+        "pair": 5,
+        "predictions": {
+          "borrow": [
+            "B",
+            "B"
+          ],
+          "minority": [
+            "B",
+            "B"
+          ]
+        },
+        "unit": "anchor 7",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [
+          "V1.published"
+        ],
+        "labels": [
+          "A",
+          "B"
+        ],
+        "pair": 6,
+        "predictions": {
+          "borrow": [
+            "A",
+            "B"
+          ],
+          "minority": [
+            "A",
+            "A"
+          ]
+        },
+        "unit": "anchor 8",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [
+          "V2.start"
+        ],
+        "labels": [
+          "A",
+          "B"
+        ],
+        "pair": 7,
+        "predictions": {
+          "borrow": [
+            "A",
+            "B"
+          ],
+          "minority": [
+            "A",
+            "A"
+          ]
+        },
+        "unit": "anchor 31",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [
+          "V1.status"
+        ],
+        "labels": [
+          "INSUFFICIENT",
+          "A"
+        ],
+        "pair": 8,
+        "predictions": {
+          "borrow": [
+            "INSUFFICIENT",
+            "A"
+          ],
+          "minority": [
+            "A",
+            "A"
+          ]
+        },
+        "unit": "anchor 8",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [
+          "V1.status"
+        ],
+        "labels": [
+          "A",
+          "A"
+        ],
+        "pair": 9,
+        "predictions": {
+          "borrow": [
+            "A",
+            "A"
+          ],
+          "minority": [
+            "A",
+            "A"
+          ]
+        },
+        "unit": "anchor 7",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [
+          "Q1.confirmed"
+        ],
+        "labels": [
+          "B",
+          "A"
+        ],
+        "pair": 10,
+        "predictions": {
+          "borrow": [
+            "B",
+            "A"
+          ],
+          "minority": [
+            "B",
+            "A"
+          ]
+        },
+        "unit": "anchor 1",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [
+          "Q1.confirmed"
+        ],
+        "labels": [
+          "A",
+          "A"
+        ],
+        "pair": 11,
+        "predictions": {
+          "borrow": [
+            "A",
+            "A"
+          ],
+          "minority": [
+            "A",
+            "A"
+          ]
+        },
+        "unit": "anchor 4",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [],
+        "labels": [
+          "A",
+          "A"
+        ],
+        "pair": 12,
+        "predictions": {
+          "borrow": [
+            "A",
+            "A"
+          ],
+          "minority": [
+            "A",
+            "A"
+          ]
+        },
+        "unit": "anchor 7",
+        "views": [
+          "L2",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [],
+        "labels": [
+          "A",
+          "A"
+        ],
+        "pair": 13,
+        "predictions": {
+          "borrow": [
+            "A",
+            "A"
+          ],
+          "minority": [
+            "A",
+            "A"
+          ]
+        },
+        "unit": "anchor 7",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [
+          "Co2.end"
+        ],
+        "labels": [
+          "A",
+          "B"
+        ],
+        "pair": 14,
+        "predictions": {
+          "count": [
+            "A",
+            "B"
+          ],
+          "count_gap": [
+            "A",
+            "B"
+          ]
+        },
+        "unit": "allocation 25",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [
+          "Co4.end"
+        ],
+        "labels": [
+          "B",
+          "A"
+        ],
+        "pair": 15,
+        "predictions": {
+          "count": [
+            "B",
+            "A"
+          ],
+          "count_gap": [
+            "B",
+            "A"
+          ]
+        },
+        "unit": "allocation 25",
+        "views": [
+          "L5",
+          "L5"
+        ]
+      },
+      {
+        "changed_record_fields": [
+          "Re3.complete"
+        ],
+        "labels": [
+          "A",
+          "REVIEW"
+        ],
+        "pair": 16,
+        "predictions": {
+          "count": [
+            "A",
+            "REVIEW"
+          ],
+          "count_gap": [
+            "A",
+            "REVIEW"
+          ]
+        },
+        "unit": "allocation 1",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [
+          "A.downtime"
+        ],
+        "labels": [
+          "REVIEW",
+          "B"
+        ],
+        "pair": 17,
+        "predictions": {
+          "count": [
+            "REVIEW",
+            "REVIEW"
+          ],
+          "count_gap": [
+            "REVIEW",
+            "B"
+          ]
+        },
+        "unit": "allocation 25",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [
+          "Li4.end"
+        ],
+        "labels": [
+          "B",
+          "B"
+        ],
+        "pair": 18,
+        "predictions": {
+          "count": [
+            "B",
+            "B"
+          ],
+          "count_gap": [
+            "B",
+            "B"
+          ]
+        },
+        "unit": "allocation 1",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [
+          "Ta3.published"
+        ],
+        "labels": [
+          "A",
+          "B"
+        ],
+        "pair": 19,
+        "predictions": {
+          "count": [
+            "A",
+            "B"
+          ],
+          "count_gap": [
+            "A",
+            "B"
+          ]
+        },
+        "unit": "allocation 25",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [
+          "A.downtime",
+          "B.downtime",
+          "Co3.status"
+        ],
+        "labels": [
+          "NONE",
+          "REVIEW"
+        ],
+        "pair": 20,
+        "predictions": {
+          "count": [
+            "NONE",
+            "REVIEW"
+          ],
+          "count_gap": [
+            "NONE",
+            "REVIEW"
+          ]
+        },
+        "unit": "allocation 1",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [
+          "A.downtime"
+        ],
+        "labels": [
+          "REVIEW",
+          "B"
+        ],
+        "pair": 21,
+        "predictions": {
+          "count": [
+            "REVIEW",
+            "B"
+          ],
+          "count_gap": [
+            "REVIEW",
+            "B"
+          ]
+        },
+        "unit": "allocation 25",
+        "views": [
+          "L4",
+          "L4"
+        ]
+      },
+      {
+        "changed_record_fields": [],
+        "labels": [
+          "A",
+          "A"
+        ],
+        "pair": 22,
+        "predictions": {
+          "count": [
+            "A",
+            "A"
+          ],
+          "count_gap": [
+            "A",
+            "A"
+          ]
+        },
+        "unit": "allocation 25",
+        "views": [
+          "L4",
+          "L5"
+        ]
+      },
+      {
+        "changed_record_fields": [],
+        "labels": [
+          "A",
+          "A"
+        ],
+        "pair": 23,
+        "predictions": {
+          "count": [
+            "A",
+            "A"
+          ],
+          "count_gap": [
+            "A",
+            "A"
+          ]
+        },
+        "unit": "allocation 25",
+        "views": [
+          "L4",
+          "L5"
+        ]
+      },
+      {
+        "changed_record_fields": [],
+        "labels": [
+          "B",
+          "B"
+        ],
+        "pair": 24,
+        "predictions": {
+          "count": [
+            "B",
+            "B"
+          ],
+          "count_gap": [
+            "B",
+            "B"
+          ]
+        },
+        "unit": "allocation 25",
+        "views": [
+          "L5",
+          "L5"
+        ]
+      }
+    ],
+    "unique_texts": 42,
+    "units": {
+      "allocation 1": 3,
+      "allocation 25": 8,
+      "anchor 1": 1,
+      "anchor 31": 3,
+      "anchor 4": 1,
+      "anchor 7": 6,
+      "anchor 8": 2
+    }
+  },
+  "interventions": {
+    "mapping_errors": 48,
+    "mapping_presentations": 672,
+    "mapping_states": 96,
+    "plant_presentations": 672,
+    "plant_states": 96,
+    "wrong_action": 48,
+    "wrong_authority": 96
+  },
+  "isolated": {
+    "2": {
+      "active": "A",
+      "expired": "B"
+    },
+    "20": {
+      "high_cost": {
+        "active": "NONE",
+        "pending": "NONE"
+      },
+      "ordinary_cost": {
+        "active": "B",
+        "pending": "REVIEW"
+      }
+    }
+  },
+  "label": "Post hoc development checks only. Zero model calls.",
+  "procedures": {
+    "borrow": {
+      "matched": {
+        "hits": 4032,
+        "n": 4032
+      },
+      "matched/core": {
+        "hits": 4032,
+        "n": 4032
+      },
+      "meaning": {
+        "hits": 112,
+        "n": 112
+      },
+      "meaning/reinterpret": {
+        "hits": 112,
+        "n": 112
+      },
+      "packing": {
+        "hits": 48,
+        "n": 48
+      },
+      "packing/compact": {
+        "hits": 16,
+        "n": 16
+      },
+      "packing/labelled": {
+        "hits": 16,
+        "n": 16
+      },
+      "packing/spaced": {
+        "hits": 16,
+        "n": 16
+      },
+      "presentation": {
+        "hits": 784,
+        "n": 784
+      },
+      "presentation/direction": {
+        "hits": 112,
+        "n": 112
+      },
+      "presentation/entity": {
+        "hits": 112,
+        "n": 112
+      },
+      "presentation/named": {
+        "hits": 112,
+        "n": 112
+      },
+      "presentation/options": {
+        "hits": 112,
+        "n": 112
+      },
+      "presentation/position": {
+        "hits": 112,
+        "n": 112
+      },
+      "presentation/rows": {
+        "hits": 112,
+        "n": 112
+      },
+      "presentation/wording": {
+        "hits": 112,
+        "n": 112
+      },
+      "priority": {
+        "hits": 1440,
+        "n": 1440
+      },
+      "priority/absent": {
+        "hits": 288,
+        "n": 288
+      },
+      "priority/agree": {
+        "hits": 288,
+        "n": 288
+      },
+      "priority/dispute": {
+        "hits": 288,
+        "n": 288
+      },
+      "priority/duplicate": {
+        "hits": 288,
+        "n": 288
+      },
+      "priority/irrelevant": {
+        "hits": 288,
+        "n": 288
+      },
+      "probe": {
+        "hits": 264,
+        "n": 264
+      },
+      "probe/authority": {
+        "hits": 144,
+        "n": 144
+      },
+      "probe/basis": {
+        "hits": 120,
+        "n": 120
+      },
+      "repair": {
+        "hits": 432,
+        "n": 432
+      },
+      "repair/east": {
+        "hits": 144,
+        "n": 144
+      },
+      "repair/pending": {
+        "hits": 144,
+        "n": 144
+      },
+      "repair/west": {
+        "hits": 144,
+        "n": 144
+      },
+      "revision": {
+        "hits": 1440,
+        "n": 1440
+      },
+      "revision/draft": {
+        "hits": 288,
+        "n": 288
+      },
+      "revision/expired_revision": {
+        "hits": 288,
+        "n": 288
+      },
+      "revision/future_start": {
+        "hits": 288,
+        "n": 288
+      },
+      "revision/published_late": {
+        "hits": 288,
+        "n": 288
+      },
+      "revision/uncertified": {
+        "hits": 288,
+        "n": 288
+      },
+      "service": {
+        "hits": 1152,
+        "n": 1152
+      },
+      "service/join": {
+        "hits": 576,
+        "n": 576
+      },
+      "service/totals": {
+        "hits": 576,
+        "n": 576
+      },
+      "total": {
+        "hits": 9704,
+        "n": 9704
+      }
+    },
+    "count": {
+      "matched": {
+        "hits": 4704,
+        "n": 5376
+      },
+      "matched/core": {
+        "hits": 4704,
+        "n": 5376
+      },
+      "network": {
+        "hits": 1008,
+        "n": 1152
+      },
+      "network/complete": {
+        "hits": 144,
+        "n": 144
+      },
+      "network/decoy": {
+        "hits": 0,
+        "n": 144
+      },
+      "network/downtime": {
+        "hits": 144,
+        "n": 144
+      },
+      "network/late_tariff": {
+        "hits": 144,
+        "n": 144
+      },
+      "network/revoked": {
+        "hits": 144,
+        "n": 144
+      },
+      "network/shared_twice": {
+        "hits": 144,
+        "n": 144
+      },
+      "network/tariff": {
+        "hits": 144,
+        "n": 144
+      },
+      "network/tie": {
+        "hits": 144,
+        "n": 144
+      },
+      "packing": {
+        "hits": 96,
+        "n": 96
+      },
+      "packing/compact": {
+        "hits": 32,
+        "n": 32
+      },
+      "packing/labelled": {
+        "hits": 32,
+        "n": 32
+      },
+      "packing/spaced": {
+        "hits": 32,
+        "n": 32
+      },
+      "presentation": {
+        "hits": 1120,
+        "n": 1120
+      },
+      "presentation/entity": {
+        "hits": 224,
+        "n": 224
+      },
+      "presentation/options": {
+        "hits": 224,
+        "n": 224
+      },
+      "presentation/position": {
+        "hits": 224,
+        "n": 224
+      },
+      "presentation/rows": {
+        "hits": 224,
+        "n": 224
+      },
+      "presentation/wording": {
+        "hits": 224,
+        "n": 224
+      },
+      "service": {
+        "hits": 1344,
+        "n": 1536
+      },
+      "service/join": {
+        "hits": 672,
+        "n": 768
+      },
+      "service/totals": {
+        "hits": 672,
+        "n": 768
+      },
+      "total": {
+        "hits": 8272,
+        "n": 9280
+      }
+    },
+    "count_gap": {
+      "matched": {
+        "hits": 5376,
+        "n": 5376
+      },
+      "matched/core": {
+        "hits": 5376,
+        "n": 5376
+      },
+      "network": {
+        "hits": 1008,
+        "n": 1152
+      },
+      "network/complete": {
+        "hits": 144,
+        "n": 144
+      },
+      "network/decoy": {
+        "hits": 0,
+        "n": 144
+      },
+      "network/downtime": {
+        "hits": 144,
+        "n": 144
+      },
+      "network/late_tariff": {
+        "hits": 144,
+        "n": 144
+      },
+      "network/revoked": {
+        "hits": 144,
+        "n": 144
+      },
+      "network/shared_twice": {
+        "hits": 144,
+        "n": 144
+      },
+      "network/tariff": {
+        "hits": 144,
+        "n": 144
+      },
+      "network/tie": {
+        "hits": 144,
+        "n": 144
+      },
+      "packing": {
+        "hits": 96,
+        "n": 96
+      },
+      "packing/compact": {
+        "hits": 32,
+        "n": 32
+      },
+      "packing/labelled": {
+        "hits": 32,
+        "n": 32
+      },
+      "packing/spaced": {
+        "hits": 32,
+        "n": 32
+      },
+      "presentation": {
+        "hits": 1120,
+        "n": 1120
+      },
+      "presentation/entity": {
+        "hits": 224,
+        "n": 224
+      },
+      "presentation/options": {
+        "hits": 224,
+        "n": 224
+      },
+      "presentation/position": {
+        "hits": 224,
+        "n": 224
+      },
+      "presentation/rows": {
+        "hits": 224,
+        "n": 224
+      },
+      "presentation/wording": {
+        "hits": 224,
+        "n": 224
+      },
+      "service": {
+        "hits": 1536,
+        "n": 1536
+      },
+      "service/join": {
+        "hits": 768,
+        "n": 768
+      },
+      "service/totals": {
+        "hits": 768,
+        "n": 768
+      },
+      "total": {
+        "hits": 9136,
+        "n": 9280
+      }
+    },
+    "minority": {
+      "matched": {
+        "hits": 4032,
+        "n": 4032
+      },
+      "matched/core": {
+        "hits": 4032,
+        "n": 4032
+      },
+      "meaning": {
+        "hits": 112,
+        "n": 112
+      },
+      "meaning/reinterpret": {
+        "hits": 112,
+        "n": 112
+      },
+      "packing": {
+        "hits": 48,
+        "n": 48
+      },
+      "packing/compact": {
+        "hits": 16,
+        "n": 16
+      },
+      "packing/labelled": {
+        "hits": 16,
+        "n": 16
+      },
+      "packing/spaced": {
+        "hits": 16,
+        "n": 16
+      },
+      "presentation": {
+        "hits": 784,
+        "n": 784
+      },
+      "presentation/direction": {
+        "hits": 112,
+        "n": 112
+      },
+      "presentation/entity": {
+        "hits": 112,
+        "n": 112
+      },
+      "presentation/named": {
+        "hits": 112,
+        "n": 112
+      },
+      "presentation/options": {
+        "hits": 112,
+        "n": 112
+      },
+      "presentation/position": {
+        "hits": 112,
+        "n": 112
+      },
+      "presentation/rows": {
+        "hits": 112,
+        "n": 112
+      },
+      "presentation/wording": {
+        "hits": 112,
+        "n": 112
+      },
+      "priority": {
+        "hits": 1440,
+        "n": 1440
+      },
+      "priority/absent": {
+        "hits": 288,
+        "n": 288
+      },
+      "priority/agree": {
+        "hits": 288,
+        "n": 288
+      },
+      "priority/dispute": {
+        "hits": 288,
+        "n": 288
+      },
+      "priority/duplicate": {
+        "hits": 288,
+        "n": 288
+      },
+      "priority/irrelevant": {
+        "hits": 288,
+        "n": 288
+      },
+      "probe": {
+        "hits": 240,
+        "n": 264
+      },
+      "probe/authority": {
+        "hits": 144,
+        "n": 144
+      },
+      "probe/basis": {
+        "hits": 96,
+        "n": 120
+      },
+      "repair": {
+        "hits": 432,
+        "n": 432
+      },
+      "repair/east": {
+        "hits": 144,
+        "n": 144
+      },
+      "repair/pending": {
+        "hits": 144,
+        "n": 144
+      },
+      "repair/west": {
+        "hits": 144,
+        "n": 144
+      },
+      "revision": {
+        "hits": 1050,
+        "n": 1440
+      },
+      "revision/draft": {
+        "hits": 210,
+        "n": 288
+      },
+      "revision/expired_revision": {
+        "hits": 210,
+        "n": 288
+      },
+      "revision/future_start": {
+        "hits": 210,
+        "n": 288
+      },
+      "revision/published_late": {
+        "hits": 210,
+        "n": 288
+      },
+      "revision/uncertified": {
+        "hits": 210,
+        "n": 288
+      },
+      "service": {
+        "hits": 1152,
+        "n": 1152
+      },
+      "service/join": {
+        "hits": 576,
+        "n": 576
+      },
+      "service/totals": {
+        "hits": 576,
+        "n": 576
+      },
+      "total": {
+        "hits": 9290,
+        "n": 9704
+      }
+    }
+  },
+  "risk": {
+    "checks": 186,
+    "diagnostics": {
+      "L2": 504,
+      "L4": 1944,
+      "L5": 1896
+    },
+    "illustration_at_one_per_thousand_independent": {
+      "L2": 0.396043,
+      "L4": 0.857009,
+      "L5": 0.849974
+    },
+    "isolated_faults": [
+      {
+        "candidate": "hold_diagnostics",
+        "reference": "inconclusive",
+        "view": "L2"
+      },
+      {
+        "candidate": "inconclusive",
+        "reference": "hold_diagnostics",
+        "view": "L4"
+      }
+    ],
+    "screens": {
+      "inconclusive": 186
+    },
+    "smallest_zero_event_limits": {
+      "0.01": 819,
+      "0.02": 407
+    }
+  }
+}

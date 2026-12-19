@@ -1,0 +1,20 @@
+{
+  "blind_forms": 14,
+  "business_decision": "withheld",
+  "confirmation_generated": false,
+  "decision": "hold_for_independent_review",
+  "diagnostic": 9960,
+  "factories": 48,
+  "generation_budget": 0,
+  "human_review": "pending",
+  "illustrated_pairs": 24,
+  "inference_authorized": false,
+  "manifest_sha256": "6829c3aa8c798408b5364be782c9ad34d0f55743f19cd7eb884d041a89369d6e",
+  "matched": 9408,
+  "model_calls": 0,
+  "perfect_mock": "inconclusive",
+  "portfolios": 48,
+  "prior_preserved": "2053264652c803cf20964ac83282bb6ec80e2ed5",
+  "total": 19368,
+  "version": "phase4a3-development-v1"
+}

@@ -1,0 +1,177 @@
+{
+  "edited_presentations": 672,
+  "examples": [
+    {
+      "after": "B",
+      "before": "B",
+      "edits": [
+        [
+          [
+            "Ro1",
+            "X3",
+            "K4",
+            "1",
+            "45"
+          ],
+          [
+            "Ro1",
+            "X3",
+            "K5",
+            "1",
+            "45"
+          ]
+        ],
+        [
+          [
+            "Ro7",
+            "X2",
+            "K5",
+            "1",
+            "45"
+          ],
+          [
+            "Ro7",
+            "X2",
+            "K4",
+            "1",
+            "45"
+          ]
+        ]
+      ],
+      "portfolio": 1,
+      "table": "Route"
+    },
+    {
+      "after": "A",
+      "before": "B",
+      "edits": [
+        [
+          [
+            "Ro4",
+            "X3",
+            "K2",
+            "2",
+            "45"
+          ],
+          [
+            "Ro4",
+            "X3",
+            "K5",
+            "2",
+            "45"
+          ]
+        ],
+        [
+          [
+            "Ro7",
+            "X2",
+            "K5",
+            "1",
+            "45"
+          ],
+          [
+            "Ro7",
+            "X2",
+            "K2",
+            "1",
+            "45"
+          ]
+        ]
+      ],
+      "portfolio": 1,
+      "table": "Route"
+    },
+    {
+      "after": "A",
+      "before": "A",
+      "edits": [
+        [
+          [
+            "Br1",
+            "K5",
+            "F1",
+            "1",
+            "45"
+          ],
+          [
+            "Br1",
+            "K5",
+            "F3",
+            "1",
+            "45"
+          ]
+        ],
+        [
+          [
+            "Br4",
+            "K4",
+            "F3",
+            "1",
+            "45"
+          ],
+          [
+            "Br4",
+            "K4",
+            "F1",
+            "1",
+            "45"
+          ]
+        ]
+      ],
+      "portfolio": 25,
+      "table": "Bridge"
+    },
+    {
+      "after": "B",
+      "before": "A",
+      "edits": [
+        [
+          [
+            "Br3",
+            "K2",
+            "F4",
+            "1",
+            "45"
+          ],
+          [
+            "Br3",
+            "K2",
+            "F3",
+            "1",
+            "45"
+          ]
+        ],
+        [
+          [
+            "Br4",
+            "K4",
+            "F3",
+            "1",
+            "45"
+          ],
+          [
+            "Br4",
+            "K4",
+            "F4",
+            "1",
+            "45"
+          ]
+        ]
+      ],
+      "portfolio": 25,
+      "table": "Bridge"
+    }
+  ],
+  "model_calls": 0,
+  "pairs": {
+    "chain": {
+      "changed": 24,
+      "invariant": 24
+    },
+    "direct": {
+      "changed": 24,
+      "invariant": 24
+    }
+  },
+  "purpose": "Exposed path edits only. Outside the scored schedule."
+}
