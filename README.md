@@ -14,6 +14,11 @@ the proposed path from coded fields to knowledge graphs.
 
 ## Phase 4A.4 · Review before Phase 4B
 
+The [Phase 4A exit review](docs/phase4a4-critical-review.md) recommends
+closing development and considering a separate calibration. It shows
+how equal error rates can conceal ineligible investments and where a
+correct facility choice can hide missing arithmetic.
+
 **Offline checks complete. Inference remains on hold.** The
 [24-pair review](docs/phase4a4-review.md) tests whether the right decision
 depends on the actual plant rule, applicable metric, contract paths and
