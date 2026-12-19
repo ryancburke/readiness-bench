@@ -1,0 +1,80 @@
+{
+  "all_cells": 6544,
+  "blocks": {
+    "calendar": {
+      "correct_positions": {
+        "1": 48,
+        "2": 48,
+        "3": 48
+      },
+      "design": {
+        "guidance_pairs": 1008,
+        "matched_probes": 392,
+        "one_per_interval": 6,
+        "pending_requires_deferral": 17,
+        "pending_supports_action": 7,
+        "priority_stable_factories": 12,
+        "priority_witness_factories": 12,
+        "variable_occupancy": 18
+      },
+      "diagnostic_links": {
+        "membership_changed": 14,
+        "membership_stable": 42,
+        "reinterpret_changed": 28,
+        "reinterpret_stable": 28
+      },
+      "factories": 24,
+      "proxies": {
+        "errors": {
+          "energy_only": 22,
+          "mean_of_rates": 14
+        },
+        "policy_rankings": 48
+      },
+      "targets_per_view_guide": {
+        "A": 60,
+        "B": 60,
+        "INSUFFICIENT": 24
+      }
+    },
+    "dispatch": {
+      "correct_positions": {
+        "1": 48,
+        "2": 48,
+        "3": 48
+      },
+      "design": {
+        "guidance_pairs": 1008,
+        "matched_probes": 392,
+        "one_per_interval": 7,
+        "pending_requires_deferral": 12,
+        "pending_supports_action": 12,
+        "priority_stable_factories": 12,
+        "priority_witness_factories": 12,
+        "variable_occupancy": 17
+      },
+      "diagnostic_links": {
+        "membership_changed": 14,
+        "membership_stable": 42,
+        "reinterpret_changed": 28,
+        "reinterpret_stable": 28
+      },
+      "factories": 24,
+      "proxies": {
+        "errors": {
+          "energy_only": 23,
+          "mean_of_rates": 14
+        },
+        "policy_rankings": 48
+      },
+      "targets_per_view_guide": {
+        "A": 60,
+        "B": 60,
+        "INSUFFICIENT": 24
+      }
+    }
+  },
+  "eligible_matched": 4032,
+  "matched_authority_states": 6,
+  "never_pool_other_families": true
+}

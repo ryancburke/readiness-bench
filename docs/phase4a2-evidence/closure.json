@@ -1,0 +1,25 @@
+{
+  "closure": {
+    "commit": "66e589af9d249fb41b82348afd242aa94e7e18b7",
+    "disposition": "closed_development_only",
+    "human_clarity": "pending",
+    "inference_authorized": false,
+    "manifest": "644aba55ded63addd91a1f77a8466d03bab4387fff6084e429b0606a5fa51420",
+    "pairs": 197568,
+    "prompts": 170184,
+    "stop": "99556551d06a9d3a90c52db1eba27450e6f79e3b86d38ec949dcb6e6026c7f78"
+  },
+  "prior_distinct_days": 8,
+  "synthetic_edits": {
+    "events_first": {
+      "checked": 85176,
+      "needless_deferrals": 48,
+      "wrong_authorities_if_parent_conflict_first": 96
+    },
+    "roster_first": {
+      "checked": 85008,
+      "needless_deferrals": 48,
+      "wrong_authorities_if_parent_conflict_first": 96
+    }
+  }
+}
