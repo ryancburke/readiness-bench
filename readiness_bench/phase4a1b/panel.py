@@ -5,7 +5,7 @@ from itertools import product
 from pathlib import Path
 
 from ..comparison.sites import ORDERS
-from ..phase4a.domain import FLIP, LINES
+from ..phase4a.domain import LINES
 from ..phase4a1 import panel
 from ..phase4a1.diagnostics import require, validate_links
 from ..phase4a1.generate import physical
@@ -97,7 +97,7 @@ def contrasts(site, task, rows):
         for kind, before, after in LINKS:
             if (state, before) not in rows or (state, after) not in rows:
                 continue
-            if before == "base" and after == "base":
+            if before == after:
                 raise ValueError("self contrast")
             x, a = rows[state, before]
             y, b = rows[state, after]

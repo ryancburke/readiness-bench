@@ -1,6 +1,5 @@
 """Freeze paired physical histories, independently sampled quantities and authority labels."""
 
-from collections import Counter
 from dataclasses import dataclass
 from itertools import product
 

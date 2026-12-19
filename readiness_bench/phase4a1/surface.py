@@ -30,7 +30,7 @@ def cues(text: str, decoder=decode, additional=None):
                               **(additional(f) if additional else {}))
 
 
-def screen(panel, *, decoder=decode, additional=None):
+def screen(panel, *, decoder=decode, additional=None, size=96):
     grouped = defaultdict(list)
     for p, k in panel:
         if (k["view"], k["task"], k["variant"], k["guidance"]) != ("L0", "action", "base", "goal"):
@@ -42,11 +42,11 @@ def screen(panel, *, decoder=decode, additional=None):
     for state in STATES:
         data = grouped[state]
         require(Counter((order, y) for order, _, y in data) ==
-                {(order, y): 8 for order in ORDERS for y in (True, False)}, "unbalanced cue fold")
+                {(order, y): size//12 for order in ORDERS for y in (True, False)}, "unbalanced cue fold")
         fields = sorted(data[0][1])
         scores = []
-        for size in (1, 2):
-            for subset in combinations(fields, size):
+        for width in (1, 2):
+            for subset in combinations(fields, width):
                 # Signed counts from the other five orders. Majority response,
                 # with half credit at ties or on an unseen feature combination.
                 all_rows, by_fold = Counter(), Counter()
@@ -61,7 +61,7 @@ def screen(panel, *, decoder=decode, additional=None):
                 scores.append((hits, subset))
         peak = max(n for n, _ in scores)
         results[state] = dict(target="line A" if state in STATES[:4] else "defer",
-                              rules_screened=len(scores), peak_equivalent_hits_of_96=peak,
+                              rules_screened=len(scores), **{f"peak_equivalent_hits_of_{size}": peak},
                               peak_cues=[names for n, names in scores if n == peak])
     return dict(purpose="post hoc, selected maxima on exposed synthetic cases",
                 folds="leave one of six option orders out", states=results)
