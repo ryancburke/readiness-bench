@@ -12,6 +12,23 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 4A.1c · Revised benchmark for review
+
+The [six corrections](docs/phase4a1c-results.md) retain all 80,136 texts from
+4A.1b. They vary later meter destinations, separate live and expired labels,
+test inherited expiry and combine assignment changes with different sources
+of authority. Numerical controls include exact reversals hidden by rounding.
+
+A procedure that solved the entire preceding panel now makes 20,944 action
+errors on the expanded schedule. This is a deterministic check on the same
+96 synthetic factories. It says nothing about actual model performance.
+The [stopping rule](docs/phase4a1c-stop.md) closes this round for review.
+Independent human feedback and Phase 4A.2 remain pending.
+
+[Rebuild the panel and inspect 24 pairs](docs/phase4a1c-replay.md) ·
+[Pair checks](docs/phase4a1c-evidence/guards.json) ·
+[Decision record](docs/phase4a1c-evidence/stop.json)
+
 ## Phase 4A.1b · Meter histories and policy checks
 
 **Stopped for review.** A procedure that ignored later meter IDs and local rule
