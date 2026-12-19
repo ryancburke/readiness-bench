@@ -12,6 +12,32 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 4A.4 · Review before Phase 4B
+
+**Offline checks complete. Inference remains on hold.** The
+[24-pair review](docs/phase4a4-review.md) tests whether the right decision
+depends on the actual plant rule, applicable metric, contract paths and
+installed equipment. The two tasks reuse 48 factories and 48 portfolios.
+All 28,872 references reproduce. No new model or reader data were collected.
+
+The [analysis plan](docs/phase4a4-analysis.md) separates the guidance question,
+the value of preparation and the proposed model substitution. The three
+risk views now have identical common controls. Even a perfect simulation
+leaves the proposed joint reliability decision inconclusive.
+
+Use the [replay guide](docs/phase4a4-replay.md) and a fresh output directory.
+The local coordinator page is `private/inspect.html` inside that directory.
+
+```sh
+python3 -B -m readiness_bench.phase4a4 create runs/local-review-4a4
+python3 -B -m readiness_bench.phase4a4 verify runs/local-review-4a4
+python3 -B tests/phase4a4_independent.py runs/local-review-4a4
+```
+
+[Stopping rule](docs/phase4a4-stop.md) ·
+[Decision record](docs/phase4a4-evidence/decision.json) ·
+[Structural checks](docs/phase4a4-evidence/design.json)
+
 ## Phase 4A.3 · Investment decisions and governance
 
 **[Critical review of all 24 pairs](docs/phase4a3-review.md).** Keep this
