@@ -1,0 +1,32 @@
+{
+  "all_jointly_correct_per_method": 70560,
+  "exact_by_task": {
+    "alternate": {
+      "action": 52416,
+      "authority": 16800,
+      "metric": 5460,
+      "threshold": 5460
+    },
+    "combined": {
+      "action": 52416,
+      "authority": 16800,
+      "metric": 5460,
+      "threshold": 5460
+    },
+    "inactive": {
+      "action": 52416,
+      "authority": 16800,
+      "metric": 5460,
+      "threshold": 5460
+    },
+    "open_ended": {
+      "action": 52416,
+      "authority": 16800,
+      "metric": 5460,
+      "threshold": 5460
+    }
+  },
+  "inherited_links": 70560,
+  "inherited_texts_and_keys": 80136,
+  "model_calls": 0
+}

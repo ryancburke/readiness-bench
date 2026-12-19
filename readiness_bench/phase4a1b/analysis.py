@@ -37,7 +37,8 @@ def screen(panel):
             for b in BLOCKS}
 
 
-def score(panel, links, data: bytes):
+def score(panel, links, data: bytes, *, structural=EXTRA):
+    included = frozenset(structural) | {"transfer"}
     keys = {k["id"]: k for _, k in panel}
     responses = parse(data, keys)
     rows, results = defaultdict(list), {}
@@ -52,7 +53,7 @@ def score(panel, links, data: bytes):
         base["eight_state_baseline_only"] = base.pop("factory_checks")
         joint = defaultdict(set)
         for c in comparisons:
-            if c["task"] == "action" and c["kind"] in (*EXTRA, "transfer"):
+            if c["task"] == "action" and c["kind"] in included:
                 joint[c["site"], c["view"], c["guidance"]].update((c["first"], c["second"]))
         checks = defaultdict(Counter)
         for (_, view, guidance), ids in joint.items():
