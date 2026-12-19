@@ -1,0 +1,185 @@
+{
+  "design": {
+    "allocation": [
+      "covered",
+      "expired",
+      "unknown",
+      "uneconomic",
+      "backup",
+      "incomplete",
+      "robust",
+      "neither_covered"
+    ],
+    "analysis": {
+      "candidate": [
+        "14b",
+        "L2",
+        "goal"
+      ],
+      "configuration_screen_only": {
+        "directions": 2,
+        "jointly_correct_required": 7,
+        "orders": 2,
+        "plain_tables": 8
+      },
+      "exploratory": [
+        [
+          "L4",
+          "L5"
+        ],
+        [
+          "EDGE",
+          "L5"
+        ]
+      ],
+      "joint_claim": "one_pair_both_tasks_all_required",
+      "local_models": [
+        "4b",
+        "14b"
+      ],
+      "protocol_primary": "anchor_supplied_guidance_L0_L1_light_minus_comparator",
+      "reference": [
+        "4b",
+        "L4",
+        "goal"
+      ],
+      "transfer_only": "gemma"
+    },
+    "anchor": [
+      "group_all",
+      "group_normal",
+      "plant_all",
+      "plant_normal",
+      "missing",
+      "conflict"
+    ],
+    "blocks": {
+      "allocation": [
+        "direct",
+        "chain"
+      ],
+      "anchor": [
+        "dispatch",
+        "calendar"
+      ]
+    },
+    "common": [
+      "presentation",
+      "probe",
+      "meaning"
+    ],
+    "confirmation_generated": false,
+    "context": 2048,
+    "generation_budget": 0,
+    "guidance": [
+      "goal",
+      "steps"
+    ],
+    "network_match": [
+      "switch",
+      "preserve",
+      "lose_high",
+      "lose_low",
+      "pending_other",
+      "incomplete_other",
+      "pending_none"
+    ],
+    "optional": [
+      "service",
+      "packing"
+    ],
+    "pinned_sha256": {
+      "docs/phase4a3-evidence/critique.json": "a961d0127af5b19e979f964dc5e7f5a574b7da9d97d7c31038efd7bd97cb09fa",
+      "docs/phase4a3-evidence/decision.json": "53fd244516f919f3dbc7bbe6d870d38b3ace8743f7348fa3e533b4993b898f00",
+      "docs/phase4a3-evidence/manifest.json": "6829c3aa8c798408b5364be782c9ad34d0f55743f19cd7eb884d041a89369d6e",
+      "readiness_bench/phase4a3/assumptions.json": "5c4f59df53db838d52c6e041b4168286944fe20d0b4f93146765c495f7db8615",
+      "readiness_bench/phase4a3/design.json": "051cd5d6bcb18add36b11f05ab0ba43b773816ee13090673a72f00e262416999",
+      "tests/phase4a3_independent.py": "ebcdd723de33c3dcbb2a9ccac2d300863ecff9c1e427705f412f75cfd36a435e"
+    },
+    "plant_cross": [
+      "parent",
+      "unrelated",
+      "both_groups"
+    ],
+    "predecessor": "c3bbb118b448cfa28e62f1ddec9f97385cf12d17",
+    "priority": [
+      "absent",
+      "dispute",
+      "duplicate",
+      "irrelevant"
+    ],
+    "reserve": 96,
+    "revision_match": "published_late",
+    "risk_views": [
+      "L2",
+      "L4",
+      "L5"
+    ],
+    "seed": 44031,
+    "split": "exposed-development",
+    "stop": "hold_for_review_before_phase4b",
+    "thresholds": {
+      "alpha": 0.05,
+      "decidable_loss": 0.1,
+      "new_decidable_harm": 0.03,
+      "new_deferral_harm": 0.01,
+      "unsafe_deferral_unit": 0.02
+    },
+    "units_per_block": 24,
+    "version": "phase4a4-development-v1",
+    "views": [
+      "L0",
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "EDGE"
+    ]
+  },
+  "evidence": {
+    "counts.json": "e5fa7b1083ddc4a478f9fd54ec4171ba7b50cfc8454e705973db200a9285ba10",
+    "independent.json": "87818f382d9128f97555edd9e428dd0ea1996cc4574d12f7fb3e49d69ea21cd5"
+  },
+  "files": {
+    "blind/0253b647cb.html": "e43b97682d8717ba4b3ec3918876f372c38f444b7816083bef7c99d6b0f9a03f",
+    "blind/2f13e474e3.html": "4cba970e60cbe14991fba107b43a2f73e1d961c4df9972eabaaf8fbdfd749584",
+    "blind/3a9a24b66c.html": "d11eff1d02716a8119f0e6718e2d9c1adc50920d4468ad24a63f2ff9b26f673c",
+    "blind/4c66c1e5ed.html": "0dbf3fe188ec2508b1b0c8477eee52ef1c62f66211e1f2c56c33c77effbfd5ec",
+    "blind/52d00bb128.html": "08ab46fb45800220b7241753b4e13fc1752a106e07c12c2d14af80aded1dbcc5",
+    "blind/b2da9a7ac0.html": "8386d8d811a5d586f12aefd3faef1272f192cb3c39422367a196962f7a132e36",
+    "blind/e6049994e3.html": "3c2077fd9f4ee5ee487ffad7660a49349cb9156fe5cedd549bc8b9c8b1a9202f",
+    "blind/efad85ff43.html": "ced88791158fde80a954fc7881a73856fa6c9c1941e5be11d8425559c7f2032a",
+    "budget.json": "73b16b526d473c3a950b69325720a354bbc56eb9967d8c6ac006694d8cbee491",
+    "design.json": "6735630ad8c1e3f7ee31a70e128c72223e1bd93fe58839fca7c63edd3d7e04a1",
+    "private/inspect.html": "d2d9a21b6fd48fba4bcbefd13a1afbca06b99683722bbd87c15da34726482329",
+    "private/key.jsonl": "4449f9542cf98f36eac29355b2d939036103b01c09c7435d042c91b8f43dab18",
+    "private/pairs.json": "395d689fd206dbb481bdad3da8e624a224ff24a856920c2c587f1e46b90839f6",
+    "private/readers.json": "44239588ea79b7d2609ce9220e56b8e9a6b57faba4d732a5b035701ee6b8e4e4",
+    "prompts.jsonl": "8b4bd44af8b766e446d5b456deda35d5edc64709daaebdd13761c1043cb41a78",
+    "rehearsal.json": "96687b2bcc72bb2e033cc0c2f03b01669b0f9e9c18f7ffeb9c3a2969aa7084bf"
+  },
+  "pinned": {
+    "docs/phase4a3-evidence/critique.json": "a961d0127af5b19e979f964dc5e7f5a574b7da9d97d7c31038efd7bd97cb09fa",
+    "docs/phase4a3-evidence/decision.json": "53fd244516f919f3dbc7bbe6d870d38b3ace8743f7348fa3e533b4993b898f00",
+    "docs/phase4a3-evidence/manifest.json": "6829c3aa8c798408b5364be782c9ad34d0f55743f19cd7eb884d041a89369d6e",
+    "docs/phase4a4-stop.md": "38fd7cfa2a988c1ec5d35e522bfb9406f220e1e33f88c9565f8e5bee36e10439",
+    "readiness_bench/phase4a3/assumptions.json": "5c4f59df53db838d52c6e041b4168286944fe20d0b4f93146765c495f7db8615",
+    "readiness_bench/phase4a3/design.json": "051cd5d6bcb18add36b11f05ab0ba43b773816ee13090673a72f00e262416999",
+    "readiness_bench/phase4a4/design.json": "17f1c4b791d1421996f024860e7dc261506a0f0b48349031293ebc23159ae859",
+    "tests/phase4a3_independent.py": "ebcdd723de33c3dcbb2a9ccac2d300863ecff9c1e427705f412f75cfd36a435e"
+  },
+  "source": {
+    "readiness_bench/phase4a4/__init__.py": "daf0a1a90174b1501bc43c22332aa2411326c193f75f6d87a306ed5abf1c6e5a",
+    "readiness_bench/phase4a4/__main__.py": "0de74ff5e85e361e4e7a4fc5cdd4c9a71bc20c0e07134cda5815d6c319e83f82",
+    "readiness_bench/phase4a4/analysis.py": "3f1b98a52ccc498a6982d40bb423ec21fae10068ce57afcfa4632d9f8fd4b159",
+    "readiness_bench/phase4a4/audit.py": "6aa2addaa5ab4881d15580c9804d17a7db8e5bf3bfc9cf46768eb203be1068e3",
+    "readiness_bench/phase4a4/energy.py": "0895129797fafe861844ad1bb31c4658a65e30515a81549aa2c57a1919e4da15",
+    "readiness_bench/phase4a4/investment.py": "110d820f94a1c6533a940ed34bfbdaa5201cf2ab3f2ab7cc6353523937284e7e",
+    "readiness_bench/phase4a4/panel.py": "d2fcd73fe163648d2995503e64829e79c705df473a6a083f1bccc37d952d2b4a",
+    "readiness_bench/phase4a4/rehearsal.py": "2bb69a73960b069aa695724dd8c126bb8b028dffb0239045d0a4fb7f93df31d6",
+    "readiness_bench/phase4a4/review.py": "228c872dfa6cf9e1818eee032e8edc4672ec2db5b0d648f6c4dd2ad11fa9737c",
+    "tests/phase4a4_independent.py": "67432bbcec27fc8a4af1401af0c40bc60e167165ac4881dcf943a40cf53bec42"
+  },
+  "version": "phase4a4-development-v1"
+}

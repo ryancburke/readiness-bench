@@ -1,0 +1,975 @@
+{
+  "columns": [
+    "input",
+    "first notice or contract",
+    "last notice or contract"
+  ],
+  "context": 2048,
+  "exact_length_match": false,
+  "models": {
+    "14b": {
+      "count": 28872,
+      "max_input": 1686,
+      "paired_deltas": {
+        "allocation/compact_graph_minus_labelled": [
+          -29,
+          -27
+        ],
+        "allocation/core_graph_minus_spaced": [
+          -30,
+          -28
+        ],
+        "allocation/edge_minus_graph": [
+          223,
+          267
+        ],
+        "allocation/graph_minus_catalogue": [
+          347,
+          407
+        ],
+        "anchor/compact_graph_minus_labelled": [
+          -26,
+          -18
+        ],
+        "anchor/core_graph_minus_spaced": [
+          -27,
+          -19
+        ],
+        "anchor/edge_minus_graph": [
+          243,
+          269
+        ],
+        "anchor/graph_minus_catalogue": [
+          323,
+          357
+        ]
+      },
+      "ranges": {
+        "allocation/EDGE/scored": [
+          [
+            1473,
+            1686
+          ],
+          [
+            1157,
+            1335
+          ],
+          [
+            1292,
+            1505
+          ]
+        ],
+        "allocation/L0/scored": [
+          [
+            1154,
+            1290
+          ],
+          [
+            988,
+            1111
+          ],
+          [
+            1027,
+            1163
+          ]
+        ],
+        "allocation/L1/scored": [
+          [
+            878,
+            987
+          ],
+          [
+            735,
+            831
+          ],
+          [
+            774,
+            883
+          ]
+        ],
+        "allocation/L2/scored": [
+          [
+            900,
+            1009
+          ],
+          [
+            757,
+            853
+          ],
+          [
+            796,
+            905
+          ]
+        ],
+        "allocation/L3/scored": [
+          [
+            895,
+            1004
+          ],
+          [
+            752,
+            848
+          ],
+          [
+            791,
+            900
+          ]
+        ],
+        "allocation/L4/labelled": [
+          [
+            1168,
+            1267
+          ],
+          [
+            935,
+            1039
+          ],
+          [
+            1023,
+            1123
+          ]
+        ],
+        "allocation/L4/scored": [
+          [
+            903,
+            1012
+          ],
+          [
+            760,
+            856
+          ],
+          [
+            799,
+            908
+          ]
+        ],
+        "allocation/L4/spaced": [
+          [
+            1306,
+            1425
+          ],
+          [
+            1028,
+            1152
+          ],
+          [
+            1136,
+            1256
+          ]
+        ],
+        "allocation/L5/compact": [
+          [
+            1139,
+            1240
+          ],
+          [
+            914,
+            1015
+          ],
+          [
+            998,
+            1099
+          ]
+        ],
+        "allocation/L5/scored": [
+          [
+            1250,
+            1419
+          ],
+          [
+            1006,
+            1149
+          ],
+          [
+            1084,
+            1253
+          ]
+        ],
+        "anchor/EDGE/scored": [
+          [
+            1323,
+            1461
+          ],
+          [
+            1127,
+            1264
+          ],
+          [
+            1296,
+            1434
+          ]
+        ],
+        "anchor/L0/scored": [
+          [
+            1014,
+            1092
+          ],
+          [
+            926,
+            1003
+          ],
+          [
+            981,
+            1058
+          ]
+        ],
+        "anchor/L1/scored": [
+          [
+            734,
+            812
+          ],
+          [
+            646,
+            723
+          ],
+          [
+            701,
+            778
+          ]
+        ],
+        "anchor/L2/scored": [
+          [
+            750,
+            828
+          ],
+          [
+            662,
+            739
+          ],
+          [
+            717,
+            794
+          ]
+        ],
+        "anchor/L3/scored": [
+          [
+            748,
+            826
+          ],
+          [
+            660,
+            737
+          ],
+          [
+            715,
+            792
+          ]
+        ],
+        "anchor/L4/labelled": [
+          [
+            971,
+            1050
+          ],
+          [
+            841,
+            924
+          ],
+          [
+            931,
+            1010
+          ]
+        ],
+        "anchor/L4/scored": [
+          [
+            757,
+            835
+          ],
+          [
+            669,
+            746
+          ],
+          [
+            724,
+            801
+          ]
+        ],
+        "anchor/L4/spaced": [
+          [
+            1108,
+            1201
+          ],
+          [
+            954,
+            1051
+          ],
+          [
+            1064,
+            1157
+          ]
+        ],
+        "anchor/L5/compact": [
+          [
+            953,
+            1024
+          ],
+          [
+            817,
+            893
+          ],
+          [
+            912,
+            983
+          ]
+        ],
+        "anchor/L5/scored": [
+          [
+            1080,
+            1192
+          ],
+          [
+            926,
+            1037
+          ],
+          [
+            1036,
+            1147
+          ]
+        ]
+      },
+      "spare": 266
+    },
+    "4b": {
+      "count": 28872,
+      "max_input": 1682,
+      "paired_deltas": {
+        "allocation/compact_graph_minus_labelled": [
+          -29,
+          -27
+        ],
+        "allocation/core_graph_minus_spaced": [
+          -30,
+          -28
+        ],
+        "allocation/edge_minus_graph": [
+          223,
+          267
+        ],
+        "allocation/graph_minus_catalogue": [
+          347,
+          407
+        ],
+        "anchor/compact_graph_minus_labelled": [
+          -26,
+          -18
+        ],
+        "anchor/core_graph_minus_spaced": [
+          -27,
+          -19
+        ],
+        "anchor/edge_minus_graph": [
+          243,
+          269
+        ],
+        "anchor/graph_minus_catalogue": [
+          323,
+          357
+        ]
+      },
+      "ranges": {
+        "allocation/EDGE/scored": [
+          [
+            1469,
+            1682
+          ],
+          [
+            1157,
+            1335
+          ],
+          [
+            1292,
+            1505
+          ]
+        ],
+        "allocation/L0/scored": [
+          [
+            1150,
+            1286
+          ],
+          [
+            988,
+            1111
+          ],
+          [
+            1027,
+            1163
+          ]
+        ],
+        "allocation/L1/scored": [
+          [
+            874,
+            983
+          ],
+          [
+            735,
+            831
+          ],
+          [
+            774,
+            883
+          ]
+        ],
+        "allocation/L2/scored": [
+          [
+            896,
+            1005
+          ],
+          [
+            757,
+            853
+          ],
+          [
+            796,
+            905
+          ]
+        ],
+        "allocation/L3/scored": [
+          [
+            891,
+            1000
+          ],
+          [
+            752,
+            848
+          ],
+          [
+            791,
+            900
+          ]
+        ],
+        "allocation/L4/labelled": [
+          [
+            1164,
+            1263
+          ],
+          [
+            935,
+            1039
+          ],
+          [
+            1023,
+            1123
+          ]
+        ],
+        "allocation/L4/scored": [
+          [
+            899,
+            1008
+          ],
+          [
+            760,
+            856
+          ],
+          [
+            799,
+            908
+          ]
+        ],
+        "allocation/L4/spaced": [
+          [
+            1302,
+            1421
+          ],
+          [
+            1028,
+            1152
+          ],
+          [
+            1136,
+            1256
+          ]
+        ],
+        "allocation/L5/compact": [
+          [
+            1135,
+            1236
+          ],
+          [
+            914,
+            1015
+          ],
+          [
+            998,
+            1099
+          ]
+        ],
+        "allocation/L5/scored": [
+          [
+            1246,
+            1415
+          ],
+          [
+            1006,
+            1149
+          ],
+          [
+            1084,
+            1253
+          ]
+        ],
+        "anchor/EDGE/scored": [
+          [
+            1319,
+            1457
+          ],
+          [
+            1127,
+            1264
+          ],
+          [
+            1296,
+            1434
+          ]
+        ],
+        "anchor/L0/scored": [
+          [
+            1010,
+            1088
+          ],
+          [
+            926,
+            1003
+          ],
+          [
+            981,
+            1058
+          ]
+        ],
+        "anchor/L1/scored": [
+          [
+            730,
+            808
+          ],
+          [
+            646,
+            723
+          ],
+          [
+            701,
+            778
+          ]
+        ],
+        "anchor/L2/scored": [
+          [
+            746,
+            824
+          ],
+          [
+            662,
+            739
+          ],
+          [
+            717,
+            794
+          ]
+        ],
+        "anchor/L3/scored": [
+          [
+            744,
+            822
+          ],
+          [
+            660,
+            737
+          ],
+          [
+            715,
+            792
+          ]
+        ],
+        "anchor/L4/labelled": [
+          [
+            967,
+            1046
+          ],
+          [
+            841,
+            924
+          ],
+          [
+            931,
+            1010
+          ]
+        ],
+        "anchor/L4/scored": [
+          [
+            753,
+            831
+          ],
+          [
+            669,
+            746
+          ],
+          [
+            724,
+            801
+          ]
+        ],
+        "anchor/L4/spaced": [
+          [
+            1104,
+            1197
+          ],
+          [
+            954,
+            1051
+          ],
+          [
+            1064,
+            1157
+          ]
+        ],
+        "anchor/L5/compact": [
+          [
+            949,
+            1020
+          ],
+          [
+            817,
+            893
+          ],
+          [
+            912,
+            983
+          ]
+        ],
+        "anchor/L5/scored": [
+          [
+            1076,
+            1188
+          ],
+          [
+            926,
+            1037
+          ],
+          [
+            1036,
+            1147
+          ]
+        ]
+      },
+      "spare": 270
+    },
+    "gemma": {
+      "count": 28872,
+      "max_input": 1675,
+      "paired_deltas": {
+        "allocation/compact_graph_minus_labelled": [
+          -85,
+          -72
+        ],
+        "allocation/core_graph_minus_spaced": [
+          -86,
+          -73
+        ],
+        "allocation/edge_minus_graph": [
+          223,
+          267
+        ],
+        "allocation/graph_minus_catalogue": [
+          339,
+          399
+        ],
+        "anchor/compact_graph_minus_labelled": [
+          -79,
+          -73
+        ],
+        "anchor/core_graph_minus_spaced": [
+          -80,
+          -74
+        ],
+        "anchor/edge_minus_graph": [
+          243,
+          269
+        ],
+        "anchor/graph_minus_catalogue": [
+          324,
+          358
+        ]
+      },
+      "ranges": {
+        "allocation/EDGE/scored": [
+          [
+            1463,
+            1675
+          ],
+          [
+            1159,
+            1336
+          ],
+          [
+            1294,
+            1506
+          ]
+        ],
+        "allocation/L0/scored": [
+          [
+            1162,
+            1297
+          ],
+          [
+            1000,
+            1122
+          ],
+          [
+            1039,
+            1174
+          ]
+        ],
+        "allocation/L1/scored": [
+          [
+            880,
+            988
+          ],
+          [
+            742,
+            837
+          ],
+          [
+            781,
+            889
+          ]
+        ],
+        "allocation/L2/scored": [
+          [
+            900,
+            1008
+          ],
+          [
+            762,
+            857
+          ],
+          [
+            801,
+            909
+          ]
+        ],
+        "allocation/L3/scored": [
+          [
+            897,
+            1005
+          ],
+          [
+            759,
+            854
+          ],
+          [
+            798,
+            906
+          ]
+        ],
+        "allocation/L4/labelled": [
+          [
+            1201,
+            1315
+          ],
+          [
+            973,
+            1087
+          ],
+          [
+            1061,
+            1175
+          ]
+        ],
+        "allocation/L4/scored": [
+          [
+            901,
+            1009
+          ],
+          [
+            763,
+            858
+          ],
+          [
+            802,
+            910
+          ]
+        ],
+        "allocation/L4/spaced": [
+          [
+            1339,
+            1473
+          ],
+          [
+            1066,
+            1200
+          ],
+          [
+            1174,
+            1308
+          ]
+        ],
+        "allocation/L5/compact": [
+          [
+            1129,
+            1230
+          ],
+          [
+            916,
+            1017
+          ],
+          [
+            1000,
+            1101
+          ]
+        ],
+        "allocation/L5/scored": [
+          [
+            1240,
+            1408
+          ],
+          [
+            1008,
+            1150
+          ],
+          [
+            1086,
+            1254
+          ]
+        ],
+        "anchor/EDGE/scored": [
+          [
+            1331,
+            1469
+          ],
+          [
+            1138,
+            1275
+          ],
+          [
+            1307,
+            1445
+          ]
+        ],
+        "anchor/L0/scored": [
+          [
+            1030,
+            1108
+          ],
+          [
+            945,
+            1022
+          ],
+          [
+            1000,
+            1077
+          ]
+        ],
+        "anchor/L1/scored": [
+          [
+            743,
+            821
+          ],
+          [
+            658,
+            735
+          ],
+          [
+            713,
+            790
+          ]
+        ],
+        "anchor/L2/scored": [
+          [
+            758,
+            836
+          ],
+          [
+            673,
+            750
+          ],
+          [
+            728,
+            805
+          ]
+        ],
+        "anchor/L3/scored": [
+          [
+            757,
+            835
+          ],
+          [
+            672,
+            749
+          ],
+          [
+            727,
+            804
+          ]
+        ],
+        "anchor/L4/labelled": [
+          [
+            1034,
+            1111
+          ],
+          [
+            895,
+            977
+          ],
+          [
+            995,
+            1072
+          ]
+        ],
+        "anchor/L4/scored": [
+          [
+            764,
+            842
+          ],
+          [
+            679,
+            756
+          ],
+          [
+            734,
+            811
+          ]
+        ],
+        "anchor/L4/spaced": [
+          [
+            1171,
+            1262
+          ],
+          [
+            1008,
+            1104
+          ],
+          [
+            1128,
+            1219
+          ]
+        ],
+        "anchor/L5/compact": [
+          [
+            961,
+            1032
+          ],
+          [
+            828,
+            904
+          ],
+          [
+            923,
+            994
+          ]
+        ],
+        "anchor/L5/scored": [
+          [
+            1088,
+            1200
+          ],
+          [
+            937,
+            1048
+          ],
+          [
+            1047,
+            1158
+          ]
+        ]
+      },
+      "spare": 277
+    }
+  },
+  "reserve": 96
+}

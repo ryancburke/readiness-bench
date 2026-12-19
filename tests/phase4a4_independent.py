@@ -26,12 +26,13 @@ def check(folder: Path) -> dict:
         solver = energy if task == "anchor" else portfolio
         predicted[ident] = (task, *solver(records, question))
     counts = Counter()
-    for k in map(json.loads, (folder/"private/key.jsonl").read_bytes().splitlines()):
+    keys = (folder/"private/key.jsonl").read_bytes()
+    for k in map(json.loads, keys.splitlines()):
         result = predicted.pop(k["id"])
         assert result == (k["task"], k["expected"], k["worlds"], k.get("authority")), k["id"]
         counts[result[0]] += 1
     assert not predicted and sum(counts.values()) == 28_872
-    return dict(checked=sum(counts.values()), tasks=counts, model_calls=0,
+    return dict(checked=sum(counts.values()), tasks=counts, model_calls=0, keys_sha256=hashlib.sha256(keys).hexdigest(),
                 public_sha256=hashlib.sha256(public).hexdigest())
 
 

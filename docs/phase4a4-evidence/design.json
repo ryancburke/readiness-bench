@@ -1,0 +1,204 @@
+{
+  "authority": {
+    "calendar": {
+      "borrow_action_errors": 48,
+      "borrow_authority_errors": 96,
+      "core_borrow_errors": 12,
+      "crossed_factories": 24,
+      "duplicate_vote_errors": 12,
+      "expiry_errors": 24,
+      "gross": 12,
+      "majority": 8,
+      "majority_core_errors": 5,
+      "majority_paired_errors": 11,
+      "membership_flip": 12,
+      "membership_stable": 12,
+      "minority": 8,
+      "minority_core_errors": 5,
+      "minority_paired_errors": 11,
+      "net": 12,
+      "parent_action_errors": 48,
+      "parent_authority_errors": 96,
+      "plant_flip": 48,
+      "plant_stable": 48,
+      "records_3": 8,
+      "records_4": 8,
+      "records_5": 8,
+      "repair_flip": 18,
+      "repair_stable": 6,
+      "revision_flip": 11,
+      "revision_stable": 37,
+      "tied": 8,
+      "vote_errors": 48
+    },
+    "dispatch": {
+      "borrow_action_errors": 48,
+      "borrow_authority_errors": 96,
+      "core_borrow_errors": 12,
+      "crossed_factories": 24,
+      "duplicate_vote_errors": 12,
+      "expiry_errors": 24,
+      "gross": 12,
+      "majority": 8,
+      "majority_core_errors": 8,
+      "majority_paired_errors": 15,
+      "membership_flip": 12,
+      "membership_stable": 12,
+      "minority": 8,
+      "minority_core_errors": 6,
+      "minority_paired_errors": 15,
+      "net": 12,
+      "parent_action_errors": 48,
+      "parent_authority_errors": 96,
+      "plant_flip": 48,
+      "plant_stable": 48,
+      "records_3": 8,
+      "records_4": 8,
+      "records_5": 8,
+      "repair_flip": 19,
+      "repair_stable": 5,
+      "revision_flip": 15,
+      "revision_stable": 33,
+      "tied": 8,
+      "vote_errors": 48
+    }
+  },
+  "balance": {
+    "calendar": {
+      "correct_slots": {
+        "1": 48,
+        "2": 48,
+        "3": 48
+      },
+      "per_view_and_guidance": {
+        "A": 60,
+        "B": 60,
+        "INSUFFICIENT": 24
+      },
+      "units": 24
+    },
+    "chain": {
+      "correct_slots": {
+        "1": 48,
+        "2": 48,
+        "3": 48,
+        "4": 48
+      },
+      "per_view_and_guidance": {
+        "A": 48,
+        "B": 48,
+        "NONE": 48,
+        "REVIEW": 48
+      },
+      "units": 24
+    },
+    "direct": {
+      "correct_slots": {
+        "1": 48,
+        "2": 48,
+        "3": 48,
+        "4": 48
+      },
+      "per_view_and_guidance": {
+        "A": 48,
+        "B": 48,
+        "NONE": 48,
+        "REVIEW": 48
+      },
+      "units": 24
+    },
+    "dispatch": {
+      "correct_slots": {
+        "1": 48,
+        "2": 48,
+        "3": 48
+      },
+      "per_view_and_guidance": {
+        "A": 60,
+        "B": 60,
+        "INSUFFICIENT": 24
+      },
+      "units": 24
+    }
+  },
+  "common": {
+    "L2": 504,
+    "L4": 504,
+    "L5": 504
+  },
+  "core": 9408,
+  "families": {
+    "allocation": {
+      "matched": 5376,
+      "network": 5856,
+      "packing": 96,
+      "presentation": 1120,
+      "probe": 384,
+      "service": 1536
+    },
+    "anchor": {
+      "matched": 4032,
+      "meaning": 112,
+      "packing": 48,
+      "presentation": 784,
+      "priority": 5184,
+      "probe": 264,
+      "repair": 432,
+      "revision": 2496,
+      "service": 1152
+    }
+  },
+  "investment": {
+    "chain": {
+      "count_core_errors": 24,
+      "count_gap_core_errors": 28,
+      "count_gap_mechanism_errors": 88,
+      "count_mechanism_errors": 96,
+      "distinct_margins": 21,
+      "double_count_errors": 24,
+      "ignore_bridge_errors": 24,
+      "ignore_coverage_errors": 96,
+      "incomplete_other_pairs": 24,
+      "lose_high_pairs": 24,
+      "lose_low_pairs": 24,
+      "max_gbp": 3537,
+      "min_gbp": 1,
+      "one_field_pairs": 192,
+      "pending_other_pairs": 24,
+      "preserve_pairs": 24,
+      "switch_pairs": 24
+    },
+    "direct": {
+      "count_core_errors": 24,
+      "count_gap_core_errors": 28,
+      "count_gap_mechanism_errors": 88,
+      "count_mechanism_errors": 96,
+      "distinct_margins": 21,
+      "double_count_errors": 24,
+      "ignore_bridge_errors": 0,
+      "ignore_coverage_errors": 96,
+      "incomplete_other_pairs": 24,
+      "lose_high_pairs": 24,
+      "lose_low_pairs": 24,
+      "max_gbp": 3793,
+      "min_gbp": 1,
+      "one_field_pairs": 192,
+      "pending_other_pairs": 24,
+      "preserve_pairs": 24,
+      "switch_pairs": 24
+    }
+  },
+  "mechanism": 10080,
+  "optional": {
+    "L2": {},
+    "L4": {
+      "packing": 96,
+      "service": 1344
+    },
+    "L5": {
+      "packing": 48,
+      "service": 1344
+    }
+  },
+  "total": 28872
+}

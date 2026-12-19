@@ -1,0 +1,10 @@
+{
+  "checked": 28872,
+  "keys_sha256": "4449f9542cf98f36eac29355b2d939036103b01c09c7435d042c91b8f43dab18",
+  "model_calls": 0,
+  "public_sha256": "8b4bd44af8b766e446d5b456deda35d5edc64709daaebdd13761c1043cb41a78",
+  "tasks": {
+    "allocation": 14368,
+    "anchor": 14504
+  }
+}
