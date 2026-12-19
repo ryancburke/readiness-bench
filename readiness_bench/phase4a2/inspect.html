@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Readiness Bench · Phase 4A.2 design review</title>
+<style>
+*{box-sizing:border-box}body{max-width:1710px;margin:0 auto 4rem;padding:clamp(14px,3vw,48px);background:#f4f6f5;color:#183346;font:16px/1.5 system-ui,sans-serif}
+header,nav,.controls{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px}
+header{border-top:5px solid #006554;padding-top:1rem}small,label{font-size:.84rem;font-weight:650}small{color:#006554;letter-spacing:.04em}
+header small:last-child{background:#ffead6;color:#81390b;padding:.35rem .7rem;border-radius:.375rem}
+h1{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;line-height:1.13;margin:1.1rem 0 .4rem}
+p{margin:.5rem 0 1.15rem;max-width:90ch}nav,.controls{justify-content:flex-start}
+select,button{display:block;color:inherit;max-width:100%;margin-top:.25rem;font:500 .96rem system-ui,sans-serif;background:white;border:1px solid #90a7a5;border-radius:.4rem;padding:.54rem .7rem;cursor:pointer}
+label{max-width:100%}button{color:white;background:#096453;border-color:#096453}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.15rem}
+article,details{border:1px solid #cbd9d5;border-radius:10px;background:white;min-width:0}
+article{border-top:4px solid #08786d;padding:1.1rem}article+article{border-top-color:#41669b}
+details{margin:.8rem 0;padding:.8rem;background:#f3f6f3;overflow-wrap:anywhere}
+summary{font-weight:650;cursor:pointer}.meta,.explain{margin:.75rem 0;color:#435c67;font-size:.92rem}
+pre{margin:0;border-top:1px solid #dfe7e5;padding-top:1rem;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.58 ui-monospace,Menlo,monospace}
+pre::first-line{font-weight:700}output{display:block;white-space:pre-wrap;font-variant-numeric:tabular-nums;margin-top:.7rem}
+@media(max-width:980px){main{grid-template-columns:minmax(0,1fr)}article{padding:.8rem}}
+</style></head>
+<body>
+<header><small>READINESS BENCH &nbsp; / &nbsp; 4A.2 &nbsp; / &nbsp; DESIGN REVIEW</small>
+<small>Coordinator only · Contains answers</small></header>
+<h1>What changed in the evidence?</h1>
+<p>Choose a comparison. The underlying factory stays fixed. Review the evidence before opening the reference under each panel. No model or human responses appear here.</p>
+<nav><label>Factory<select id="site"></select></label><label>Comparison<select id="test"></select></label><button id="reset">Restore comparison</button></nav>
+<p class="explain" id="guide"></p>
+<main><article></article><article></article></main>
+<p class="explain">Native token counts include the chat wrapper. Each prompt is intended for its own fresh context. Independent readers should receive only their separate blinded form.</p>
+<script type="application/json" id="cases">@DATA@</script>
+<script>
+const data=JSON.parse(document.getElementById("cases").textContent);
+const get=id=>document.getElementById(id);
+const fields=["Authority case","Guidance","View","Variant"];
+const panels=[...document.querySelectorAll("article")];
+const names={group_all:"Inherited ALL",group_normal:"Inherited NORMAL",plant_all:"Plant ALL",plant_normal:"Plant NORMAL",group_conflict:"Parent dispute",missing:"No binding"};
+const presets=[
+ ["Dictionary and governed metric","group_all/goal/L2/core","group_all/goal/L4/core","The candidate comparison. Both sides include the same policy, measurements and dated relationships."],
+ ["Coded and named columns","group_normal/goal/L0/core","group_normal/goal/L1/core","The legend makes L0 recoverable. Check whether the labels carry the same meanings."],
+ ["Guidance","plant_normal/goal/L1/core","plant_normal/steps/L1/core","Only the instruction line changes. Are any facts introduced?"],
+ ["Parent dispute and plant override","group_conflict/goal/L4/core","plant_all/goal/L4/core","Find the one end date that activates the plant rule. Try factory 35, then 5."],
+ ["Dated membership","group_all/goal/L5/core","group_all/goal/L5/membership","The effective parent changes. Compare the membership boundary to the report day."],
+ ["Semantic layer and graph","plant_normal/goal/L4/core","plant_normal/goal/L5/core","Check the links, authority, lineage, expiry and extra token cost."],
+ ["Graph and edge list","plant_all/goal/L5/core","plant_all/goal/EDGE/core","The same assertions are grouped differently."],
+ ["Restore policy evidence","missing/goal/L4/core","group_normal/goal/L4/core","Restoring a rule can change the set of supported actions. Contrast factories 35 and 5."],
+ ["Change a rule definition","group_all/goal/L4/core","group_all/goal/L4/reinterpret","Keep notice records fixed and exchange the definitions of the rule labels."],
+ ["Repair a disputed reading","group_all/goal/L4/pending","group_all/goal/L4/east","Two logs disagree on one reading. Also inspect the west resolution. Factory 7 remains decidable while the repair is pending."],
+ ["Move calculations upstream","group_normal/goal/L4/join","group_normal/goal/L4/totals","A service supplies both candidate totals. The choice of policy remains open to the reader."],
+ ["Compute under each possible policy","group_conflict/goal/L4/ALL","group_conflict/goal/L4/NORMAL","These are diagnostic calculations under stated assumptions. They do not resolve the actual policy."]
+];
+const keys=Object.keys(data).map(k=>k.split("/"));
+const add=(el,v,txt)=>el.add(new Option(txt||v,v));
+for(const n of [...new Set(keys.map(k=>k[0]))].sort((a,b)=>a-b))add(get("site"),n,n+(+n<=24?" · Dispatch":" · Calendar"));
+get("site").value="35";
+presets.forEach(([label],i)=>add(get("test"),String(i),label));
+function setPanel(box,values){
+ let filtered=keys.filter(k=>k[0]===get("site").value);
+ const picks=[];
+ box.querySelectorAll("select").forEach((el,i)=>{
+  const choices=[...new Set(filtered.map(k=>k[i+1]))];
+  el.replaceChildren();
+  for(const s of choices)add(el,s,names[s]||s);
+  el.value=choices.includes(values[i])?values[i]:choices.includes("core")?"core":choices[0];
+  picks.push(el.value);
+  filtered=filtered.filter(k=>k[i+1]===el.value);
+ });
+ const entry=data[[get("site").value,...picks].join("/")];
+ const t=entry.tokens;
+ box.querySelector(".meta").textContent="Tokens · Qwen 4B "+t["4b"]+"  /  14B "+t["14b"]+"  /  Gemma "+t.gemma;
+ box.querySelector("details").open=false;
+ box.querySelector("output").textContent=entry.authority+"   ·   "+JSON.stringify(entry.expected)+"\n"+entry.worlds.map(w=>w.rule+"    A "+w.a_kwh+"/"+w.a_kg+"    B "+w.b_kwh+"/"+w.b_kg+"    Higher "+w.choice).join("\n");
+ box.querySelector("pre").textContent=entry.prompt;
+}
+panels.forEach((box,i)=>{
+ box.innerHTML='<div class="controls"></div><div class="meta"></div><details><summary>Reveal the reference</summary><output></output></details><pre></pre>';
+ fields.forEach(name=>{
+  const label=document.createElement("label");
+  label.textContent=name;
+  const sel=document.createElement("select");
+  label.append(sel);
+  box.querySelector(".controls").append(label);
+  sel.addEventListener("change",()=>{
+   get("guide").textContent="Custom comparison. Check the selected task, policy and wording on both sides.";
+   setPanel(box,[...box.querySelectorAll("select")].map(s=>s.value));
+  });
+ });
+});
+function show(){
+ const [title,left,right,guide]=presets[get("test").value];
+ get("guide").textContent=guide;
+ setPanel(panels[0],left.split("/"));
+ setPanel(panels[1],right.split("/"));
+}
+for(const id of ["site","test"])get(id).addEventListener("change",show);
+get("reset").addEventListener("click",show);
+show();
+</script></body></html>
