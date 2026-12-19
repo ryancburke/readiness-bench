@@ -12,6 +12,24 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 4A.1 · Instrument validity review
+
+The [offline successor](docs/phase4a1-validity.md) keeps the energy-intensity
+question and introduces paired changes to the parent, dates, authority
+and rule meanings. Independent probes check the governing rule, exact
+totals, rounding, thresholds, ties and empty eligible sets. The previously
+perfect combined shortcut now matches 408 of 768 base actions. This is a
+deterministic diagnostic on a new case mix. No inference has been run.
+
+[Rebuild the panel and review materials](docs/phase4a1-replay.md) ·
+[Verified counts](docs/phase4a1-evidence/manifest.json) ·
+[Residual cue screen](docs/phase4a1-evidence/screen.json)
+
+The 32,424 presentations come from 96 synthetic development factories.
+Human clarity review is pending. The coordinator's inspection page
+contains answers. Only the individual blinded worksheets are for readers.
+The original panel and commands remain available below.
+
 ## Phase 4A · Offline readiness instrument for review
 
 The [development instrument](docs/phase4a-instrument.md) compares a coded
