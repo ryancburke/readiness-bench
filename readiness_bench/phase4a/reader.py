@@ -140,7 +140,7 @@ def from_tables(lines, coded, names):
     return Evidence(runs, moves, plant["parent"], notices, number(plant["reportDay"]))
 
 
-def _read(text: str) -> Parsed:
+def _read(text: str, evidence_type: type[Evidence]) -> Parsed:
     lines = text.split("\n")
 
     def consume(part):
@@ -189,14 +189,16 @@ def _read(text: str) -> Parsed:
             triples = decode_edges(lines, flat)
             facts, names = from_graph(triples)
             view = "EDGE" if flat else "L5"
+    if evidence_type is not Evidence:
+        facts = evidence_type(facts.runs, facts.assignments, facts.parent, facts.notices, facts.report)
     facts.validate()
     by_rule = {meaning: label for label, meaning in names.items()}
     return Parsed(facts, view, steps, direction == "lower", order, tuple(by_rule[r] for r in RULES), triples)
 
 
-def read(text: str) -> Parsed:
+def read(text: str, *, evidence_type: type[Evidence] = Evidence) -> Parsed:
     """Fail closed on additions, omissions, malformed cells and unsupported semantics."""
     try:
-        return _read(text)
+        return _read(text, evidence_type)
     except (KeyError, IndexError) as exc:
         raise ValueError("missing or unrecognised visible assertion") from exc

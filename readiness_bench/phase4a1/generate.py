@@ -26,7 +26,7 @@ class Site:
     base: Evidence
     later: tuple[Assignment, ...]
     lines: tuple[str, ...]       # physical allocation in public event order
-    delayed: tuple[str, ...]     # after a one-day delay for the second meter
+    delayed: tuple[str, ...]     # after delaying the second meter's transfer
     near: str
     controls: bool
 
@@ -62,14 +62,14 @@ def flags(name, pair):
     return values
 
 
-def amounts(n, winners, near, pivot, must_change, same_mean, energy_proxy):
+def amounts(n, winners, near, pivot, must_change, same_mean, energy_proxy, *, attempts=200_000):
     """Two production runs and one changeover per line. Move one production run.
-    Indices 0 and 3 are the transition-day events on the two physical lines.
+    Indices 0 and 3 are the candidate events for the transfer contrast.
     """
     rng = stream("draw", n)
     move = 0 if pivot == "A" else 3
     best, candidates = None, 0
-    for _ in range(200_000):
+    for _ in range(attempts):
         raw = rng.randbytes(12)
         kg = [40 + v for v in raw[:6]]
         e = [15 + v for v in raw[6:]]
@@ -200,7 +200,7 @@ def project(site: Site, state: str) -> Evidence:
     for n in f.notices:
         if n.scope == "P1":
             if state == "plant_"+n.rule.lower() or state.startswith("plant_conflict"):
-                n = n._replace(end=21)
+                n = n._replace(end=f.report+1)
         elif state in ("missing", "group_conflict"):
             n = n._replace(scope=owners[ALL])
         rows.append(n)

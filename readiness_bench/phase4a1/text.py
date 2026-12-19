@@ -82,7 +82,7 @@ def prompt(data: Evidence, view: str, display: Display, reverse: bool, task="act
     return "\n".join(lines)
 
 
-def decode(text: str) -> Case:
+def decode(text: str, *, evidence_type: type[Evidence] = Evidence) -> Case:
     """Decode the visible definition order separately from its meaning."""
     lines = text.split("\n")
     task = "action"
@@ -108,9 +108,9 @@ def decode(text: str) -> Case:
         reverse = lines[idx] in BACK
         if reverse:
             lines[idx] = BACK[lines[idx]]
-        parsed = read("\n".join(lines))
+        parsed = read("\n".join(lines), evidence_type=evidence_type)
     else:
-        parsed = read("\n".join(lines))
+        parsed = read("\n".join(lines), evidence_type=evidence_type)
         if v.RULE_HEADER in lines:
             name = lines[lines.index(v.RULE_HEADER)+1].split()[0]
         else:

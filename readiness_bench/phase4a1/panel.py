@@ -9,7 +9,7 @@ from ..experiment.pilot import sha
 from ..phase4a.render import Display, graph
 from .cases import expected, items
 from .diagnostics import design, procedures, require, validate_links
-from .generate import PLAN, ROOT, VERSION, VIEWS, sites, stream
+from .generate import PLAN, ROOT, VIEWS, sites, stream
 from .reference import check, solve
 from .text import decode, prompt
 
@@ -19,8 +19,8 @@ LINKS = "private/contrasts.jsonl"
 PROOF = ROOT.parents[1] / "docs" / "phase4a1-evidence"
 
 
-def checked(text, item, view, target):
-    case = decode(text)
+def checked(text, item, view, target, *, decoder=decode):
+    case = decoder(text)
     parsed = case.parsed
     require(case.notices_first == (item.variant == "position"), "unexpected evidence location")
     require((case.task, parsed.view, parsed.facts, case.reversed_rules) ==
@@ -35,9 +35,15 @@ def checked(text, item, view, target):
 
 
 def build() -> dict[str, bytes]:
-    factories = sites()
-    audit = design(factories)
-    require(PLAN["generation_budget"] == 0 and len(factories) == PLAN["factories"], "design drift")
+    return assemble(sites(), PLAN, design, items, lambda site, task, rows: validate_links(rows))
+
+
+def assemble(factories, plan, audit_design, enumerate_items, links_for, *, decoder=decode,
+             additional_source=None, audit_links=None) -> dict[str, bytes]:
+    """Shared compiler. Each version supplies its own generator, reader and contrast contract."""
+    audit = audit_design(factories)
+    require(plan["generation_budget"] == 0 and len(factories) == plan["factories"]
+            and tuple(plan["views"]) == VIEWS, "design drift")
     pairs, sources, contrasts, rows = [], [], [], []
     inventories, ids = {}, set()
     sizes, actions = Counter(), Counter()
@@ -46,9 +52,11 @@ def build() -> dict[str, bytes]:
         source = dict(site=site.number, near_rule=site.near, events=[
             dict(id=r.id, day=r.day, kg=r.kg, kwh=r.kwh, status=r.status, line=line, delayed_line=delayed)
             for r, line, delayed in zip(site.base.runs, site.lines, site.delayed, strict=True)])
+        if additional_source:
+            source.update(additional_source(site))
         sources.append(source)
         indexed = defaultdict(dict)
-        for item in items(site):
+        for item in enumerate_items(site):
             target = expected(item)
             style = item.display
             guidance = "steps" if style.steps else "goal"
@@ -59,10 +67,10 @@ def build() -> dict[str, bytes]:
             for view in VIEWS:
                 text = prompt(item.data, view, style, item.reverse, item.task,
                               notices_first=item.variant == "position")
-                parsed = checked(text, item, view, target)
+                parsed = checked(text, item, view, target, decoder=decoder)
                 if view in ("L5", "EDGE"):
                     linked[view] = parsed.triples
-                ident = sha(json_bytes([VERSION, text]))[:32]
+                ident = sha(json_bytes([plan["version"], text]))[:32]
                 require(ident not in ids, "duplicate prompt or ID")
                 ids.add(ident)
                 public = dict(id=ident, prompt=text)
@@ -72,7 +80,7 @@ def build() -> dict[str, bytes]:
                                worlds=[w._asdict() for w in item.source.worlds])
                 pairs.append((public, private))
                 sizes[item.task] += 1
-                if item.task in ("action", "authority"):
+                if audit_links or item.task in ("action", "authority"):
                     indexed[item.task, view, guidance][item.state, item.variant] = (text, private)
                 if item.task == "action" and item.variant == "base":
                     actions[target] += 1
@@ -80,7 +88,7 @@ def build() -> dict[str, bytes]:
                         rows.append((parsed.facts, item.reverse, target))
             require(linked["L5"] == linked["EDGE"], "different graph assertions")
         for (task, view, guidance), group in indexed.items():
-            for link in validate_links(group):
+            for link in links_for(site, task, group):
                 contrasts.append(dict(task=task, site=site.number, view=view, guidance=guidance, **link))
                 if view == "L5" and guidance == "goal":
                     witnesses[f"{task}.{link['kind']}"]["changed" if link["changes"] else "stable"] += 1
@@ -94,12 +102,14 @@ def build() -> dict[str, bytes]:
     diagnostics = procedures(rows)
     require(diagnostics["cases"] == 768 and all(v["matches"] < 768 for k, v in
             diagnostics["outcomes"].items() if k != "correct"), "procedure escaped discrimination")
-    stream("schedule").shuffle(pairs)
+    if audit_links:
+        audit_links(contrasts)
+    stream("schedule" if plan == PLAN else plan["version"]+"/schedule").shuffle(pairs)
     messages, keys = zip(*pairs, strict=True)
     data = {PUBLIC: jsonl(messages), PRIVATE: jsonl(keys), LINKS: jsonl(contrasts),
             "private/physical.jsonl": jsonl(sources),
             "private/inventory.jsonl": jsonl(dict(id=k, triples=v) for k, v in sorted(inventories.items()))}
-    manifest = dict(version=VERSION, design=PLAN, models_invoked=0, human_responses=0, design_checks=audit,
+    manifest = dict(version=plan["version"], design=plan, models_invoked=0, human_responses=0, design_checks=audit,
                     unique_texts=len(ids), by_task=dict(sizes), verified_graph_pairs=len(ids)//len(VIEWS),
                     inventories=len(inventories), base_action_keys=dict(actions), linked_comparisons=len(contrasts),
                     goal_pairs_per_view=dict(witnesses), deterministic_base_checks_per_view=diagnostics,
@@ -108,8 +118,8 @@ def build() -> dict[str, bytes]:
     return data
 
 
-def pinned(raw: bytes) -> dict:
-    require(sha(raw) == (ROOT/"manifest.sha256").read_text().strip(), "unrecognised 4A.1 manifest")
+def pinned(raw: bytes, pins=ROOT) -> dict:
+    require(sha(raw) == (pins/"manifest.sha256").read_text().strip(), "unrecognised 4A.1 manifest")
     return json.loads(raw)
 
 
@@ -120,11 +130,11 @@ def checked_bytes(root: Path, name: str) -> bytes:
     return path.read_bytes()
 
 
-def verify(root: Path, *, create=False) -> dict:
+def verify(root: Path, *, create=False, builder=build, pins=ROOT) -> dict:
     if create and (root.exists() or root.is_symlink()):
         raise FileExistsError(root)
-    data = build()
-    result = pinned(data["manifest.json"])
+    data = builder()
+    result = pinned(data["manifest.json"], pins)
     if create:
         root.mkdir(exist_ok=False, parents=True)
         (root/"private").mkdir(mode=0o700)
@@ -135,8 +145,8 @@ def verify(root: Path, *, create=False) -> dict:
     return result
 
 
-def load(root: Path):
-    manifest = pinned(checked_bytes(root, "manifest.json"))
+def load(root: Path, *, pins=ROOT):
+    manifest = pinned(checked_bytes(root, "manifest.json"), pins)
     files = {}
     for name, digest in manifest["sha256"].items():
         raw = checked_bytes(root, name)

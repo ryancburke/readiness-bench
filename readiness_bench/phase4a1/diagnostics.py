@@ -115,7 +115,7 @@ def design(sites: list[Site]) -> dict:
             f = project(site, state)
             require(Counter(n.rule for n in f.notices) == {ALL: 3, NORMAL: 3}, "unequal rule counts")
             if state.startswith("group_") and state != "group_conflict":
-                counts = Counter(n.scope for n in f.notices if n.start <= 20 < n.end)
+                counts = Counter(n.scope for n in f.notices if n.start <= f.report < n.end)
                 require(1 <= counts["G1"] == counts["G2"] <= 2 and not counts["P1"], "singleton cue")
     pairs = list(product(LINES, repeat=2))
     require(by_order == dict.fromkeys(product(ORDERS, LINES, pairs, RULES), 1), "order or gap imbalance")
@@ -131,7 +131,7 @@ def design(sites: list[Site]) -> dict:
                                   for k, v in gaps.items()})
 
 
-def validate_links(rows: dict):
+def validate_links(rows: dict, *, report=20, delay=1):
     """Claim a contrast only when the two public texts differ in the specified locations.
     Rows are keyed by (state, variant) for a single site, view, task and guidance.
     """
@@ -141,10 +141,11 @@ def validate_links(rows: dict):
         if kind in ("parent", "same_conflict", "cause", "expiry", "local_conflict", "transfer"):
             changes = [(x, y) for x, y in zip(a.split(), b.split(), strict=True) if x != y]
             if kind == "transfer":
-                require(len(changes) == 2 and all(int(x)+1 == int(y) for x, y in changes),
+                require(len(changes) == 2 and changes[0] == changes[1]
+                        and delay > 0 and all(int(x)+delay == int(y) for x, y in changes),
                         "date contrast changed other tokens")
             elif kind in ("expiry", "local_conflict"):
-                require(changes == [("20", "21")], "more than one notice activation")
+                require(changes == [(str(report), str(report+1))], "more than one notice activation")
             else:
                 require(len(changes) == 1 and set(changes[0]) == {"G1", "G2"}, "non-isolated parent")
         elif kind == "reinterpret":

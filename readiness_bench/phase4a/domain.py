@@ -44,12 +44,14 @@ class Evidence:
     notices: tuple[Notice, ...]
     report: int = 20
 
+    report_days = (20,)
+
     def validate(self) -> None:
         """Reject damaged inputs. Unresolved policy is a legitimate evidence state."""
         def positive(n):
             return type(n) is int and 0 < n <= 10000
 
-        if self.parent not in GROUPS or self.report != 20 or type(self.report) is not int:
+        if self.parent not in GROUPS or self.report not in self.report_days or type(self.report) is not int:
             raise ValueError("invalid scope or report day")
         if not (1 <= len(self.runs) <= 12 and len(self.assignments) == 4 and len(self.notices) <= 12):
             raise ValueError("unsupported record count")
