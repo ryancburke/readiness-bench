@@ -1,0 +1,31 @@
+{
+  "version": "phase4a3-development-v1",
+  "seed": 43031,
+  "split": "exposed-development",
+  "generation_budget": 0,
+  "confirmation_generated": false,
+  "predecessor": {
+    "commit": "2053264652c803cf20964ac83282bb6ec80e2ed5",
+    "decision": "267fd664f01d46fb78027732c91b0b7c4dd7930f8b78db6b890a95cbb662f9bf",
+    "manifest": "1feb626bf1179f93d23f08299cfe8e4ea05caacdb759b7f7f3b0ab92d2efde86"
+  },
+  "views": ["L0", "L1", "L2", "L3", "L4", "L5", "EDGE"],
+  "guidance": ["goal", "steps"],
+  "anchor_blocks": ["dispatch", "calendar"],
+  "allocation_blocks": ["direct", "chain"],
+  "units_per_block": 24,
+  "anchor_states": ["group_all", "group_normal", "plant_all", "plant_normal", "missing", "conflict"],
+  "allocation_states": ["covered", "expired", "unknown", "uneconomic"],
+  "priority": ["agree", "absent", "dispute", "duplicate", "irrelevant"],
+  "revision": ["published_late", "future_start", "draft", "uncertified", "expired_revision"],
+  "repair": ["pending", "east", "west"],
+  "network": ["backup", "incomplete", "complete", "robust", "revoked", "shared_twice", "decoy", "tariff", "late_tariff", "downtime", "tie"],
+  "risk_views": ["L2", "L4", "L5"],
+  "context": 2048,
+  "reserve": 96,
+  "configurations": ["4b", "14b", "gemma"],
+  "candidate": ["14b", "L2", "goal"],
+  "reference": ["4b", "L4", "goal"],
+  "primary": "anchor_supplied_guidance_L0_L1_light_minus_comparator",
+  "stop": "hold_for_independent_review"
+}
