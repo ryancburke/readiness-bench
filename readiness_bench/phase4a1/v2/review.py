@@ -83,7 +83,7 @@ def wire(target):
     return json.dumps(target) if isinstance(target, list) else target
 
 
-def validate_display(raw, examples):
+def validate_display(raw, examples, *, decoder=decode):
     """Check the final displayed strings, including markup escaping and JSON null."""
     page = raw.decode("utf-8")
     fields = [unescape(re.sub("</?mark>", "", t)) for t in re.findall(r"<pre>(.*?)</pre>", page, re.S)]
@@ -92,7 +92,7 @@ def validate_display(raw, examples):
     require(len(set(fields)) == len(expected) == len(fields) == len(replies), "missing or repeated example")
     for visible, reply, (text, key) in zip(fields, replies, expected, strict=True):
         require(visible == text, "displayed evidence differs from the schedule")
-        case = decode(visible)
+        case = decoder(visible)
         require(case.task == key["task"] and
                 decode_reply(case.task, reply) == key["expected"] == solve(case), "invalid displayed answer")
     return len(replies)

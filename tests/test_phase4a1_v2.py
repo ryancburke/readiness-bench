@@ -36,6 +36,14 @@ class RevisionTests(unittest.TestCase):
     def proof(self, name, actual):
         self.assertEqual(json_bytes(actual, pretty=True), (PROOF/name).read_bytes())
 
+    def test_4a1b_reproduces_the_review_shortcut_and_sync_counterexample(self):
+        from readiness_bench.phase4a1b.guards import predecessor
+        from readiness_bench.phase4a1b.stopping import match
+        prior = predecessor(self.root)
+        match("predecessor.json", prior)
+        self.assertEqual(prior["observed"], prior["reproduced"])
+        self.assertEqual(prior["synchronized_renewals"], {"attempted": 34, "wrong_line": 17})
+
     def test_isolation_and_version_specific_validation(self):
         self.proof("manifest.json", self.manifest)
         self.assertEqual((len(self.panel), len(self.links)), (61320, 51744))
