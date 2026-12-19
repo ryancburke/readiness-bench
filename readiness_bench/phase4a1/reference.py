@@ -148,8 +148,8 @@ def solve(case: Case):
     return value(case.task, check(case.parsed.facts), case.parsed.lower)
 
 
-def resolve(text: str):
-    case = decode(text)
+def resolve(text: str, *, decoder=decode):
+    case = decoder(text)
     result = check(case.parsed.facts)
     return dict(task=case.task, authority=result.authority, answer=solve(case),
                 worlds=[w._asdict() for w in result.worlds])

@@ -1,0 +1,214 @@
+{
+  "action_pair_guidance": {
+    "goal": 9,
+    "steps": 9
+  },
+  "action_pair_orders": {
+    "ABI": 3,
+    "AIB": 3,
+    "BAI": 3,
+    "BIA": 3,
+    "IAB": 3,
+    "IBA": 3
+  },
+  "action_targets": {
+    "A": 16,
+    "B": 15,
+    "INSUFFICIENT": 5
+  },
+  "contains_answers": true,
+  "displayed_answers_verified": 48,
+  "distinct_factories": 24,
+  "examples": [
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "parent",
+      "site": 51,
+      "task": "action",
+      "view": "L5"
+    },
+    {
+      "changed": false,
+      "guidance": "steps",
+      "kind": "parent",
+      "site": 23,
+      "task": "action",
+      "view": "L4"
+    },
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "expiry",
+      "site": 53,
+      "task": "action",
+      "view": "L0"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "local_conflict",
+      "site": 41,
+      "task": "action",
+      "view": "L2"
+    },
+    {
+      "changed": false,
+      "guidance": "steps",
+      "kind": "local_conflict",
+      "site": 84,
+      "task": "action",
+      "view": "EDGE"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "transfer",
+      "site": 96,
+      "task": "action",
+      "view": "L3"
+    },
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "reinterpret",
+      "site": 55,
+      "task": "action",
+      "view": "L1"
+    },
+    {
+      "changed": false,
+      "guidance": "goal",
+      "kind": "catalogue",
+      "site": 47,
+      "task": "action",
+      "view": "L4"
+    },
+    {
+      "changed": false,
+      "guidance": "goal",
+      "kind": "position",
+      "site": 61,
+      "task": "action",
+      "view": "L5"
+    },
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "meter_ids",
+      "site": 29,
+      "task": "action",
+      "view": "L5"
+    },
+    {
+      "changed": false,
+      "guidance": "goal",
+      "kind": "meter_ids",
+      "site": 63,
+      "task": "action",
+      "view": "L0"
+    },
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "meter_ids",
+      "site": 91,
+      "task": "action",
+      "view": "L4"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "meter_ids",
+      "site": 49,
+      "task": "action",
+      "view": "EDGE"
+    },
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "start_sole",
+      "site": 37,
+      "task": "action",
+      "view": "L3"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "start_opposing",
+      "site": 68,
+      "task": "action",
+      "view": "L4"
+    },
+    {
+      "changed": false,
+      "guidance": "steps",
+      "kind": "start_duplicate",
+      "site": 52,
+      "task": "action",
+      "view": "L2"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "start_local",
+      "site": 58,
+      "task": "action",
+      "view": "L5"
+    },
+    {
+      "changed": true,
+      "guidance": "steps",
+      "kind": "report_day",
+      "site": 59,
+      "task": "action",
+      "view": "L1"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "cause",
+      "site": 22,
+      "task": "authority",
+      "view": "EDGE"
+    },
+    {
+      "changed": true,
+      "guidance": "goal",
+      "kind": "start_sole",
+      "site": 74,
+      "task": "authority",
+      "view": "L5"
+    },
+    {
+      "guidance": "goal",
+      "kind": "boundary",
+      "site": 5,
+      "task": "metric and threshold",
+      "view": "L4"
+    },
+    {
+      "guidance": "goal",
+      "kind": "boundary",
+      "site": 1,
+      "task": "metric and threshold",
+      "view": "L3"
+    },
+    {
+      "guidance": "goal",
+      "kind": "boundary",
+      "site": 6,
+      "task": "metric and threshold",
+      "view": "L5"
+    },
+    {
+      "guidance": "goal",
+      "kind": "boundary",
+      "site": 8,
+      "task": "metric and threshold",
+      "view": "L4"
+    }
+  ],
+  "pairs": 24,
+  "sha256": "d8e2f702fd827eb6d382c929c64e5127c18879fa179a1e659e6a43d476ee86b1"
+}

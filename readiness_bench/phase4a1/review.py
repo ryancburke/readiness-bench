@@ -47,21 +47,22 @@ def form(code: str, prompts: list[str]) -> bytes:
     return template.replace("@CODE@", code).replace("@CASES@", "\n".join(questions)).encode()
 
 
-def rotations(root: Path):
-    panel, _ = load(root)
+def rotations(root: Path, *, loader=load, cases=CASES, version=VERSION):
+    panel, _ = loader(root)
+    require(len(cases) == len(VIEWS) == len({row[0] for row in cases}), "expected distinct review factories")
     lookup = {(k["site"], k["state"], k["task"], k["variant"], k["guidance"], k["view"]): (p, k)
               for p, k in panel}
     for shift in range(len(VIEWS)):
-        selected = [lookup[*case, VIEWS[(i+shift) % len(VIEWS)]] for i, case in enumerate(CASES)]
+        selected = [lookup[*case, VIEWS[(i+shift) % len(VIEWS)]] for i, case in enumerate(cases)]
         stream("review", shift).shuffle(selected)
         texts = [p["prompt"] for p, _ in selected]
         blank = sha(form("BLANK", texts))
-        codes = [sha(json_bytes([VERSION, blank, n]))[:10].upper() for n in (1, 2)]
+        codes = [sha(json_bytes([version, blank, n]))[:10].upper() for n in (1, 2)]
         yield codes, selected
 
 
-def worksheets(root: Path, folder: Path) -> dict:
-    pairs = list(rotations(root))
+def worksheets(root: Path, folder: Path, **options) -> dict:
+    pairs = list(rotations(root, **options))
     folder.mkdir(exist_ok=False, parents=True)
     records = []
     for codes, cases in pairs:
@@ -72,11 +73,11 @@ def worksheets(root: Path, folder: Path) -> dict:
             write_new(folder/filename, raw)
             record[filename] = sha(raw)
         records.append(record)
-    return dict(pairs=records, forms=len(pairs)*2, items_per_form=len(CASES))
+    return dict(pairs=records, forms=len(pairs)*2, items_per_form=len(VIEWS))
 
 
-def review(root: Path, paths: list[Path]):
-    pairs = list(rotations(root))
+def review(root: Path, paths: list[Path], **options):
+    pairs = list(rotations(root, **options))
     known = {code for codes, _ in pairs for code in codes}
     returned = {}
     for path in paths:
@@ -86,7 +87,7 @@ def review(root: Path, paths: list[Path]):
         require(isinstance(code, str) and code in known and code not in returned, "unknown or duplicate form")
         for field in ("choices", "flags"):
             values = doc[field]
-            require(isinstance(values, list) and len(values) == len(CASES)
+            require(isinstance(values, list) and len(values) == len(VIEWS)
                     and all(isinstance(s, str) for s in values), "incomplete return")
         require(all(flag in FLAGS for flag in doc["flags"]), "unknown clarity flag")
         returned[code] = doc

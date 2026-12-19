@@ -30,7 +30,7 @@ EXAMPLES = (
 )
 
 
-def answer(key):
+def answer(key, formatter=str):
     worlds = []
     for w in key["worlds"]:
         values = [str(w["rule"])]
@@ -39,7 +39,7 @@ def answer(key):
             rate = f"{e/kg:.6f}" if kg else "undefined"
             values.append(f"{col.upper()} {e}/{kg} = {rate}")
         worlds.append(" &nbsp; · &nbsp; ".join(values))
-    return (f'<b>{escape(str(key["expected"]))}</b> &nbsp; {escape(key["authority"])}'
+    return (f'<b>{escape(formatter(key["expected"]))}</b> &nbsp; {escape(key["authority"])}'
             + "<br>" + "<br>".join(worlds))
 
 
@@ -61,6 +61,12 @@ def assemble(root: Path, destination: Path):
                      for task in ("metric", "threshold")]
         examples.append((title, note, *selection))
 
+    raw = render(examples)
+    write_new(destination, raw)
+    return dict(pairs=len(examples), contains_answers=True, sha256=sha(raw))
+
+
+def render(examples, *, revision="", formatter=str):
     def column(text, key, other):
         lines = [escape(line) if line in other else "<mark>"+escape(line)+"</mark>" for line in text.splitlines()]
         return f'<div><h3>{key["view"]} · {key["task"].capitalize()}</h3><pre>' + "\n".join(lines)+"</pre></div>"
@@ -72,7 +78,7 @@ def assemble(root: Path, destination: Path):
         sections.append(f'<details class="pair" {"open" if i == 1 else ""}><summary>{i:02} &nbsp; {title}</summary>'
                         f'<p>Factory {ka["site"]} &nbsp; / &nbsp; {note}</p><article>{cols}</article>'
                         '<details class="key"><summary>Reveal the verified answers</summary><article>'
-                        f'<div>{answer(ka)}</div><div>{answer(kb)}</div></article></details></details>')
+                        f'<div>{answer(ka, formatter)}</div><div>{answer(kb, formatter)}</div></article></details></details>')
     page = """<!doctype html><html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'">
@@ -96,6 +102,5 @@ Reordered lines remain unmarked. Rates below the prompts are displayed to six de
 The reference uses exact arithmetic.</p>
 <strong>Coordinator copy with answer keys. Only synthetic cases are shown. No model or human was tested.</strong>
 </header>"""
-    raw = (page+"".join(sections)+"</html>\n").encode()
-    write_new(destination, raw)
-    return dict(pairs=len(sections), contains_answers=True, sha256=sha(raw))
+    page = page.replace("4A.1", "4A.1"+revision)
+    return (page+"".join(sections)+"</html>\n").encode()
