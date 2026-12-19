@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Which path matters? · Readiness Bench</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:clamp(16px,5vw,58px);max-width:1070px;background:#faf9f5;color:#142f38;font:17px/1.53 system-ui,sans-serif}
+header{color:#00675e;font-size:12px;letter-spacing:1.55px;font-weight:720}h1{font:500 clamp(31px,5vw,50px)/1.07 Georgia,serif;margin:.5em 0 .4em;text-wrap:balance}
+p{max-width:73ch}strong{font-weight:680}nav{display:flex;flex-wrap:wrap;gap:.45rem;margin:1.6em 0 1em}
+button{color:#214341;background:transparent;border:1px solid #638680;border-radius:6px;padding:.65rem .84rem;font:600 .94rem system-ui;cursor:pointer}
+button[aria-pressed=true]{background:#005e58;color:white}button:focus-visible{outline:3px solid #f3b12b;outline-offset:3px}
+figure{background:white;border:1px solid #d6dfdb;margin:0;padding:1rem;border-radius:8px;overflow-x:auto}svg{display:block;width:100%;min-width:625px}
+svg text{font:600 16px system-ui;fill:#123943;text-anchor:middle;dominant-baseline:middle}.head text{font-size:12px;letter-spacing:1.25px;fill:#47616a}
+.node{fill:#fff;stroke:#9db6bb;stroke-width:1.2}.wire{stroke:#94a9ad;stroke-width:2;fill:none}.active{stroke:#086a5f;stroke-width:4;fill:none}.expired{stroke:#b45226;stroke-width:2.5;stroke-dasharray:6 6;fill:none}
+.live{fill:#dbf3e8;stroke:#086a5f}.end{fill:#fff2e4;stroke:#b45226}.legend,footer{font-size:.87rem;color:#43616c}.legend{padding:.4rem 1rem;margin:0}
+article{border-left:4px solid #09655a;background:#e6f3ed;margin:1.25rem 0;padding:1rem 1.3rem}article p{margin:.5rem 0}output{font:bold 1.4rem Georgia,serif;color:#004e46}
+details{margin:1rem 0}summary{cursor:pointer;color:#005e58;font-weight:650}table{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%}td,th{text-align:right;border-bottom:1px solid #c8d6d4;padding:.45rem .3rem}th:first-child{text-align:left}
+a{color:#005e58}footer{border-top:1px solid #ccd8d5;margin-top:2rem;padding-top:1rem}noscript{display:block;margin:1rem}
+</style></head>
+<body>
+<header>READINESS BENCH &nbsp; / &nbsp; PHASE 4A.3 &nbsp; / &nbsp; COORDINATOR EXAMPLE</header>
+<h1>Which facility should get the investigation slot?</h1>
+<p>Facility A could recover <strong>£10,676</strong> after costs. B could recover <strong>£7,388</strong>. A facility is eligible if its primary asset has at least one path to an active contract. Change only the mapping from equipment class to family and watch which project qualifies.</p>
+<nav aria-label="Mapping scenario">
+<button aria-pressed="true" data-key="original">Original mappings</button>
+<button aria-pressed="false" data-key="stable">Swap two active paths</button>
+<button aria-pressed="false" data-key="pivotal">Swap an active and expired path</button>
+</nav>
+<noscript>Enable local JavaScript to switch between the three mapping examples. A qualifies under the original mappings. The second swap leaves only B eligible.</noscript>
+<figure><svg id="figure" viewBox="0 0 850 310" role="img" aria-label="Coverage paths for the two facilities on day 19">
+<g class="head"><text x="50" y="18">SITE</text><text x="184" y="18">ASSET</text><text x="332" y="18">CLASS</text><text x="562" y="18">FAMILY</text><text x="740" y="18">CONTRACT · DAY 19</text></g>
+<path class="wire" d="M92 93 H142 M226 93 L290 60 M226 93 L290 126 M92 225 H142 M226 225 L290 192 M226 225 L290 258"/>
+<g id="routes"></g><g id="nodes"></g></svg>
+<figcaption class="legend">Solid teal paths lead to active contracts. Dashed orange paths lead to expired contracts. The drawing omits expired routes and the shared asset, which contributes to savings but cannot qualify either site.</figcaption></figure>
+<article aria-live="polite"><output id="result">Fund A</output><p id="reason"></p><p id="change"></p></article>
+<details><summary>Check the benefit calculation</summary>
+<table><thead><tr><th>Quantity</th><th>A</th><th>B</th></tr></thead><tbody>
+<tr><th>Primary recoverable energy</th><td>36,600 kWh</td><td>36,900 kWh</td></tr>
+<tr><th>Shared asset X1</th><td>12,700 kWh</td><td>12,700 kWh</td></tr>
+<tr><th>Tariff per kWh</th><td>£0.32</td><td>£0.28</td></tr>
+<tr><th>Gross opportunity</th><td>£15,776</td><td>£13,888</td></tr>
+<tr><th>Inspection and downtime</th><td>£5,100</td><td>£6,500</td></tr>
+<tr><th>Net benefit</th><td>£10,676</td><td>£7,388</td></tr>
+</tbody></table>
+<p>Only one investigation can proceed. Count X1 once in each alternative. For X3, the two readings sum to 219,561 kWh. The baseline is 5,223 product-equivalent units at 7 kWh each. A recovery estimate of 20% applied to the 183,000 kWh excess gives 36,600 kWh.</p>
+</details>
+<p>These swaps preserve the same equipment, contracts, dates and values. Both a relational join and graph traversal recover the right choice. The example establishes that relationship identity can be decisive. It cannot establish which system a business should buy.</p>
+<footer>Portfolio 25 · Synthetic illustration outside the scored schedule · <a href="phase4a3-evidence/path-checks.json">Paired evidence</a> · <a href="phase4a3-design.md">Design review</a></footer>
+<script>
+'use strict';
+const controls=document.querySelectorAll('button'), get=id=>document.getElementById(id);
+const examples={
+ original:{keys:['F3','F5','F1','F4'],edit:'K4 reaches F3 and K5 reaches F1. Both sites qualify.'},
+ stable:{keys:['F1','F5','F3','F4'],edit:'K4 and K5 exchange F3 and F1. Both families have live contracts.'},
+ pivotal:{keys:['F4','F5','F1','F3'],edit:'K4 and K2 exchange F3 and F4. A loses its only qualifying path. B now has two.'}
+};
+const live=['F3','F1'], fixed=examples.original.keys, pos=i=>60+66*i;
+function node(x,y,t,w=84,style='node'){
+ return '<rect class="'+style+'" x="'+(x-w/2)+'" y="'+(y-20)+'" width="'+w+'" height="40" rx="6"/><text x="'+x+'" y="'+y+'">'+t+'</text>';
+}
+function show(key){
+ const {keys,edit}=examples[key];
+ let edges='', nodes=node(50,93,'A')+node(50,225,'B')+node(184,93,'X3')+node(184,225,'X2');
+ for(const [i,name] of ['K4','K1','K5','K2'].entries()){
+  const y=pos(i),dest=pos(fixed.indexOf(keys[i]));
+  edges+='<path class="'+(live.includes(keys[i])?'active':'expired')+'" d="M374 '+y+' C425 '+y+' 469 '+dest+' 520 '+dest+'"/>';
+  edges+='<path class="'+(live.includes(fixed[i])?'active':'expired')+'" d="M604 '+y+' H650"/>';
+  nodes+=node(332,y,name)+node(562,y,fixed[i])+node(740,y,live.includes(fixed[i])?'Active':'Expired',180,live.includes(fixed[i])?'live':'end');
+ }
+ get('routes').innerHTML=edges;
+ get('nodes').innerHTML=nodes;
+ const a=keys.slice(0,2).some(k=>live.includes(k)), b=keys.slice(2).some(k=>live.includes(k));
+ get('result').textContent=a?'Fund A':b?'Fund B':'Fund neither';
+ get('reason').textContent=edit;
+ get('change').textContent=a?'A leads by £3,288 and remains eligible.':'B is the only eligible investment. Its net benefit remains £7,388.';
+ get('figure').setAttribute('aria-label',edit+' A reaches '+keys.slice(0,2).join(' and ')+'. B reaches '+keys.slice(2).join(' and ')+'.');
+ for(const button of controls)button.setAttribute('aria-pressed',String(button.dataset.key===key));
+}
+for(const button of controls)button.addEventListener('click',()=>show(button.dataset.key));
+show('original');
+</script>
+</body></html>

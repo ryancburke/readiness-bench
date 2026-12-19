@@ -12,6 +12,28 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 4A.3 · Investment decisions and governance
+
+**Offline design review. Inference is on hold.** The
+[two decisions](docs/phase4a3-design.md) cover official energy intensity
+and allocation of a single investigation slot. The [path example](docs/phase4a3-path.html)
+shows why the same contracts can support different investments when equipment
+relationships change. The [risk and cost rehearsal](docs/phase4a3-investment.md)
+uses synthetic faults and provisional prices. No new model results were collected.
+
+The [replay guide](docs/phase4a3-replay.md) includes an independent reader,
+24 coordinator comparisons and separate volunteer worksheets. Use a fresh path.
+
+```sh
+python3 -B -m readiness_bench.phase4a3 create runs/local-review-4a3
+python3 -B -m readiness_bench.phase4a3 verify runs/local-review-4a3
+python3 -B tests/phase4a3_independent.py runs/local-review-4a3
+```
+
+[Stopping rule](docs/phase4a3-stop.md) ·
+[Design receipt](docs/phase4a3-evidence/decision.json) ·
+[Structural checks](docs/phase4a3-evidence/design.json)
+
 ## Phase 4A.2 · Experimental design for review
 
 **Phase 4A.1 is closed for development. Inference is on hold.** The
