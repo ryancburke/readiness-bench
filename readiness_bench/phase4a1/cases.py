@@ -85,13 +85,14 @@ def boundary(site: Site, index: int) -> Item:
     rows = list(f.runs)
     for line, totals in zip(LINES, (a, b), strict=True):
         indices = [j for j, r in enumerate(rows) if site.lines[j] == line and r.status == "production"]
-        i, j = indices
-        if totals is None:
-            rows[i], rows[j] = (rows[k]._replace(status="changeover") for k in indices)
-        else:
-            e, kg = totals
-            rows[i] = rows[i]._replace(kwh=e//2, kg=kg//2)
-            rows[j] = rows[j]._replace(kwh=e-e//2, kg=kg-kg//2)
+        for pos, k in enumerate(indices):
+            if totals is None:
+                rows[k] = rows[k]._replace(status="changeover")
+            else:
+                e, kg = totals
+                n = len(indices)
+                rows[k] = rows[k]._replace(kwh=e*(pos+1)//n-e*pos//n,
+                                          kg=kg*(pos+1)//n-kg*pos//n)
     data = replace(f, runs=tuple(rows))
     w = physical(site.lines, data.runs)[1]
     if (w.a_kwh, w.a_kg, w.b_kwh, w.b_kg, w.choice) != (*(a or (0, 0)), *(b or (0, 0)), hand.split()[2]):

@@ -69,6 +69,16 @@ GRAPH = "Graph (subject -> predicate object | predicate object)"
 EDGE = "Edges (subject predicate object)"
 POLICY = ("Rule {all} includes production and changeover. Rule {normal} includes production only. "
           "These are the only two rules. One rule covers both lines.")
+def relationships(meters, narrative):
+    if meters == ("M7", "M8"):
+        return LINKS if narrative else MAP
+    roster = "Meter IDs " + ", ".join(meters)
+    note = "Adjacent assignments may keep the same line or change lines."
+    if narrative:
+        return LINKS.replace("M7 and M8 can move.", roster + ". " + note)
+    return MAP.replace("Meter IDs M7 and M8", roster) + "\n" + note
+
+
 RULE_HEADER = "Rule | includes"
 BOTH = "production+changeover"
 ONLY = "production"

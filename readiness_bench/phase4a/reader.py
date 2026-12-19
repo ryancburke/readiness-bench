@@ -55,7 +55,7 @@ def decode_edges(lines: list[str], flat: bool) -> tuple[Triple, ...]:
     return tuple(triples)
 
 
-def from_graph(triples: tuple[Triple, ...]):
+def from_graph(triples: tuple[Triple, ...], meters=("M7", "M8")):
     nodes = {}
     for subject, predicate, obj in triples:
         attrs = nodes.setdefault(subject, {})
@@ -67,7 +67,7 @@ def from_graph(triples: tuple[Triple, ...]):
         if nodes.pop(name) != required:
             raise ValueError("incorrect type, lineage or relation")
 
-    for m in ("M7", "M8"):
+    for m in meters:
         take(m, {"type": "Meter"})
     for g in ("G1", "G2"):
         take(g, {"type": "Group"})
@@ -159,8 +159,13 @@ def _read(text: str, evidence_type: type[Evidence]) -> Parsed:
     lines.pop()
     plain = lines[0] == v.NOTES
     consume(v.NOTES if plain else v.DICTIONARY)
-    narrative = lines[0] == v.LINKS
-    consume(v.LINKS if narrative else v.MAP)
+    def matches(ms, mode):
+        prefix = v.relationships(ms, mode).split("\n")
+        return lines[:len(prefix)] == prefix
+
+    [(meters, narrative)] = [(ms, mode) for ms in evidence_type.meter_sets
+                            for mode in (True, False) if matches(ms, mode)]
+    consume(v.relationships(meters, narrative))
     triples = ()
     if lines[0] == v.LINEAGE:
         consume(v.LINEAGE)
@@ -187,10 +192,12 @@ def _read(text: str, evidence_type: type[Evidence]) -> Parsed:
             flat = lines[0] == v.EDGE
             consume(v.EDGE if flat else v.GRAPH)
             triples = decode_edges(lines, flat)
-            facts, names = from_graph(triples)
+            facts, names = from_graph(triples, meters)
             view = "EDGE" if flat else "L5"
     if evidence_type is not Evidence:
         facts = evidence_type(facts.runs, facts.assignments, facts.parent, facts.notices, facts.report)
+    if facts.meters != meters:
+        raise ValueError("roster disagrees with visible meter list")
     facts.validate()
     by_rule = {meaning: label for label, meaning in names.items()}
     return Parsed(facts, view, steps, direction == "lower", order, tuple(by_rule[r] for r in RULES), triples)

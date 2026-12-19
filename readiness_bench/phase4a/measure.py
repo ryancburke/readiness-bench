@@ -19,7 +19,7 @@ def wrap(model: str, prompt: str) -> str:
     raise ValueError("unrecognised tokenizer")
 
 
-def measure(public: Path, snapshots: dict) -> dict:
+def measure(public: Path, snapshots: dict, *, runs_per_case=6) -> dict:
     import tokenizers  # optional, offline regeneration only
 
     contents = public.read_bytes()
@@ -55,7 +55,7 @@ def measure(public: Path, snapshots: dict) -> dict:
                 pos.setdefault(m[1], bisect_right(starts, m.start()) - 1)
             runs = [i for k, i in pos.items() if k.startswith("R")]
             notices = [i for k, i in pos.items() if k.startswith("N")]
-            if len(runs) != 6 or len(notices) != 6:
+            if len(runs) != runs_per_case or len(notices) != 6:
                 raise ValueError("could not locate all case records")
             rows.append([len(ids), runs[0], notices[0], notices[-1]])
         result["measurements"][model] = dict(tokenizer_sha256=digest, token_stream_sha256=h.hexdigest(), rows=rows)
@@ -68,7 +68,9 @@ if __name__ == "__main__":
     parser.add_argument("destination", type=Path)
     for name in ("4b", "14b", "gemma"):
         parser.add_argument("--"+name, type=Path, required=True)
+    parser.add_argument("--runs", type=int, default=6, choices=(6, 8))
     args = parser.parse_args()
-    measured = measure(args.public, {name: vars(args)[name] for name in ("4b", "14b", "gemma")})
+    measured = measure(args.public, {name: vars(args)[name] for name in ("4b", "14b", "gemma")},
+                       runs_per_case=args.runs)
     with args.destination.open("x", encoding="utf-8") as output:
         print(json.dumps(measured, sort_keys=True, separators=(",", ":")), file=output)

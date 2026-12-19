@@ -19,7 +19,7 @@ class Display:
 
 def tables(data: Evidence, level: int, style: Display) -> list[str]:
     rule = dict(zip(RULES, style.names, strict=True))
-    text = [v.NOTES if level < 2 else v.DICTIONARY, v.LINKS if level < 3 else v.MAP]
+    text = [v.NOTES if level < 2 else v.DICTIONARY, v.relationships(data.meters, level < 3)]
     if level < 4:
         text.extend((v.LINEAGE, v.POLICY.format(all=style.names[0], normal=style.names[1]), v.RESOLUTION))
     else:
@@ -62,7 +62,7 @@ def graph(data: Evidence, style: Display) -> list[tuple[str, str, str]]:
         node(r.id, "Run", meter=r.meter, day=r.day, status=r.status, **values, source="MES")
     for a in data.assignments:
         node(a.id, "Assignment", meter=a.meter, line=a.line, start=a.start, end=a.end, source="Roster")
-    for name in ("M7", "M8"):
+    for name in data.meters:
         node(name, "Meter")
     for name in ("A", "B"):
         node(name, "Line", plant="P1")
@@ -78,7 +78,7 @@ def graph(data: Evidence, style: Display) -> list[tuple[str, str, str]]:
 
 
 def linked(data: Evidence, style: Display, edges: bool) -> list[str]:
-    text = [v.DICTIONARY, v.MAP, v.CATALOG, v.ONTOLOGY, v.EDGE if edges else v.GRAPH]
+    text = [v.DICTIONARY, v.relationships(data.meters, False), v.CATALOG, v.ONTOLOGY, v.EDGE if edges else v.GRAPH]
     triples = graph(data, style)
     if edges:
         return text + [" ".join(t) for t in triples]
