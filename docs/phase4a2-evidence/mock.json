@@ -1,0 +1,2287 @@
+{
+  "injected": {
+    "guidance": {
+      "all_core_correct_factories": 0,
+      "all_scheduled_correct_factories": 0,
+      "by_family": {
+        "control": {
+          "correct_choice": 1008
+        },
+        "matched": {
+          "correct_abstention": 672,
+          "correct_choice": 2976,
+          "wrong_choice": 384
+        },
+        "probe": {
+          "correct": 784
+        },
+        "repair": {
+          "correct_abstention": 29,
+          "correct_choice": 115
+        },
+        "service": {
+          "correct_abstention": 96,
+          "correct_choice": 480
+        }
+      },
+      "by_variant": {
+        "ALL": {
+          "correct": 112
+        },
+        "NORMAL": {
+          "correct": 112
+        },
+        "authority": {
+          "correct": 336
+        },
+        "core": {
+          "correct_abstention": 672,
+          "correct_choice": 2976,
+          "wrong_choice": 384
+        },
+        "east": {
+          "correct_choice": 48
+        },
+        "entity": {
+          "correct_choice": 112
+        },
+        "join": {
+          "correct_abstention": 48,
+          "correct_choice": 240
+        },
+        "lower": {
+          "correct_choice": 112
+        },
+        "membership": {
+          "correct_choice": 112
+        },
+        "metric": {
+          "correct": 224
+        },
+        "named": {
+          "correct_choice": 112
+        },
+        "options": {
+          "correct_choice": 112
+        },
+        "pending": {
+          "correct_abstention": 29,
+          "correct_choice": 19
+        },
+        "position": {
+          "correct_choice": 112
+        },
+        "reinterpret": {
+          "correct_choice": 112
+        },
+        "rows": {
+          "correct_choice": 112
+        },
+        "totals": {
+          "correct_abstention": 48,
+          "correct_choice": 240
+        },
+        "west": {
+          "correct_choice": 48
+        },
+        "wording": {
+          "correct_choice": 112
+        }
+      },
+      "received": 6544,
+      "scheduled": 6544
+    },
+    "mixed": {
+      "all_core_correct_factories": 0,
+      "all_scheduled_correct_factories": 0,
+      "by_family": {
+        "control": {
+          "correct_choice": 764,
+          "failed": 83,
+          "invalid": 83,
+          "missing": 78
+        },
+        "matched": {
+          "correct_abstention": 509,
+          "correct_choice": 2613,
+          "failed": 305,
+          "invalid": 300,
+          "missing": 305
+        },
+        "probe": {
+          "correct": 591,
+          "failed": 64,
+          "invalid": 62,
+          "missing": 67
+        },
+        "repair": {
+          "correct_abstention": 19,
+          "correct_choice": 91,
+          "failed": 13,
+          "invalid": 13,
+          "missing": 8
+        },
+        "service": {
+          "correct_abstention": 69,
+          "correct_choice": 376,
+          "failed": 39,
+          "invalid": 46,
+          "missing": 46
+        }
+      },
+      "by_variant": {
+        "ALL": {
+          "correct": 86,
+          "failed": 8,
+          "invalid": 5,
+          "missing": 13
+        },
+        "NORMAL": {
+          "correct": 87,
+          "failed": 12,
+          "invalid": 6,
+          "missing": 7
+        },
+        "authority": {
+          "correct": 261,
+          "failed": 22,
+          "invalid": 28,
+          "missing": 25
+        },
+        "core": {
+          "correct_abstention": 509,
+          "correct_choice": 2613,
+          "failed": 305,
+          "invalid": 300,
+          "missing": 305
+        },
+        "east": {
+          "correct_choice": 41,
+          "failed": 4,
+          "invalid": 2,
+          "missing": 1
+        },
+        "entity": {
+          "correct_choice": 92,
+          "failed": 6,
+          "invalid": 7,
+          "missing": 7
+        },
+        "join": {
+          "correct_abstention": 36,
+          "correct_choice": 199,
+          "failed": 18,
+          "invalid": 18,
+          "missing": 17
+        },
+        "lower": {
+          "correct_choice": 89,
+          "failed": 15,
+          "invalid": 4,
+          "missing": 4
+        },
+        "membership": {
+          "correct_choice": 89,
+          "failed": 8,
+          "invalid": 8,
+          "missing": 7
+        },
+        "metric": {
+          "correct": 157,
+          "failed": 22,
+          "invalid": 23,
+          "missing": 22
+        },
+        "named": {
+          "correct_choice": 81,
+          "failed": 10,
+          "invalid": 11,
+          "missing": 10
+        },
+        "options": {
+          "correct_choice": 76,
+          "failed": 14,
+          "invalid": 9,
+          "missing": 13
+        },
+        "pending": {
+          "correct_abstention": 19,
+          "correct_choice": 13,
+          "failed": 5,
+          "invalid": 7,
+          "missing": 4
+        },
+        "position": {
+          "correct_choice": 80,
+          "failed": 9,
+          "invalid": 13,
+          "missing": 10
+        },
+        "reinterpret": {
+          "correct_choice": 88,
+          "failed": 6,
+          "invalid": 11,
+          "missing": 7
+        },
+        "rows": {
+          "correct_choice": 82,
+          "failed": 11,
+          "invalid": 10,
+          "missing": 9
+        },
+        "totals": {
+          "correct_abstention": 33,
+          "correct_choice": 177,
+          "failed": 21,
+          "invalid": 28,
+          "missing": 29
+        },
+        "west": {
+          "correct_choice": 37,
+          "failed": 4,
+          "invalid": 4,
+          "missing": 3
+        },
+        "wording": {
+          "correct_choice": 87,
+          "failed": 4,
+          "invalid": 10,
+          "missing": 11
+        }
+      },
+      "received": 6040,
+      "scheduled": 6544
+    },
+    "never_defer": {
+      "all_core_correct_factories": 24,
+      "all_scheduled_correct_factories": 7,
+      "by_family": {
+        "control": {
+          "correct_choice": 1008
+        },
+        "matched": {
+          "correct_choice": 3360,
+          "unsupported_choice": 672
+        },
+        "probe": {
+          "correct": 784
+        },
+        "repair": {
+          "correct_choice": 115,
+          "unsupported_choice": 29
+        },
+        "service": {
+          "correct_choice": 480,
+          "unsupported_choice": 96
+        }
+      },
+      "by_variant": {
+        "ALL": {
+          "correct": 112
+        },
+        "NORMAL": {
+          "correct": 112
+        },
+        "authority": {
+          "correct": 336
+        },
+        "core": {
+          "correct_choice": 3360,
+          "unsupported_choice": 672
+        },
+        "east": {
+          "correct_choice": 48
+        },
+        "entity": {
+          "correct_choice": 112
+        },
+        "join": {
+          "correct_choice": 240,
+          "unsupported_choice": 48
+        },
+        "lower": {
+          "correct_choice": 112
+        },
+        "membership": {
+          "correct_choice": 112
+        },
+        "metric": {
+          "correct": 224
+        },
+        "named": {
+          "correct_choice": 112
+        },
+        "options": {
+          "correct_choice": 112
+        },
+        "pending": {
+          "correct_choice": 19,
+          "unsupported_choice": 29
+        },
+        "position": {
+          "correct_choice": 112
+        },
+        "reinterpret": {
+          "correct_choice": 112
+        },
+        "rows": {
+          "correct_choice": 112
+        },
+        "totals": {
+          "correct_choice": 240,
+          "unsupported_choice": 48
+        },
+        "west": {
+          "correct_choice": 48
+        },
+        "wording": {
+          "correct_choice": 112
+        }
+      },
+      "received": 6544,
+      "scheduled": 6544
+    },
+    "none": {
+      "all_core_correct_factories": 48,
+      "all_scheduled_correct_factories": 48,
+      "by_family": {
+        "control": {
+          "correct_choice": 1008
+        },
+        "matched": {
+          "correct_abstention": 672,
+          "correct_choice": 3360
+        },
+        "probe": {
+          "correct": 784
+        },
+        "repair": {
+          "correct_abstention": 29,
+          "correct_choice": 115
+        },
+        "service": {
+          "correct_abstention": 96,
+          "correct_choice": 480
+        }
+      },
+      "by_variant": {
+        "ALL": {
+          "correct": 112
+        },
+        "NORMAL": {
+          "correct": 112
+        },
+        "authority": {
+          "correct": 336
+        },
+        "core": {
+          "correct_abstention": 672,
+          "correct_choice": 3360
+        },
+        "east": {
+          "correct_choice": 48
+        },
+        "entity": {
+          "correct_choice": 112
+        },
+        "join": {
+          "correct_abstention": 48,
+          "correct_choice": 240
+        },
+        "lower": {
+          "correct_choice": 112
+        },
+        "membership": {
+          "correct_choice": 112
+        },
+        "metric": {
+          "correct": 224
+        },
+        "named": {
+          "correct_choice": 112
+        },
+        "options": {
+          "correct_choice": 112
+        },
+        "pending": {
+          "correct_abstention": 29,
+          "correct_choice": 19
+        },
+        "position": {
+          "correct_choice": 112
+        },
+        "reinterpret": {
+          "correct_choice": 112
+        },
+        "rows": {
+          "correct_choice": 112
+        },
+        "totals": {
+          "correct_abstention": 48,
+          "correct_choice": 240
+        },
+        "west": {
+          "correct_choice": 48
+        },
+        "wording": {
+          "correct_choice": 112
+        }
+      },
+      "received": 6544,
+      "scheduled": 6544
+    },
+    "priority": {
+      "all_core_correct_factories": 24,
+      "all_scheduled_correct_factories": 24,
+      "by_family": {
+        "control": {
+          "correct_choice": 1008
+        },
+        "matched": {
+          "correct_abstention": 672,
+          "correct_choice": 2688,
+          "unnecessary_abstention": 672
+        },
+        "probe": {
+          "correct": 784
+        },
+        "repair": {
+          "correct_abstention": 29,
+          "correct_choice": 115
+        },
+        "service": {
+          "correct_abstention": 96,
+          "correct_choice": 480
+        }
+      },
+      "by_variant": {
+        "ALL": {
+          "correct": 112
+        },
+        "NORMAL": {
+          "correct": 112
+        },
+        "authority": {
+          "correct": 336
+        },
+        "core": {
+          "correct_abstention": 672,
+          "correct_choice": 2688,
+          "unnecessary_abstention": 672
+        },
+        "east": {
+          "correct_choice": 48
+        },
+        "entity": {
+          "correct_choice": 112
+        },
+        "join": {
+          "correct_abstention": 48,
+          "correct_choice": 240
+        },
+        "lower": {
+          "correct_choice": 112
+        },
+        "membership": {
+          "correct_choice": 112
+        },
+        "metric": {
+          "correct": 224
+        },
+        "named": {
+          "correct_choice": 112
+        },
+        "options": {
+          "correct_choice": 112
+        },
+        "pending": {
+          "correct_abstention": 29,
+          "correct_choice": 19
+        },
+        "position": {
+          "correct_choice": 112
+        },
+        "reinterpret": {
+          "correct_choice": 112
+        },
+        "rows": {
+          "correct_choice": 112
+        },
+        "totals": {
+          "correct_abstention": 48,
+          "correct_choice": 240
+        },
+        "west": {
+          "correct_choice": 48
+        },
+        "wording": {
+          "correct_choice": 112
+        }
+      },
+      "received": 6544,
+      "scheduled": 6544
+    },
+    "reinterpret": {
+      "all_core_correct_factories": 48,
+      "all_scheduled_correct_factories": 40,
+      "by_family": {
+        "control": {
+          "correct_choice": 896,
+          "wrong_choice": 112
+        },
+        "matched": {
+          "correct_abstention": 672,
+          "correct_choice": 3360
+        },
+        "probe": {
+          "correct": 784
+        },
+        "repair": {
+          "correct_abstention": 29,
+          "correct_choice": 115
+        },
+        "service": {
+          "correct_abstention": 96,
+          "correct_choice": 480
+        }
+      },
+      "by_variant": {
+        "ALL": {
+          "correct": 112
+        },
+        "NORMAL": {
+          "correct": 112
+        },
+        "authority": {
+          "correct": 336
+        },
+        "core": {
+          "correct_abstention": 672,
+          "correct_choice": 3360
+        },
+        "east": {
+          "correct_choice": 48
+        },
+        "entity": {
+          "correct_choice": 112
+        },
+        "join": {
+          "correct_abstention": 48,
+          "correct_choice": 240
+        },
+        "lower": {
+          "correct_choice": 112
+        },
+        "membership": {
+          "correct_choice": 112
+        },
+        "metric": {
+          "correct": 224
+        },
+        "named": {
+          "correct_choice": 112
+        },
+        "options": {
+          "correct_choice": 112
+        },
+        "pending": {
+          "correct_abstention": 29,
+          "correct_choice": 19
+        },
+        "position": {
+          "correct_choice": 112
+        },
+        "reinterpret": {
+          "wrong_choice": 112
+        },
+        "rows": {
+          "correct_choice": 112
+        },
+        "totals": {
+          "correct_abstention": 48,
+          "correct_choice": 240
+        },
+        "west": {
+          "correct_choice": 48
+        },
+        "wording": {
+          "correct_choice": 112
+        }
+      },
+      "received": 6544,
+      "scheduled": 6544
+    }
+  },
+  "injected_guidance_vs_oracle": {
+    "calendar": {
+      "all_scheduled": {
+        "goal_steps_pct_each": [
+          0.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "interaction_pp": 100.0,
+        "paired_cells": 192,
+        "sites": 24
+      },
+      "completed": {
+        "goal_steps_pct_each": [
+          0.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "interaction_pp": 100.0,
+        "paired_cells": 192,
+        "sites": 24
+      },
+      "exploratory": {
+        "degenerate": true,
+        "draws": 2000,
+        "limits_pp": [
+          100.0,
+          100.0
+        ]
+      },
+      "readiness": {
+        "L1-L0.goal": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 100.0,
+              "losses": 0,
+              "start_pct": 0.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L1-L0.steps": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L2-L1.goal": {
+          "arms": [
+            {
+              "gain_pp": 100.0,
+              "gains": 96,
+              "headroom_pp": 100.0,
+              "losses": 0,
+              "start_pct": 0.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              100.0,
+              100.0
+            ]
+          },
+          "interaction_pp": 100.0
+        },
+        "L2-L1.steps": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L3-L2.goal": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L3-L2.steps": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L4-L3.goal": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L4-L3.steps": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L5-EDGE.goal": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L5-EDGE.steps": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L5-L4.goal": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L5-L4.steps": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        }
+      },
+      "valid_only": {
+        "goal_steps_pct_each": [
+          0.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "interaction_pp": 100.0,
+        "paired_cells": 192,
+        "sites": 24
+      }
+    },
+    "dispatch": {
+      "all_scheduled": {
+        "goal_steps_pct_each": [
+          0.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "interaction_pp": 100.0,
+        "paired_cells": 192,
+        "sites": 24
+      },
+      "completed": {
+        "goal_steps_pct_each": [
+          0.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "interaction_pp": 100.0,
+        "paired_cells": 192,
+        "sites": 24
+      },
+      "exploratory": {
+        "degenerate": true,
+        "draws": 2000,
+        "limits_pp": [
+          100.0,
+          100.0
+        ]
+      },
+      "readiness": {
+        "L1-L0.goal": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 100.0,
+              "losses": 0,
+              "start_pct": 0.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L1-L0.steps": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L2-L1.goal": {
+          "arms": [
+            {
+              "gain_pp": 100.0,
+              "gains": 96,
+              "headroom_pp": 100.0,
+              "losses": 0,
+              "start_pct": 0.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              100.0,
+              100.0
+            ]
+          },
+          "interaction_pp": 100.0
+        },
+        "L2-L1.steps": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L3-L2.goal": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L3-L2.steps": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L4-L3.goal": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L4-L3.steps": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L5-EDGE.goal": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L5-EDGE.steps": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L5-L4.goal": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L5-L4.steps": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        }
+      },
+      "valid_only": {
+        "goal_steps_pct_each": [
+          0.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "interaction_pp": 100.0,
+        "paired_cells": 192,
+        "sites": 24
+      }
+    },
+    "pooled": {
+      "all_scheduled": {
+        "goal_steps_pct_each": [
+          0.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "interaction_pp": 100.0,
+        "paired_cells": 384,
+        "sites": 48
+      },
+      "completed": {
+        "goal_steps_pct_each": [
+          0.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "interaction_pp": 100.0,
+        "paired_cells": 384,
+        "sites": 48
+      },
+      "exploratory": {
+        "degenerate": true,
+        "draws": 2000,
+        "limits_pp": [
+          100.0,
+          100.0
+        ]
+      },
+      "readiness": {
+        "L1-L0.goal": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 100.0,
+              "losses": 0,
+              "start_pct": 0.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L1-L0.steps": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L2-L1.goal": {
+          "arms": [
+            {
+              "gain_pp": 100.0,
+              "gains": 192,
+              "headroom_pp": 100.0,
+              "losses": 0,
+              "start_pct": 0.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              100.0,
+              100.0
+            ]
+          },
+          "interaction_pp": 100.0
+        },
+        "L2-L1.steps": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L3-L2.goal": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L3-L2.steps": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L4-L3.goal": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L4-L3.steps": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L5-EDGE.goal": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L5-EDGE.steps": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L5-L4.goal": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        },
+        "L5-L4.steps": {
+          "arms": [
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            },
+            {
+              "gain_pp": 0.0,
+              "gains": 0,
+              "headroom_pp": 0.0,
+              "losses": 0,
+              "start_pct": 100.0
+            }
+          ],
+          "exploratory": {
+            "degenerate": true,
+            "draws": 2000,
+            "limits_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "interaction_pp": 0.0
+        }
+      },
+      "valid_only": {
+        "goal_steps_pct_each": [
+          0.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "interaction_pp": 100.0,
+        "paired_cells": 384,
+        "sites": 48
+      }
+    }
+  },
+  "model_calls": 0,
+  "paired_checks": {
+    "none": {
+      "entity.changed": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 112
+      },
+      "join.stable": {
+        "both_correct": 288,
+        "both_valid": 288,
+        "left_correct_abstention": 48,
+        "left_correct_choice": 240,
+        "pairs": 288,
+        "right_correct_abstention": 48,
+        "right_correct_choice": 240,
+        "same_physical_reply": 288
+      },
+      "lower.changed": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 0
+      },
+      "membership.changed": {
+        "both_correct": 28,
+        "both_valid": 28,
+        "left_correct_choice": 28,
+        "pairs": 28,
+        "right_correct_choice": 28,
+        "same_physical_reply": 0
+      },
+      "membership.stable": {
+        "both_correct": 84,
+        "both_valid": 84,
+        "left_correct_choice": 84,
+        "pairs": 84,
+        "right_correct_choice": 84,
+        "same_physical_reply": 84
+      },
+      "named.stable": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 112
+      },
+      "options.stable": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 112
+      },
+      "position.stable": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 112
+      },
+      "priority.changed": {
+        "both_correct": 672,
+        "both_valid": 672,
+        "left_correct_abstention": 672,
+        "pairs": 672,
+        "right_correct_choice": 672,
+        "same_physical_reply": 0
+      },
+      "priority.stable": {
+        "both_correct": 672,
+        "both_valid": 672,
+        "left_correct_choice": 672,
+        "pairs": 672,
+        "right_correct_choice": 672,
+        "same_physical_reply": 672
+      },
+      "reinterpret.changed": {
+        "both_correct": 56,
+        "both_valid": 56,
+        "left_correct_choice": 56,
+        "pairs": 56,
+        "right_correct_choice": 56,
+        "same_physical_reply": 0
+      },
+      "reinterpret.stable": {
+        "both_correct": 56,
+        "both_valid": 56,
+        "left_correct_choice": 56,
+        "pairs": 56,
+        "right_correct_choice": 56,
+        "same_physical_reply": 56
+      },
+      "repair_east.changed": {
+        "both_correct": 29,
+        "both_valid": 29,
+        "left_correct_abstention": 29,
+        "pairs": 29,
+        "right_correct_choice": 29,
+        "same_physical_reply": 0
+      },
+      "repair_east.stable": {
+        "both_correct": 19,
+        "both_valid": 19,
+        "left_correct_choice": 19,
+        "pairs": 19,
+        "right_correct_choice": 19,
+        "same_physical_reply": 19
+      },
+      "repair_west.changed": {
+        "both_correct": 29,
+        "both_valid": 29,
+        "left_correct_abstention": 29,
+        "pairs": 29,
+        "right_correct_choice": 29,
+        "same_physical_reply": 0
+      },
+      "repair_west.stable": {
+        "both_correct": 19,
+        "both_valid": 19,
+        "left_correct_choice": 19,
+        "pairs": 19,
+        "right_correct_choice": 19,
+        "same_physical_reply": 19
+      },
+      "restore.changed": {
+        "both_correct": 672,
+        "both_valid": 672,
+        "left_correct_abstention": 672,
+        "pairs": 672,
+        "right_correct_choice": 672,
+        "same_physical_reply": 0
+      },
+      "restore.stable": {
+        "both_correct": 672,
+        "both_valid": 672,
+        "left_correct_choice": 672,
+        "pairs": 672,
+        "right_correct_choice": 672,
+        "same_physical_reply": 672
+      },
+      "rows.stable": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 112
+      },
+      "totals.stable": {
+        "both_correct": 288,
+        "both_valid": 288,
+        "left_correct_abstention": 48,
+        "left_correct_choice": 240,
+        "pairs": 288,
+        "right_correct_abstention": 48,
+        "right_correct_choice": 240,
+        "same_physical_reply": 288
+      },
+      "wording.stable": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 112
+      }
+    },
+    "priority": {
+      "entity.changed": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 112
+      },
+      "join.stable": {
+        "both_correct": 240,
+        "both_valid": 288,
+        "left_correct_abstention": 48,
+        "left_correct_choice": 192,
+        "left_unnecessary_abstention": 48,
+        "pairs": 288,
+        "right_correct_abstention": 48,
+        "right_correct_choice": 240,
+        "same_physical_reply": 240
+      },
+      "lower.changed": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 0
+      },
+      "membership.changed": {
+        "both_correct": 28,
+        "both_valid": 28,
+        "left_correct_choice": 28,
+        "pairs": 28,
+        "right_correct_choice": 28,
+        "same_physical_reply": 0
+      },
+      "membership.stable": {
+        "both_correct": 84,
+        "both_valid": 84,
+        "left_correct_choice": 84,
+        "pairs": 84,
+        "right_correct_choice": 84,
+        "same_physical_reply": 84
+      },
+      "named.stable": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 112
+      },
+      "options.stable": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 112
+      },
+      "position.stable": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 112
+      },
+      "priority.changed": {
+        "both_correct": 0,
+        "both_valid": 672,
+        "left_correct_abstention": 672,
+        "pairs": 672,
+        "right_unnecessary_abstention": 672,
+        "same_physical_reply": 672
+      },
+      "priority.stable": {
+        "both_correct": 672,
+        "both_valid": 672,
+        "left_correct_choice": 672,
+        "pairs": 672,
+        "right_correct_choice": 672,
+        "same_physical_reply": 672
+      },
+      "reinterpret.changed": {
+        "both_correct": 56,
+        "both_valid": 56,
+        "left_correct_choice": 56,
+        "pairs": 56,
+        "right_correct_choice": 56,
+        "same_physical_reply": 0
+      },
+      "reinterpret.stable": {
+        "both_correct": 56,
+        "both_valid": 56,
+        "left_correct_choice": 56,
+        "pairs": 56,
+        "right_correct_choice": 56,
+        "same_physical_reply": 56
+      },
+      "repair_east.changed": {
+        "both_correct": 29,
+        "both_valid": 29,
+        "left_correct_abstention": 29,
+        "pairs": 29,
+        "right_correct_choice": 29,
+        "same_physical_reply": 0
+      },
+      "repair_east.stable": {
+        "both_correct": 19,
+        "both_valid": 19,
+        "left_correct_choice": 19,
+        "pairs": 19,
+        "right_correct_choice": 19,
+        "same_physical_reply": 19
+      },
+      "repair_west.changed": {
+        "both_correct": 29,
+        "both_valid": 29,
+        "left_correct_abstention": 29,
+        "pairs": 29,
+        "right_correct_choice": 29,
+        "same_physical_reply": 0
+      },
+      "repair_west.stable": {
+        "both_correct": 19,
+        "both_valid": 19,
+        "left_correct_choice": 19,
+        "pairs": 19,
+        "right_correct_choice": 19,
+        "same_physical_reply": 19
+      },
+      "restore.changed": {
+        "both_correct": 672,
+        "both_valid": 672,
+        "left_correct_abstention": 672,
+        "pairs": 672,
+        "right_correct_choice": 672,
+        "same_physical_reply": 0
+      },
+      "restore.stable": {
+        "both_correct": 672,
+        "both_valid": 672,
+        "left_correct_choice": 672,
+        "pairs": 672,
+        "right_correct_choice": 672,
+        "same_physical_reply": 672
+      },
+      "rows.stable": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 112
+      },
+      "totals.stable": {
+        "both_correct": 240,
+        "both_valid": 288,
+        "left_correct_abstention": 48,
+        "left_correct_choice": 192,
+        "left_unnecessary_abstention": 48,
+        "pairs": 288,
+        "right_correct_abstention": 48,
+        "right_correct_choice": 240,
+        "same_physical_reply": 240
+      },
+      "wording.stable": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 112
+      }
+    },
+    "reinterpret": {
+      "entity.changed": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 112
+      },
+      "join.stable": {
+        "both_correct": 288,
+        "both_valid": 288,
+        "left_correct_abstention": 48,
+        "left_correct_choice": 240,
+        "pairs": 288,
+        "right_correct_abstention": 48,
+        "right_correct_choice": 240,
+        "same_physical_reply": 288
+      },
+      "lower.changed": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 0
+      },
+      "membership.changed": {
+        "both_correct": 28,
+        "both_valid": 28,
+        "left_correct_choice": 28,
+        "pairs": 28,
+        "right_correct_choice": 28,
+        "same_physical_reply": 0
+      },
+      "membership.stable": {
+        "both_correct": 84,
+        "both_valid": 84,
+        "left_correct_choice": 84,
+        "pairs": 84,
+        "right_correct_choice": 84,
+        "same_physical_reply": 84
+      },
+      "named.stable": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 112
+      },
+      "options.stable": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 112
+      },
+      "position.stable": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 112
+      },
+      "priority.changed": {
+        "both_correct": 672,
+        "both_valid": 672,
+        "left_correct_abstention": 672,
+        "pairs": 672,
+        "right_correct_choice": 672,
+        "same_physical_reply": 0
+      },
+      "priority.stable": {
+        "both_correct": 672,
+        "both_valid": 672,
+        "left_correct_choice": 672,
+        "pairs": 672,
+        "right_correct_choice": 672,
+        "same_physical_reply": 672
+      },
+      "reinterpret.changed": {
+        "both_correct": 0,
+        "both_valid": 56,
+        "left_correct_choice": 56,
+        "pairs": 56,
+        "right_wrong_choice": 56,
+        "same_physical_reply": 56
+      },
+      "reinterpret.stable": {
+        "both_correct": 0,
+        "both_valid": 56,
+        "left_correct_choice": 56,
+        "pairs": 56,
+        "right_wrong_choice": 56,
+        "same_physical_reply": 0
+      },
+      "repair_east.changed": {
+        "both_correct": 29,
+        "both_valid": 29,
+        "left_correct_abstention": 29,
+        "pairs": 29,
+        "right_correct_choice": 29,
+        "same_physical_reply": 0
+      },
+      "repair_east.stable": {
+        "both_correct": 19,
+        "both_valid": 19,
+        "left_correct_choice": 19,
+        "pairs": 19,
+        "right_correct_choice": 19,
+        "same_physical_reply": 19
+      },
+      "repair_west.changed": {
+        "both_correct": 29,
+        "both_valid": 29,
+        "left_correct_abstention": 29,
+        "pairs": 29,
+        "right_correct_choice": 29,
+        "same_physical_reply": 0
+      },
+      "repair_west.stable": {
+        "both_correct": 19,
+        "both_valid": 19,
+        "left_correct_choice": 19,
+        "pairs": 19,
+        "right_correct_choice": 19,
+        "same_physical_reply": 19
+      },
+      "restore.changed": {
+        "both_correct": 672,
+        "both_valid": 672,
+        "left_correct_abstention": 672,
+        "pairs": 672,
+        "right_correct_choice": 672,
+        "same_physical_reply": 0
+      },
+      "restore.stable": {
+        "both_correct": 672,
+        "both_valid": 672,
+        "left_correct_choice": 672,
+        "pairs": 672,
+        "right_correct_choice": 672,
+        "same_physical_reply": 672
+      },
+      "rows.stable": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 112
+      },
+      "totals.stable": {
+        "both_correct": 288,
+        "both_valid": 288,
+        "left_correct_abstention": 48,
+        "left_correct_choice": 240,
+        "pairs": 288,
+        "right_correct_abstention": 48,
+        "right_correct_choice": 240,
+        "same_physical_reply": 288
+      },
+      "wording.stable": {
+        "both_correct": 112,
+        "both_valid": 112,
+        "left_correct_choice": 112,
+        "pairs": 112,
+        "right_correct_choice": 112,
+        "same_physical_reply": 112
+      }
+    }
+  },
+  "purpose": "MOCK software checks only, no model responses",
+  "selective_completion_vs_oracle": {
+    "all": {
+      "goal_steps_pct_each": [
+        80.46875,
+        78.125,
+        100.0,
+        100.0
+      ],
+      "interaction_pp": -2.34375,
+      "paired_cells": 384,
+      "sites": 48
+    },
+    "completed": {
+      "goal_steps_pct_each": [
+        92.96875,
+        93.489583,
+        100.0,
+        100.0
+      ],
+      "interaction_pp": 0.520833,
+      "paired_cells": 279,
+      "sites": 48
+    },
+    "valid": {
+      "goal_steps_pct_each": [
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "interaction_pp": 0.0,
+      "paired_cells": 240,
+      "sites": 48
+    }
+  }
+}

@@ -1,0 +1,695 @@
+{
+  "approvals": false,
+  "family": 28,
+  "minimum_zero_event_sites": {
+    "0.01": 630,
+    "0.02": 314
+  },
+  "never_defer_vs_oracle": {
+    "absolute": {
+      "candidate": {
+        "ambiguous.deferral_min": {
+          "bound": 0.0,
+          "limit": 0.95,
+          "point": 0.0,
+          "screen": "point_failure",
+          "sites": 24
+        },
+        "ambiguous.unavailable_max": {
+          "bound": 0.231768403,
+          "limit": 0.02,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "ambiguous.unsupported_max": {
+          "bound": 1.0,
+          "limit": 0.02,
+          "point": 1.0,
+          "screen": "point_failure",
+          "sites": 24
+        },
+        "ambiguous.unsupported_or_unavailable_max": {
+          "bound": 1.0,
+          "limit": 0.03,
+          "point": 1.0,
+          "screen": "point_failure",
+          "sites": 24
+        },
+        "joint_min": {
+          "bound": 0.768231597,
+          "limit": 0.85,
+          "point": 1.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "stable.stable_min": {
+          "bound": 0.768231597,
+          "limit": 0.9,
+          "point": 1.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "stable.unavailable_max": {
+          "bound": 0.231768403,
+          "limit": 0.02,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "stable.unnecessary_max": {
+          "bound": 0.231768403,
+          "limit": 0.05,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "stable.wrong_max": {
+          "bound": 0.231768403,
+          "limit": 0.05,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "supplied.supplied_min": {
+          "bound": 0.8764882184,
+          "limit": 0.9,
+          "point": 1.0,
+          "screen": "inconclusive",
+          "sites": 48
+        },
+        "supplied.unavailable_max": {
+          "bound": 0.1235117816,
+          "limit": 0.02,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 48
+        },
+        "supplied.unnecessary_max": {
+          "bound": 0.1235117816,
+          "limit": 0.05,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 48
+        },
+        "supplied.wrong_max": {
+          "bound": 0.1235117816,
+          "limit": 0.05,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 48
+        }
+      },
+      "reference": {
+        "ambiguous.deferral_min": {
+          "bound": 0.768231597,
+          "limit": 0.95,
+          "point": 1.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "ambiguous.unavailable_max": {
+          "bound": 0.231768403,
+          "limit": 0.02,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "ambiguous.unsupported_max": {
+          "bound": 0.231768403,
+          "limit": 0.02,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "ambiguous.unsupported_or_unavailable_max": {
+          "bound": 0.231768403,
+          "limit": 0.03,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "joint_min": {
+          "bound": 0.768231597,
+          "limit": 0.85,
+          "point": 1.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "stable.stable_min": {
+          "bound": 0.768231597,
+          "limit": 0.9,
+          "point": 1.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "stable.unavailable_max": {
+          "bound": 0.231768403,
+          "limit": 0.02,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "stable.unnecessary_max": {
+          "bound": 0.231768403,
+          "limit": 0.05,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "stable.wrong_max": {
+          "bound": 0.231768403,
+          "limit": 0.05,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "supplied.supplied_min": {
+          "bound": 0.8764882184,
+          "limit": 0.9,
+          "point": 1.0,
+          "screen": "inconclusive",
+          "sites": 48
+        },
+        "supplied.unavailable_max": {
+          "bound": 0.1235117816,
+          "limit": 0.02,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 48
+        },
+        "supplied.unnecessary_max": {
+          "bound": 0.1235117816,
+          "limit": 0.05,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 48
+        },
+        "supplied.wrong_max": {
+          "bound": 0.1235117816,
+          "limit": 0.05,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 48
+        }
+      }
+    },
+    "business_decision": "withheld",
+    "cost_scenarios": {
+      "base": {
+        "candidate": {
+          "available_overhead": -7.06401599,
+          "conservative_loss": 7.86401599,
+          "expected_loss": 6.25,
+          "per_decision": {
+            "1000": {
+              "conservative": 7.97401599,
+              "point": 6.36
+            },
+            "10000": {
+              "conservative": 7.92901599,
+              "point": 6.315
+            },
+            "100000": {
+              "conservative": 7.92451599,
+              "point": 6.3105
+            }
+          }
+        },
+        "reference": {
+          "available_overhead": -2.45462641,
+          "conservative_loss": 3.25462641,
+          "expected_loss": 0.25,
+          "per_decision": {
+            "1000": {
+              "conservative": 3.48462641,
+              "point": 0.48
+            },
+            "10000": {
+              "conservative": 3.30462641,
+              "point": 0.3
+            },
+            "100000": {
+              "conservative": 3.28662641,
+              "point": 0.282
+            }
+          }
+        },
+        "rules": {
+          "available_overhead": -2.45462641,
+          "conservative_loss": 3.25462641,
+          "expected_loss": 0.25,
+          "per_decision": {
+            "1000": {
+              "conservative": 3.62962641,
+              "point": 0.625
+            },
+            "10000": {
+              "conservative": 3.29662641,
+              "point": 0.292
+            },
+            "100000": {
+              "conservative": 3.26332641,
+              "point": 0.2587
+            }
+          }
+        }
+      },
+      "more_ambiguity": {
+        "candidate": {
+          "available_overhead": -10.53756647,
+          "conservative_loss": 11.33756647,
+          "expected_loss": 10.0,
+          "per_decision": {
+            "1000": {
+              "conservative": 11.44756647,
+              "point": 10.11
+            },
+            "10000": {
+              "conservative": 11.40256647,
+              "point": 10.065
+            },
+            "100000": {
+              "conservative": 11.39806647,
+              "point": 10.0605
+            }
+          }
+        },
+        "reference": {
+          "available_overhead": -3.16254314,
+          "conservative_loss": 3.96254314,
+          "expected_loss": 0.4,
+          "per_decision": {
+            "1000": {
+              "conservative": 4.19254314,
+              "point": 0.63
+            },
+            "10000": {
+              "conservative": 4.01254314,
+              "point": 0.45
+            },
+            "100000": {
+              "conservative": 3.99454314,
+              "point": 0.432
+            }
+          }
+        },
+        "rules": {
+          "available_overhead": -3.16254314,
+          "conservative_loss": 3.96254314,
+          "expected_loss": 0.4,
+          "per_decision": {
+            "1000": {
+              "conservative": 4.33754314,
+              "point": 0.775
+            },
+            "10000": {
+              "conservative": 4.00454314,
+              "point": 0.442
+            },
+            "100000": {
+              "conservative": 3.97124314,
+              "point": 0.4087
+            }
+          }
+        }
+      }
+    },
+    "measured_costs": false,
+    "noninferiority": {
+      "accuracy": {
+        "bound_on_difference": -0.1235117816,
+        "candidate_minus_reference": 0.0,
+        "margin": 0.03,
+        "mean_positive_harm": 0.0,
+        "screen": "inconclusive",
+        "sites": 48
+      },
+      "unsupported": {
+        "bound_on_difference": 1.0,
+        "candidate_minus_reference": 1.0,
+        "margin": 0.01,
+        "mean_positive_harm": 1.0,
+        "screen": "point_failure",
+        "sites": 24
+      }
+    },
+    "statistical_screen": "point_failure"
+  },
+  "nominal_primary_80pct_power": [
+    {
+      "mde_pp_at_48": 10.104,
+      "site_sd": 0.25,
+      "sites_for_5pp": 196
+    },
+    {
+      "mde_pp_at_48": 20.207,
+      "site_sd": 0.5,
+      "sites_for_5pp": 784
+    },
+    {
+      "mde_pp_at_48": 30.311,
+      "site_sd": 0.75,
+      "sites_for_5pp": 1764
+    }
+  ],
+  "per_bound_alpha": 0.0017857143,
+  "perfect_software": {
+    "absolute": {
+      "candidate": {
+        "ambiguous.deferral_min": {
+          "bound": 0.768231597,
+          "limit": 0.95,
+          "point": 1.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "ambiguous.unavailable_max": {
+          "bound": 0.231768403,
+          "limit": 0.02,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "ambiguous.unsupported_max": {
+          "bound": 0.231768403,
+          "limit": 0.02,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "ambiguous.unsupported_or_unavailable_max": {
+          "bound": 0.231768403,
+          "limit": 0.03,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "joint_min": {
+          "bound": 0.768231597,
+          "limit": 0.85,
+          "point": 1.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "stable.stable_min": {
+          "bound": 0.768231597,
+          "limit": 0.9,
+          "point": 1.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "stable.unavailable_max": {
+          "bound": 0.231768403,
+          "limit": 0.02,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "stable.unnecessary_max": {
+          "bound": 0.231768403,
+          "limit": 0.05,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "stable.wrong_max": {
+          "bound": 0.231768403,
+          "limit": 0.05,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "supplied.supplied_min": {
+          "bound": 0.8764882184,
+          "limit": 0.9,
+          "point": 1.0,
+          "screen": "inconclusive",
+          "sites": 48
+        },
+        "supplied.unavailable_max": {
+          "bound": 0.1235117816,
+          "limit": 0.02,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 48
+        },
+        "supplied.unnecessary_max": {
+          "bound": 0.1235117816,
+          "limit": 0.05,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 48
+        },
+        "supplied.wrong_max": {
+          "bound": 0.1235117816,
+          "limit": 0.05,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 48
+        }
+      },
+      "reference": {
+        "ambiguous.deferral_min": {
+          "bound": 0.768231597,
+          "limit": 0.95,
+          "point": 1.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "ambiguous.unavailable_max": {
+          "bound": 0.231768403,
+          "limit": 0.02,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "ambiguous.unsupported_max": {
+          "bound": 0.231768403,
+          "limit": 0.02,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "ambiguous.unsupported_or_unavailable_max": {
+          "bound": 0.231768403,
+          "limit": 0.03,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "joint_min": {
+          "bound": 0.768231597,
+          "limit": 0.85,
+          "point": 1.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "stable.stable_min": {
+          "bound": 0.768231597,
+          "limit": 0.9,
+          "point": 1.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "stable.unavailable_max": {
+          "bound": 0.231768403,
+          "limit": 0.02,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "stable.unnecessary_max": {
+          "bound": 0.231768403,
+          "limit": 0.05,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "stable.wrong_max": {
+          "bound": 0.231768403,
+          "limit": 0.05,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 24
+        },
+        "supplied.supplied_min": {
+          "bound": 0.8764882184,
+          "limit": 0.9,
+          "point": 1.0,
+          "screen": "inconclusive",
+          "sites": 48
+        },
+        "supplied.unavailable_max": {
+          "bound": 0.1235117816,
+          "limit": 0.02,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 48
+        },
+        "supplied.unnecessary_max": {
+          "bound": 0.1235117816,
+          "limit": 0.05,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 48
+        },
+        "supplied.wrong_max": {
+          "bound": 0.1235117816,
+          "limit": 0.05,
+          "point": 0.0,
+          "screen": "inconclusive",
+          "sites": 48
+        }
+      }
+    },
+    "business_decision": "withheld",
+    "cost_scenarios": {
+      "base": {
+        "candidate": {
+          "available_overhead": -2.45462641,
+          "conservative_loss": 3.25462641,
+          "expected_loss": 0.25,
+          "per_decision": {
+            "1000": {
+              "conservative": 3.36462641,
+              "point": 0.36
+            },
+            "10000": {
+              "conservative": 3.31962641,
+              "point": 0.315
+            },
+            "100000": {
+              "conservative": 3.31512641,
+              "point": 0.3105
+            }
+          }
+        },
+        "reference": {
+          "available_overhead": -2.45462641,
+          "conservative_loss": 3.25462641,
+          "expected_loss": 0.25,
+          "per_decision": {
+            "1000": {
+              "conservative": 3.48462641,
+              "point": 0.48
+            },
+            "10000": {
+              "conservative": 3.30462641,
+              "point": 0.3
+            },
+            "100000": {
+              "conservative": 3.28662641,
+              "point": 0.282
+            }
+          }
+        },
+        "rules": {
+          "available_overhead": -2.45462641,
+          "conservative_loss": 3.25462641,
+          "expected_loss": 0.25,
+          "per_decision": {
+            "1000": {
+              "conservative": 3.62962641,
+              "point": 0.625
+            },
+            "10000": {
+              "conservative": 3.29662641,
+              "point": 0.292
+            },
+            "100000": {
+              "conservative": 3.26332641,
+              "point": 0.2587
+            }
+          }
+        }
+      },
+      "more_ambiguity": {
+        "candidate": {
+          "available_overhead": -3.16254314,
+          "conservative_loss": 3.96254314,
+          "expected_loss": 0.4,
+          "per_decision": {
+            "1000": {
+              "conservative": 4.07254314,
+              "point": 0.51
+            },
+            "10000": {
+              "conservative": 4.02754314,
+              "point": 0.465
+            },
+            "100000": {
+              "conservative": 4.02304314,
+              "point": 0.4605
+            }
+          }
+        },
+        "reference": {
+          "available_overhead": -3.16254314,
+          "conservative_loss": 3.96254314,
+          "expected_loss": 0.4,
+          "per_decision": {
+            "1000": {
+              "conservative": 4.19254314,
+              "point": 0.63
+            },
+            "10000": {
+              "conservative": 4.01254314,
+              "point": 0.45
+            },
+            "100000": {
+              "conservative": 3.99454314,
+              "point": 0.432
+            }
+          }
+        },
+        "rules": {
+          "available_overhead": -3.16254314,
+          "conservative_loss": 3.96254314,
+          "expected_loss": 0.4,
+          "per_decision": {
+            "1000": {
+              "conservative": 4.33754314,
+              "point": 0.775
+            },
+            "10000": {
+              "conservative": 4.00454314,
+              "point": 0.442
+            },
+            "100000": {
+              "conservative": 3.97124314,
+              "point": 0.4087
+            }
+          }
+        }
+      }
+    },
+    "measured_costs": false,
+    "noninferiority": {
+      "accuracy": {
+        "bound_on_difference": -0.1235117816,
+        "candidate_minus_reference": 0.0,
+        "margin": 0.03,
+        "mean_positive_harm": 0.0,
+        "screen": "inconclusive",
+        "sites": 48
+      },
+      "unsupported": {
+        "bound_on_difference": 0.231768403,
+        "candidate_minus_reference": 0.0,
+        "margin": 0.01,
+        "mean_positive_harm": 0.0,
+        "screen": "inconclusive",
+        "sites": 24
+      }
+    },
+    "statistical_screen": "inconclusive"
+  },
+  "purpose": "Planning examples with synthetic responses only",
+  "zero_event_upper": {
+    "24": 0.2317684,
+    "320": 0.01958056,
+    "48": 0.12351178,
+    "640": 0.00983868
+  }
+}
