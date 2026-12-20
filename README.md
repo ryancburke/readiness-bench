@@ -12,7 +12,25 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
-## Phase 4B · Local calibration complete
+## Phase 4B.1 · Final Qwen calibration
+
+**Hold Phase 4C.** All 128 local calls completed. With the energy question,
+Qwen 4B solved 6/8 tables and Qwen 14B solved 3/8. Each needed seven
+complete tables. The same models each solved 8/8 on generic wording with
+the same values, row orders, answer options and input token counts.
+Every energy error occurred when asked for the higher value.
+
+The original non-thinking 14B configuration failed twice. Retain the 4B
+historical baseline with its new miss recorded. Review a new comparison
+before authorising further inference. This calibration measured sensitivity
+to presentation. The investment question remains open.
+
+[Findings and decision](docs/phase4b1-results.md) ·
+[Frozen design](docs/phase4b1-plan.md) ·
+[Recordings](docs/phase4b1-evidence/) ·
+[Offline replay](docs/phase4b1-replay.md)
+
+## Phase 4B · Original local calibration
 
 **Hold Phase 4C.** All 288 generation requests finished on the three
 existing local models. On plain rates Qwen 4B solved 7/8 tables,
