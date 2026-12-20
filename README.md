@@ -25,6 +25,11 @@ The rates were already calculated. These results show sensitivity to
 how the decision is presented. The effect of investing in better data
 preparation remains open. Keep 4B as the historical baseline.
 
+The [critical review](docs/phase4c0-critical-review.md) shows how
+filtering on an easier task changed the apparent model ranking in
+Phase 3F. It proposes a separate exploratory design with a fixed
+model list. The original qualification decision stands.
+
 [Findings and decision](docs/phase4c0-results.md) ·
 [Frozen design](docs/phase4c0-plan.md) ·
 [Recordings](docs/phase4c0-evidence/) ·

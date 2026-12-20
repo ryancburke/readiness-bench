@@ -1,0 +1,277 @@
+{
+  "phase3f_retrospective": {
+    "all_supplied": {
+      "both_policies": 48,
+      "cells": 96,
+      "factories": 48,
+      "models": {
+        "14b": {
+          "component_vs_combined": {
+            "both_and_combined_right": 16,
+            "both_and_combined_wrong": 5,
+            "one_or_neither_and_combined_right": 33,
+            "one_or_neither_and_combined_wrong": 42
+          },
+          "correct": {
+            "compact": 49,
+            "guided": 44,
+            "route": 94,
+            "single": 22,
+            "totals": 53
+          }
+        },
+        "4b": {
+          "component_vs_combined": {
+            "both_and_combined_right": 26,
+            "both_and_combined_wrong": 15,
+            "one_or_neither_and_combined_right": 19,
+            "one_or_neither_and_combined_wrong": 36
+          },
+          "correct": {
+            "compact": 45,
+            "guided": 44,
+            "route": 79,
+            "single": 49,
+            "totals": 53
+          }
+        },
+        "gemma": {
+          "component_vs_combined": {
+            "both_and_combined_right": 64,
+            "both_and_combined_wrong": 26,
+            "one_or_neither_and_combined_right": 1,
+            "one_or_neither_and_combined_wrong": 5
+          },
+          "correct": {
+            "compact": 65,
+            "guided": 56,
+            "route": 96,
+            "single": 90,
+            "totals": 50
+          }
+        }
+      },
+      "policies": {
+        "ALL": 48,
+        "NORMAL": 48
+      }
+    },
+    "all_three_correct_on_single": {
+      "both_policies": 1,
+      "cells": 14,
+      "factories": 13,
+      "models": {
+        "14b": {
+          "component_vs_combined": {
+            "both_and_combined_right": 10,
+            "both_and_combined_wrong": 4
+          },
+          "correct": {
+            "compact": 10,
+            "guided": 10,
+            "route": 14,
+            "single": 14,
+            "totals": 13
+          }
+        },
+        "4b": {
+          "component_vs_combined": {
+            "both_and_combined_right": 6,
+            "both_and_combined_wrong": 5,
+            "one_or_neither_and_combined_right": 1,
+            "one_or_neither_and_combined_wrong": 2
+          },
+          "correct": {
+            "compact": 7,
+            "guided": 10,
+            "route": 11,
+            "single": 14,
+            "totals": 8
+          }
+        },
+        "gemma": {
+          "component_vs_combined": {
+            "both_and_combined_right": 10,
+            "both_and_combined_wrong": 4
+          },
+          "correct": {
+            "compact": 10,
+            "guided": 8,
+            "route": 14,
+            "single": 14,
+            "totals": 9
+          }
+        }
+      },
+      "policies": {
+        "ALL": 13,
+        "NORMAL": 1
+      }
+    },
+    "complement": {
+      "both_policies": 35,
+      "cells": 82,
+      "factories": 47,
+      "models": {
+        "14b": {
+          "component_vs_combined": {
+            "both_and_combined_right": 6,
+            "both_and_combined_wrong": 1,
+            "one_or_neither_and_combined_right": 33,
+            "one_or_neither_and_combined_wrong": 42
+          },
+          "correct": {
+            "compact": 39,
+            "guided": 34,
+            "route": 80,
+            "single": 8,
+            "totals": 40
+          }
+        },
+        "4b": {
+          "component_vs_combined": {
+            "both_and_combined_right": 20,
+            "both_and_combined_wrong": 10,
+            "one_or_neither_and_combined_right": 18,
+            "one_or_neither_and_combined_wrong": 34
+          },
+          "correct": {
+            "compact": 38,
+            "guided": 34,
+            "route": 68,
+            "single": 35,
+            "totals": 45
+          }
+        },
+        "gemma": {
+          "component_vs_combined": {
+            "both_and_combined_right": 54,
+            "both_and_combined_wrong": 22,
+            "one_or_neither_and_combined_right": 1,
+            "one_or_neither_and_combined_wrong": 5
+          },
+          "correct": {
+            "compact": 55,
+            "guided": 48,
+            "route": 82,
+            "single": 76,
+            "totals": 41
+          }
+        }
+      },
+      "policies": {
+        "ALL": 35,
+        "NORMAL": 47
+      }
+    }
+  },
+  "phase4a4_design_only": {
+    "allocation": {
+      "answers": {
+        "A": 96,
+        "B": 96,
+        "NONE": 96,
+        "REVIEW": 96
+      },
+      "input_token_changes_4b": {
+        "L3_minus_L2": [
+          -5
+        ],
+        "L4_minus_L2": [
+          3
+        ],
+        "L4_minus_L3": [
+          8
+        ]
+      },
+      "question_counts": {
+        "For this period, which facility should receive the single investigation slot to maximise expected net benefit?": 192,
+        "Which facility should receive the single investigation slot to maximise expected net benefit?": 192
+      },
+      "single_world_two_eligible_positive": 96,
+      "states": 384,
+      "units": 48
+    },
+    "anchor": {
+      "answers": {
+        "A": 120,
+        "B": 120,
+        "INSUFFICIENT": 48
+      },
+      "input_token_changes_4b": {
+        "L3_minus_L2": [
+          -2
+        ],
+        "L4_minus_L2": [
+          7
+        ],
+        "L4_minus_L3": [
+          9
+        ]
+      },
+      "question_counts": {
+        "For this period, which production line has the higher official energy intensity (total eligible kWh divided by total eligible kg)?": 144,
+        "Which production line has the higher official energy intensity (total eligible kWh divided by total eligible kg)?": 144
+      },
+      "same_winner_all_four_supplied": 24,
+      "states": 288,
+      "units": 48
+    }
+  },
+  "phase4c0": {
+    "observed": {
+      "4b": {
+        "generic": {
+          "both_row_orders_of_8": {
+            "higher": 8,
+            "lower": 8
+          },
+          "complete_of_8": 8,
+          "correct_of_16": {
+            "higher": 16,
+            "lower": 16
+          }
+        },
+        "plain": {
+          "both_row_orders_of_8": {
+            "higher": 6,
+            "lower": 7
+          },
+          "complete_of_8": 5,
+          "correct_of_16": {
+            "higher": 13,
+            "lower": 15
+          }
+        }
+      },
+      "9b": {
+        "generic": {
+          "both_row_orders_of_8": {
+            "higher": 8,
+            "lower": 8
+          },
+          "complete_of_8": 8,
+          "correct_of_16": {
+            "higher": 16,
+            "lower": 16
+          }
+        },
+        "plain": {
+          "both_row_orders_of_8": {
+            "higher": 1,
+            "lower": 8
+          },
+          "complete_of_8": 1,
+          "correct_of_16": {
+            "higher": 5,
+            "lower": 16
+          }
+        }
+      }
+    },
+    "string_comparison_control": {
+      "correct": 64,
+      "prompts": 64
+    }
+  }
+}
