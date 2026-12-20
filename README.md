@@ -12,18 +12,33 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
-## Phase 4A.4 · Review before Phase 4B
+## Phase 4B · Local calibration complete
 
-The [Phase 4A exit review](docs/phase4a4-critical-review.md) recommends
-closing development and considering a separate calibration. It shows
+**Hold Phase 4C.** All 288 generation requests finished on the three
+existing local models. On plain rates Qwen 4B solved 7/8 tables,
+Qwen 14B solved 2/8 and Gemma 12B solved 6/8. Each Qwen needed seven
+tables correct in both directions and both row orders. Gemma was a
+separate transfer check. Qwen 14B found the lower rate 16/16 times
+and the higher rate 7/16 times. This makes its final comparison a
+potential confound in any estimate of the value of preparation.
+
+[Findings and decision](docs/phase4b-results.md) ·
+[Frozen design](docs/phase4b-plan.md) ·
+[Recordings](docs/phase4b-evidence/) ·
+[Offline replay](docs/phase4b-replay.md)
+
+## Phase 4A.4 · Development closed
+
+The [Phase 4A exit review](docs/phase4a4-critical-review.md) supported
+closing development before the separate calibration. It shows
 how equal error rates can conceal ineligible investments and where a
 correct facility choice can hide missing arithmetic.
 
-**Offline checks complete. Inference remains on hold.** The
+**Offline checks complete. L0–L5 inference remains on hold.** The
 [24-pair review](docs/phase4a4-review.md) tests whether the right decision
 depends on the actual plant rule, applicable metric, contract paths and
 installed equipment. The two tasks reuse 48 factories and 48 portfolios.
-All 28,872 references reproduce. No new model or reader data were collected.
+All 28,872 references reproduce. Phase 4A collected no model or reader data.
 
 The [analysis plan](docs/phase4a4-analysis.md) separates the guidance question,
 the value of preparation and the proposed model substitution. The three

@@ -16,10 +16,14 @@ python3 -B -m readiness_bench.phase4b compare "$review/panel" "$evidence" > "$re
 cmp "$review/comparison.json" "$evidence/comparison.json"
 python3 -B tests/phase4b_independent.py "$review/panel/prompts.jsonl" "$evidence" > "$review/independent.json"
 cmp "$review/independent.json" "$evidence/independent.json"
+python3 -B -m tests.phase4b_matched "$review/panel/prompts.jsonl" "$evidence" > "$review/matched.json"
+cmp "$review/matched.json" "$evidence/matched.json"
 python3 -m unittest -v tests.test_phase4b tests.test_phase4b_archive
 ~~~
 
 Successful comparisons are silent. Run `python3 -m unittest -v` for the whole repository. The tests use temporary directories, saved responses and synthetic fault injection. No test calls a model.
+
+The [additional matched check](../tests/phase4b_matched.py) was written after the scores were known. It masks only the displayed decimals and checks for exactly two opposite targets per group. Its one-based row numbers identify the member requiring A and the member requiring B. It is separate from the locked comparison.
 
 ## How to inspect one answer
 
@@ -41,3 +45,14 @@ done
 ~~~
 
 Each portable folder holds the original run manifest including device, model revision, runtime, native receipts and driver code hashes, the unedited replies, elapsed time, score and composite digest. Raw ledgers remain local. Fingerprints detect changes relative to this record. They cannot independently establish provenance or guarantee identical greedy outputs on a different runtime or device.
+
+## Local preservation check
+
+The original workspace retained the pre-run list of 5,445 historical run files including 21 ledger files. Its SHA-256 digest and the three new ledger digests are below. The list excludes model assets, virtual environments, caches, symlinks, system metadata and the new Phase 4B directory. Worker validation separately checks the installed model files. The historical contents matched after collection and testing. The portable replay above does not require these machine-local files.
+
+~~~text
+2908c68ca69330c0e179ae19e380d809ded9ab931da35444eca1f6c58449e84a  runs/phase4b/history.json
+9fecdc83c13bbb69db9ce8bc7d59a523716822fe5deae414eb23aa2c68bdbef4  runs/phase4b/observed-4b/ledger.sqlite
+bb0b59dbc76d6097230ee96727242c32811a8102b4b94d180d3c2cdf726c7854  runs/phase4b/observed-14b/ledger.sqlite
+432fe8edca3f4fea42cb565d272632e6d206f70d5356173df2146ef0abf395a4  runs/phase4b/observed-gemma/ledger.sqlite
+~~~
