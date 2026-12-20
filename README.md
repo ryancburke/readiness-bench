@@ -12,7 +12,13 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
-## Phase 4B.1 · Final Qwen calibration
+## Phase 4B.1 · Closed
+
+The [closure record](docs/phase4b1-closure.md) retains Qwen3 4B Instruct
+2507 as the historical baseline and retires the tested non-thinking
+Qwen3 14B from the proposed primary comparison. The
+[Phase 4C proposal](docs/phase4c-proposal.md) describes a candidate and
+a paired test of readiness and business wording. It awaits review.
 
 **Hold Phase 4C.** All 128 local calls completed. With the energy question,
 Qwen 4B solved 6/8 tables and Qwen 14B solved 3/8. Each needed seven
@@ -20,10 +26,8 @@ complete tables. The same models each solved 8/8 on generic wording with
 the same values, row orders, answer options and input token counts.
 Every energy error occurred when asked for the higher value.
 
-The original non-thinking 14B configuration failed twice. Retain the 4B
-historical baseline with its new miss recorded. Review a new comparison
-before authorising further inference. This calibration measured sensitivity
-to presentation. The investment question remains open.
+This calibration measured sensitivity to presentation. The investment
+question remains open.
 
 [Findings and decision](docs/phase4b1-results.md) ·
 [Frozen design](docs/phase4b1-plan.md) ·
