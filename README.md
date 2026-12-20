@@ -12,13 +12,31 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 4C.0 · Local qualification complete
+
+**Hold Phase 4C.1 for review.** On eight new energy tables, Qwen3 4B
+Instruct 2507 completed 5/8 and Qwen3.5 9B with thinking off completed
+1/8. Each needed seven tables correct in both directions and row orders.
+All 128 requests completed locally. Both scored 32/32 with generic
+wording. On the business question 9B got 5/16 higher requests and
+16/16 lower requests right.
+
+The rates were already calculated. These results show sensitivity to
+how the decision is presented. The effect of investing in better data
+preparation remains open. Keep 4B as the historical baseline.
+
+[Findings and decision](docs/phase4c0-results.md) ·
+[Frozen design](docs/phase4c0-plan.md) ·
+[Recordings](docs/phase4c0-evidence/) ·
+[Offline replay](docs/phase4c0-replay.md)
+
 ## Phase 4B.1 · Closed
 
 The [closure record](docs/phase4b1-closure.md) retains Qwen3 4B Instruct
 2507 as the historical baseline and retires the tested non-thinking
 Qwen3 14B from the proposed primary comparison. The
-[Phase 4C proposal](docs/phase4c-proposal.md) describes a candidate and
-a paired test of readiness and business wording. It awaits review.
+[Phase 4C proposal](docs/phase4c-proposal.md) describes the candidate
+screened in Phase 4C.0 and a conditional test of readiness and business wording.
 
 **Hold Phase 4C.** All 128 local calls completed. With the energy question,
 Qwen 4B solved 6/8 tables and Qwen 14B solved 3/8. Each needed seven
