@@ -12,7 +12,23 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
-## Phase 4C.1a · Offline controls and stopping rule
+## Phase 4C.2 · Exploratory design frozen
+
+**[Review before technical preflight](docs/phase4c2-review.md). Zero generations authorised.**
+The [freeze](docs/phase4c2-lock.md) fixes 2,064 prompts for each of four
+historical configurations, 8,256 planned slots in all. It retains all 4C.1
+questions, the order controls and the installation and certification
+diagnostics. The 12 factories and 12 portfolios are unchanged.
+
+The [offline runbook](docs/phase4c2-replay.md) covers reconstruction, mock
+journals, scoring and the two sets of blinded forms. The
+[independent check](docs/phase4c2-evidence/independent.json) recovers the
+answers from public text. No model or human performance was measured.
+Both installation flags and the earlier failed qualification remain recorded.
+The [proposed technical preflight](docs/phase4c2-preflight.md) is a separate
+decision. The [hold](docs/phase4c2-evidence/decision.json) remains in force.
+
+## Phase 4C.1a · Development closed with flags retained
 
 **[Critical review and inference decision](docs/phase4c1a-critical-review.md).**
 Only three factories switch decisions when publication is delayed. A program
