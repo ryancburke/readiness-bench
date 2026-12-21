@@ -1,0 +1,13 @@
+{
+  "blind_questions": 48,
+  "checked": {
+    "amounts": 48,
+    "authority": 48,
+    "direct": 672,
+    "verified": 48
+  },
+  "human_responses": 0,
+  "keys_sha256": "e1d20dae00b492713a55471d2f564023b48b4d49b2b8ccf960f383bbef0794cf",
+  "model_calls": 0,
+  "public_sha256": "1f5fd2010dcdb1c63d90a37d24c301a3e7103919fb752e6bad56af995192eaa8"
+}
