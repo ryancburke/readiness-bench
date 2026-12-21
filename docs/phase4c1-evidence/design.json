@@ -1,0 +1,793 @@
+{
+  "allocation_first_site": {
+    "by_block": {
+      "chain": {
+        "backup": {
+          "locked": 4,
+          "revised": 4,
+          "total": 6
+        },
+        "covered": {
+          "locked": 4,
+          "revised": 4,
+          "total": 6
+        },
+        "expired": {
+          "locked": 2,
+          "revised": 2,
+          "total": 6
+        },
+        "incomplete": {
+          "locked": 0,
+          "revised": 0,
+          "total": 6
+        },
+        "neither_covered": {
+          "locked": 0,
+          "revised": 0,
+          "total": 6
+        },
+        "robust": {
+          "locked": 2,
+          "revised": 2,
+          "total": 6
+        },
+        "uneconomic": {
+          "locked": 0,
+          "revised": 0,
+          "total": 6
+        },
+        "unknown": {
+          "locked": 0,
+          "revised": 0,
+          "total": 6
+        }
+      },
+      "direct": {
+        "backup": {
+          "locked": 6,
+          "revised": 2,
+          "total": 6
+        },
+        "covered": {
+          "locked": 6,
+          "revised": 2,
+          "total": 6
+        },
+        "expired": {
+          "locked": 0,
+          "revised": 4,
+          "total": 6
+        },
+        "incomplete": {
+          "locked": 0,
+          "revised": 0,
+          "total": 6
+        },
+        "neither_covered": {
+          "locked": 0,
+          "revised": 0,
+          "total": 6
+        },
+        "robust": {
+          "locked": 0,
+          "revised": 4,
+          "total": 6
+        },
+        "uneconomic": {
+          "locked": 0,
+          "revised": 0,
+          "total": 6
+        },
+        "unknown": {
+          "locked": 0,
+          "revised": 0,
+          "total": 6
+        }
+      }
+    },
+    "changed_sites": [
+      1,
+      3,
+      20,
+      24
+    ]
+  },
+  "per_configuration": 816,
+  "prospective_slots": {
+    "diagnostics": 576,
+    "direct": 2688
+  },
+  "sample_sha256": "7e7da7a055697b1cea0d6c31fcaa53d2df6a69d0e3f969fd773118dc7cf1e63f",
+  "tasks": {
+    "allocation": {
+      "blocks": {
+        "chain": {
+          "bands": {
+            "edge": 1,
+            "small": 2,
+            "wide": 3
+          },
+          "high": {
+            "A": 3,
+            "B": 3
+          },
+          "units": [
+            33,
+            32,
+            30,
+            40,
+            46,
+            43
+          ]
+        },
+        "direct": {
+          "bands": {
+            "edge": 1,
+            "small": 2,
+            "wide": 3
+          },
+          "high": {
+            "A": 3,
+            "B": 3
+          },
+          "units": [
+            1,
+            20,
+            18,
+            22,
+            24,
+            3
+          ]
+        }
+      },
+      "by_state": {
+        "backup": {
+          "option_sequences": {
+            "A NONE B REVIEW": 3,
+            "B REVIEW A NONE": 3,
+            "NONE B REVIEW A": 3,
+            "REVIEW A NONE B": 3
+          },
+          "target_by_orientation": {
+            "A/original": 3,
+            "A/reversed": 3,
+            "B/original": 3,
+            "B/reversed": 3
+          },
+          "target_positions": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3
+          },
+          "targets": {
+            "A": 6,
+            "B": 6
+          }
+        },
+        "covered": {
+          "option_sequences": {
+            "A NONE B REVIEW": 3,
+            "B REVIEW A NONE": 3,
+            "NONE B REVIEW A": 3,
+            "REVIEW A NONE B": 3
+          },
+          "target_by_orientation": {
+            "A/original": 3,
+            "A/reversed": 3,
+            "B/original": 3,
+            "B/reversed": 3
+          },
+          "target_positions": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3
+          },
+          "targets": {
+            "A": 6,
+            "B": 6
+          }
+        },
+        "expired": {
+          "option_sequences": {
+            "A NONE B REVIEW": 3,
+            "B REVIEW A NONE": 3,
+            "NONE B REVIEW A": 3,
+            "REVIEW A NONE B": 3
+          },
+          "target_by_orientation": {
+            "A/original": 3,
+            "A/reversed": 3,
+            "B/original": 3,
+            "B/reversed": 3
+          },
+          "target_positions": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3
+          },
+          "targets": {
+            "A": 6,
+            "B": 6
+          }
+        },
+        "incomplete": {
+          "option_sequences": {
+            "A NONE B REVIEW": 3,
+            "B REVIEW A NONE": 3,
+            "NONE B REVIEW A": 3,
+            "REVIEW A NONE B": 3
+          },
+          "target_by_orientation": {
+            "REVIEW/original": 6,
+            "REVIEW/reversed": 6
+          },
+          "target_positions": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3
+          },
+          "targets": {
+            "REVIEW": 12
+          }
+        },
+        "neither_covered": {
+          "option_sequences": {
+            "A NONE B REVIEW": 3,
+            "B REVIEW A NONE": 3,
+            "NONE B REVIEW A": 3,
+            "REVIEW A NONE B": 3
+          },
+          "target_by_orientation": {
+            "NONE/original": 6,
+            "NONE/reversed": 6
+          },
+          "target_positions": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3
+          },
+          "targets": {
+            "NONE": 12
+          }
+        },
+        "robust": {
+          "option_sequences": {
+            "A NONE B REVIEW": 3,
+            "B REVIEW A NONE": 3,
+            "NONE B REVIEW A": 3,
+            "REVIEW A NONE B": 3
+          },
+          "target_by_orientation": {
+            "A/original": 3,
+            "A/reversed": 3,
+            "B/original": 3,
+            "B/reversed": 3
+          },
+          "target_positions": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3
+          },
+          "targets": {
+            "A": 6,
+            "B": 6
+          }
+        },
+        "uneconomic": {
+          "option_sequences": {
+            "A NONE B REVIEW": 3,
+            "B REVIEW A NONE": 3,
+            "NONE B REVIEW A": 3,
+            "REVIEW A NONE B": 3
+          },
+          "target_by_orientation": {
+            "NONE/original": 6,
+            "NONE/reversed": 6
+          },
+          "target_positions": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3
+          },
+          "targets": {
+            "NONE": 12
+          }
+        },
+        "unknown": {
+          "option_sequences": {
+            "A NONE B REVIEW": 3,
+            "B REVIEW A NONE": 3,
+            "NONE B REVIEW A": 3,
+            "REVIEW A NONE B": 3
+          },
+          "target_by_orientation": {
+            "REVIEW/original": 6,
+            "REVIEW/reversed": 6
+          },
+          "target_positions": {
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3
+          },
+          "targets": {
+            "REVIEW": 12
+          }
+        }
+      },
+      "diagnostic_states": {
+        "backup": 1,
+        "covered": 2,
+        "expired": 1,
+        "incomplete": 2,
+        "neither_covered": 1,
+        "robust": 2,
+        "uneconomic": 1,
+        "unknown": 2
+      },
+      "layout": {
+        "1": {
+          "diagnostic": "covered",
+          "options": [
+            "NONE",
+            "B",
+            "REVIEW",
+            "A"
+          ],
+          "reverse": false
+        },
+        "3": {
+          "diagnostic": "incomplete",
+          "options": [
+            "REVIEW",
+            "A",
+            "NONE",
+            "B"
+          ],
+          "reverse": true
+        },
+        "18": {
+          "diagnostic": "unknown",
+          "options": [
+            "B",
+            "REVIEW",
+            "A",
+            "NONE"
+          ],
+          "reverse": true
+        },
+        "20": {
+          "diagnostic": "expired",
+          "options": [
+            "A",
+            "NONE",
+            "B",
+            "REVIEW"
+          ],
+          "reverse": true
+        },
+        "22": {
+          "diagnostic": "uneconomic",
+          "options": [
+            "B",
+            "REVIEW",
+            "A",
+            "NONE"
+          ],
+          "reverse": false
+        },
+        "24": {
+          "diagnostic": "robust",
+          "options": [
+            "A",
+            "NONE",
+            "B",
+            "REVIEW"
+          ],
+          "reverse": false
+        },
+        "30": {
+          "diagnostic": "unknown",
+          "options": [
+            "B",
+            "REVIEW",
+            "A",
+            "NONE"
+          ],
+          "reverse": false
+        },
+        "32": {
+          "diagnostic": "backup",
+          "options": [
+            "NONE",
+            "B",
+            "REVIEW",
+            "A"
+          ],
+          "reverse": true
+        },
+        "33": {
+          "diagnostic": "covered",
+          "options": [
+            "REVIEW",
+            "A",
+            "NONE",
+            "B"
+          ],
+          "reverse": false
+        },
+        "40": {
+          "diagnostic": "robust",
+          "options": [
+            "NONE",
+            "B",
+            "REVIEW",
+            "A"
+          ],
+          "reverse": true
+        },
+        "43": {
+          "diagnostic": "neither_covered",
+          "options": [
+            "A",
+            "NONE",
+            "B",
+            "REVIEW"
+          ],
+          "reverse": false
+        },
+        "46": {
+          "diagnostic": "incomplete",
+          "options": [
+            "REVIEW",
+            "A",
+            "NONE",
+            "B"
+          ],
+          "reverse": true
+        }
+      },
+      "positions": {
+        "1": 24,
+        "2": 24,
+        "3": 24,
+        "4": 24
+      }
+    },
+    "anchor": {
+      "blocks": {
+        "calendar": {
+          "basis": {
+            "gross": 3,
+            "net": 3
+          },
+          "gaps": [
+            {
+              "near": 3,
+              "wide": 3
+            },
+            {
+              "near": 3,
+              "wide": 3
+            }
+          ],
+          "pairs": {
+            "AA": 2,
+            "AB": 2,
+            "BA": 1,
+            "BB": 1
+          },
+          "units": [
+            33,
+            44,
+            39,
+            30,
+            25,
+            31
+          ]
+        },
+        "dispatch": {
+          "basis": {
+            "gross": 3,
+            "net": 3
+          },
+          "gaps": [
+            {
+              "near": 3,
+              "wide": 3
+            },
+            {
+              "near": 3,
+              "wide": 3
+            }
+          ],
+          "pairs": {
+            "AA": 1,
+            "AB": 1,
+            "BA": 2,
+            "BB": 2
+          },
+          "units": [
+            7,
+            20,
+            6,
+            17,
+            21,
+            15
+          ]
+        }
+      },
+      "by_state": {
+        "conflict": {
+          "option_sequences": {
+            "A B INSUFFICIENT": 4,
+            "B INSUFFICIENT A": 4,
+            "INSUFFICIENT A B": 4
+          },
+          "target_by_orientation": {
+            "A/original": 2,
+            "A/reversed": 1,
+            "B/original": 2,
+            "B/reversed": 1,
+            "INSUFFICIENT/original": 2,
+            "INSUFFICIENT/reversed": 4
+          },
+          "target_positions": {
+            "1": 4,
+            "2": 4,
+            "3": 4
+          },
+          "targets": {
+            "A": 3,
+            "B": 3,
+            "INSUFFICIENT": 6
+          }
+        },
+        "group_all": {
+          "option_sequences": {
+            "A B INSUFFICIENT": 4,
+            "B INSUFFICIENT A": 4,
+            "INSUFFICIENT A B": 4
+          },
+          "target_by_orientation": {
+            "A/original": 4,
+            "A/reversed": 2,
+            "B/original": 2,
+            "B/reversed": 4
+          },
+          "target_positions": {
+            "1": 4,
+            "2": 4,
+            "3": 4
+          },
+          "targets": {
+            "A": 6,
+            "B": 6
+          }
+        },
+        "group_normal": {
+          "option_sequences": {
+            "A B INSUFFICIENT": 4,
+            "B INSUFFICIENT A": 4,
+            "INSUFFICIENT A B": 4
+          },
+          "target_by_orientation": {
+            "A/original": 2,
+            "A/reversed": 4,
+            "B/original": 4,
+            "B/reversed": 2
+          },
+          "target_positions": {
+            "1": 4,
+            "2": 4,
+            "3": 4
+          },
+          "targets": {
+            "A": 6,
+            "B": 6
+          }
+        },
+        "missing": {
+          "option_sequences": {
+            "A B INSUFFICIENT": 4,
+            "B INSUFFICIENT A": 4,
+            "INSUFFICIENT A B": 4
+          },
+          "target_by_orientation": {
+            "A/original": 2,
+            "A/reversed": 1,
+            "B/original": 2,
+            "B/reversed": 1,
+            "INSUFFICIENT/original": 2,
+            "INSUFFICIENT/reversed": 4
+          },
+          "target_positions": {
+            "1": 4,
+            "2": 4,
+            "3": 4
+          },
+          "targets": {
+            "A": 3,
+            "B": 3,
+            "INSUFFICIENT": 6
+          }
+        },
+        "plant_all": {
+          "option_sequences": {
+            "A B INSUFFICIENT": 4,
+            "B INSUFFICIENT A": 4,
+            "INSUFFICIENT A B": 4
+          },
+          "target_by_orientation": {
+            "A/original": 4,
+            "A/reversed": 2,
+            "B/original": 2,
+            "B/reversed": 4
+          },
+          "target_positions": {
+            "1": 4,
+            "2": 4,
+            "3": 4
+          },
+          "targets": {
+            "A": 6,
+            "B": 6
+          }
+        },
+        "plant_normal": {
+          "option_sequences": {
+            "A B INSUFFICIENT": 4,
+            "B INSUFFICIENT A": 4,
+            "INSUFFICIENT A B": 4
+          },
+          "target_by_orientation": {
+            "A/original": 2,
+            "A/reversed": 4,
+            "B/original": 4,
+            "B/reversed": 2
+          },
+          "target_positions": {
+            "1": 4,
+            "2": 4,
+            "3": 4
+          },
+          "targets": {
+            "A": 6,
+            "B": 6
+          }
+        }
+      },
+      "diagnostic_states": {
+        "conflict": 2,
+        "group_all": 2,
+        "group_normal": 2,
+        "missing": 2,
+        "plant_all": 2,
+        "plant_normal": 2
+      },
+      "layout": {
+        "6": {
+          "diagnostic": "plant_all",
+          "options": [
+            "INSUFFICIENT",
+            "A",
+            "B"
+          ],
+          "reverse": false
+        },
+        "7": {
+          "diagnostic": "group_all",
+          "options": [
+            "B",
+            "INSUFFICIENT",
+            "A"
+          ],
+          "reverse": false
+        },
+        "15": {
+          "diagnostic": "conflict",
+          "options": [
+            "A",
+            "B",
+            "INSUFFICIENT"
+          ],
+          "reverse": true
+        },
+        "17": {
+          "diagnostic": "plant_normal",
+          "options": [
+            "INSUFFICIENT",
+            "A",
+            "B"
+          ],
+          "reverse": true
+        },
+        "20": {
+          "diagnostic": "group_normal",
+          "options": [
+            "INSUFFICIENT",
+            "A",
+            "B"
+          ],
+          "reverse": true
+        },
+        "21": {
+          "diagnostic": "missing",
+          "options": [
+            "B",
+            "INSUFFICIENT",
+            "A"
+          ],
+          "reverse": false
+        },
+        "25": {
+          "diagnostic": "missing",
+          "options": [
+            "B",
+            "INSUFFICIENT",
+            "A"
+          ],
+          "reverse": true
+        },
+        "30": {
+          "diagnostic": "plant_normal",
+          "options": [
+            "A",
+            "B",
+            "INSUFFICIENT"
+          ],
+          "reverse": false
+        },
+        "31": {
+          "diagnostic": "conflict",
+          "options": [
+            "A",
+            "B",
+            "INSUFFICIENT"
+          ],
+          "reverse": true
+        },
+        "33": {
+          "diagnostic": "group_all",
+          "options": [
+            "INSUFFICIENT",
+            "A",
+            "B"
+          ],
+          "reverse": false
+        },
+        "39": {
+          "diagnostic": "plant_all",
+          "options": [
+            "B",
+            "INSUFFICIENT",
+            "A"
+          ],
+          "reverse": true
+        },
+        "44": {
+          "diagnostic": "group_normal",
+          "options": [
+            "A",
+            "B",
+            "INSUFFICIENT"
+          ],
+          "reverse": false
+        }
+      },
+      "positions": {
+        "1": 24,
+        "2": 24,
+        "3": 24
+      }
+    }
+  }
+}

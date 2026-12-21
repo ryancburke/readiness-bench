@@ -75,10 +75,12 @@ def solve(text):
 def recount(folder):
     check(__debug__, "independent checks require assertions")
     raw = (folder / "public/prompts.jsonl").read_bytes()
-    predictions, forms = {}, {}
+    predictions, forms, displays = {}, {}, {}
     for item in map(json.loads, raw.splitlines()):
         check(set(item) == {"prompt", "id"} and item["id"] not in predictions, "invalid envelope")
         predictions[item["id"]] = solve(item["prompt"])
+        if predictions[item["id"]][0] == "verified":
+            displays[item["id"]] = [line.split()[1:] for line in item["prompt"].splitlines()[4:-1]]
     for f in range(1, 5):
         text = (folder / f"blind/form-{f}.md").read_text()
         for code, prompt in re.findall(r"## Item (\w+)\n\n~~~text\n(.*?)\n~~~", text, re.S):
@@ -92,10 +94,20 @@ def recount(folder):
         check((kind, expected) == (k["kind"], k["expected"]), "answer mismatch")
         if worlds is not None:
             check(worlds == k["worlds"], "admissible outcomes differ")
+        else:
+            for row, w in zip(displays.pop(k["id"]), k["worlds"], strict=True):
+                if "a_kg" in w:
+                    for value, site in zip(row, "ab", strict=True):
+                        exact = Decimal(w[site + "_kwh"]) / w[site + "_kg"]
+                        check(abs(Decimal(value) - exact) <= Decimal("0.000000005"), "rate display changed")
+                else:
+                    for pos, site in ((0,"A"),(2,"B")):
+                        check((row[pos] == "YES") == (site in w["eligible"]), "coverage display changed")
+                        check(10000 * int(row[pos+1]) == w["net"][site], "benefit display changed")
         counts[kind] += 1
     for k in json.loads((folder / "private/readers.json").read_bytes()):
         check(forms.pop(k["code"]) == k["expected"], "reader key mismatch")
-    check(not predictions and not forms, "missing keys")
+    check(not predictions and not forms and not displays, "missing keys")
     return dict(public_sha256=sha256(raw).hexdigest(), keys_sha256=sha256(keys).hexdigest(),
                 checked=counts, blind_questions=48, model_calls=0, human_responses=0)
 

@@ -1,0 +1,31 @@
+{
+  "capability_order": null,
+  "confirmation": false,
+  "exposed_units": 24,
+  "generation_budget": 0,
+  "historical_baseline": "4b",
+  "human_forms": 4,
+  "human_responses": 0,
+  "human_review": "pending",
+  "independent_references": 816,
+  "inference_authorized": false,
+  "layout": "1.1",
+  "live_worker_preflight": "pending",
+  "manifest_sha256": "5c01e058edbbd4c22cd5989c92f3832fe1e79dd995ec6f18bd991cb250019044",
+  "max_input": 998,
+  "model_calls": 0,
+  "planned_diagnostics": 576,
+  "planned_direct": 2688,
+  "previous_pair": "failed_hold",
+  "prior_qualification": "failed_5_of_8_and_1_of_8_required_7",
+  "roster": [
+    "14b",
+    "4b",
+    "9b",
+    "gemma"
+  ],
+  "stop": "independent_review_required",
+  "substitution": "withheld",
+  "tokenizer_counts_only": true,
+  "version": "phase4c1-development-v1"
+}

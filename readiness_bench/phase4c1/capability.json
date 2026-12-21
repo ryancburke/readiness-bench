@@ -1,0 +1,17 @@
+{
+  "scope": "prospective independent assessment only",
+  "generation_budget": 0,
+  "items_authored": 0,
+  "roster_filter": false,
+  "capability_order": null,
+  "domains": [
+    {"skill": "instruction following", "example_context": "library reservation rules", "weight": 1},
+    {"skill": "quantitative reasoning", "example_context": "recipe scaling and unit conversions", "weight": 1},
+    {"skill": "evidence integration", "example_context": "dated museum exhibition records", "weight": 1}
+  ],
+  "disjoint_from": ["energy intensity", "investigation allocation", "Readiness Bench templates", "all target model outputs"],
+  "design": "Independent authors and key review. Disjoint families of scenarios. Freeze prompts, keys, sampling, power and exact worker budgets before observing any answers.",
+  "score": "Exact task-specific action, average variants within scenario and scenarios within skill. Report all three skill scores and their equal-weight mean. Missing, invalid and failed attempts score zero.",
+  "ordering": "Descriptive by configuration only. Withhold an ordering on ties, uncertain estimates or disagreement across skills. Never select by the result.",
+  "confirmation": "Separate preregistration with a specified model population, within-family and cross-family replication, a flagship and independent target cases. No post-selection."
+}
