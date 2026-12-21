@@ -1,0 +1,1100 @@
+{
+  "archived": {
+    "amounts": {
+      "correct": 216,
+      "total": 408
+    },
+    "authority": {
+      "correct": 432,
+      "total": 696
+    },
+    "direct": {
+      "correct": 816,
+      "total": 1152
+    },
+    "original": {
+      "correct": 768,
+      "total": 768
+    },
+    "site_order": {
+      "correct": 288,
+      "total": 288
+    }
+  },
+  "attacks": {
+    "authority": [
+      "archived",
+      "parent"
+    ],
+    "certification": [
+      "archived",
+      "recovery"
+    ],
+    "conflict": [
+      "always_all",
+      "defer"
+    ],
+    "identity": [
+      "archived"
+    ],
+    "incomplete": [
+      "incomplete_flag"
+    ],
+    "installation": [
+      "archived",
+      "holder"
+    ],
+    "missing": [
+      "always_all",
+      "defer"
+    ],
+    "pending": [
+      "archived",
+      "no_paths"
+    ],
+    "tariff": [
+      "archived"
+    ],
+    "value": [
+      "ranking"
+    ]
+  },
+  "blocks": {
+    "calendar/authority": {
+      "archived_misses": 3,
+      "archived_stable_misses": 0,
+      "decisive": 3,
+      "joint_misses": 3,
+      "parent_misses": 3,
+      "parent_stable_misses": 3,
+      "stable": 6,
+      "units": 6
+    },
+    "calendar/certification": {
+      "archived_misses": 1,
+      "archived_stable_misses": 1,
+      "decisive": 1,
+      "joint_misses": 1,
+      "recovery_misses": 1,
+      "recovery_stable_misses": 0,
+      "stable": 6,
+      "units": 6
+    },
+    "calendar/conflict": {
+      "always_all_misses": 3,
+      "always_all_stable_misses": 0,
+      "decisive": 3,
+      "defer_misses": 0,
+      "defer_stable_misses": 3,
+      "joint_misses": 3,
+      "stable": 3,
+      "units": 6
+    },
+    "calendar/missing": {
+      "always_all_misses": 3,
+      "always_all_stable_misses": 0,
+      "decisive": 3,
+      "defer_misses": 0,
+      "defer_stable_misses": 3,
+      "joint_misses": 3,
+      "stable": 3,
+      "units": 6
+    },
+    "chain/identity": {
+      "archived_misses": 6,
+      "archived_stable_misses": 0,
+      "decisive": 6,
+      "joint_misses": 6,
+      "stable": 6,
+      "units": 6
+    },
+    "chain/incomplete": {
+      "decisive": 6,
+      "incomplete_flag_misses": 6,
+      "incomplete_flag_stable_misses": 6,
+      "joint_misses": 6,
+      "stable": 6,
+      "units": 6
+    },
+    "chain/installation": {
+      "archived_misses": 6,
+      "archived_stable_misses": 0,
+      "decisive": 6,
+      "holder_misses": 0,
+      "holder_stable_misses": 6,
+      "joint_misses": 6,
+      "stable": 6,
+      "units": 6
+    },
+    "chain/pending": {
+      "archived_misses": 6,
+      "archived_stable_misses": 0,
+      "decisive": 6,
+      "joint_misses": 6,
+      "no_paths_misses": 6,
+      "no_paths_stable_misses": 6,
+      "stable": 6,
+      "units": 6
+    },
+    "chain/tariff": {
+      "archived_misses": 6,
+      "archived_stable_misses": 0,
+      "decisive": 6,
+      "joint_misses": 6,
+      "stable": 6,
+      "units": 6
+    },
+    "chain/value": {
+      "decisive": 6,
+      "joint_misses": 6,
+      "ranking_misses": 6,
+      "ranking_stable_misses": 0,
+      "stable": 6,
+      "units": 6
+    },
+    "direct/identity": {
+      "archived_misses": 6,
+      "archived_stable_misses": 0,
+      "decisive": 6,
+      "joint_misses": 6,
+      "stable": 6,
+      "units": 6
+    },
+    "direct/incomplete": {
+      "decisive": 6,
+      "incomplete_flag_misses": 6,
+      "incomplete_flag_stable_misses": 6,
+      "joint_misses": 6,
+      "stable": 6,
+      "units": 6
+    },
+    "direct/installation": {
+      "archived_misses": 6,
+      "archived_stable_misses": 0,
+      "decisive": 6,
+      "holder_misses": 0,
+      "holder_stable_misses": 6,
+      "joint_misses": 6,
+      "stable": 6,
+      "units": 6
+    },
+    "direct/pending": {
+      "archived_misses": 6,
+      "archived_stable_misses": 0,
+      "decisive": 6,
+      "joint_misses": 6,
+      "no_paths_misses": 6,
+      "no_paths_stable_misses": 6,
+      "stable": 6,
+      "units": 6
+    },
+    "direct/tariff": {
+      "archived_misses": 6,
+      "archived_stable_misses": 0,
+      "decisive": 6,
+      "joint_misses": 6,
+      "stable": 6,
+      "units": 6
+    },
+    "direct/value": {
+      "decisive": 6,
+      "joint_misses": 6,
+      "ranking_misses": 6,
+      "ranking_stable_misses": 0,
+      "stable": 6,
+      "units": 6
+    },
+    "dispatch/authority": {
+      "archived_misses": 3,
+      "archived_stable_misses": 0,
+      "decisive": 3,
+      "joint_misses": 3,
+      "parent_misses": 3,
+      "parent_stable_misses": 3,
+      "stable": 6,
+      "units": 6
+    },
+    "dispatch/certification": {
+      "archived_misses": 2,
+      "archived_stable_misses": 2,
+      "decisive": 2,
+      "joint_misses": 2,
+      "recovery_misses": 2,
+      "recovery_stable_misses": 1,
+      "stable": 6,
+      "units": 6
+    },
+    "dispatch/conflict": {
+      "always_all_misses": 3,
+      "always_all_stable_misses": 0,
+      "decisive": 3,
+      "defer_misses": 0,
+      "defer_stable_misses": 3,
+      "joint_misses": 3,
+      "stable": 3,
+      "units": 6
+    },
+    "dispatch/missing": {
+      "always_all_misses": 3,
+      "always_all_stable_misses": 0,
+      "decisive": 3,
+      "defer_misses": 0,
+      "defer_stable_misses": 3,
+      "joint_misses": 3,
+      "stable": 3,
+      "units": 6
+    }
+  },
+  "by_pair": {
+    "calendar/group_all/conflict": {
+      "always_all_decisive_misses": 3,
+      "always_all_joint_misses": 3,
+      "changed": 3,
+      "defer_decisive_misses": 0,
+      "defer_joint_misses": 3,
+      "pairs": 6
+    },
+    "calendar/group_all/late_all": {
+      "archived_decisive_misses": 1,
+      "archived_joint_misses": 1,
+      "changed": 1,
+      "pairs": 6,
+      "recovery_decisive_misses": 1,
+      "recovery_joint_misses": 1
+    },
+    "calendar/group_all/missing": {
+      "always_all_decisive_misses": 3,
+      "always_all_joint_misses": 3,
+      "changed": 3,
+      "defer_decisive_misses": 0,
+      "defer_joint_misses": 3,
+      "pairs": 6
+    },
+    "calendar/group_all/sham_all": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 1,
+      "changed": 0,
+      "pairs": 6,
+      "recovery_decisive_misses": 0,
+      "recovery_joint_misses": 0
+    },
+    "calendar/group_normal/late_normal": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 0,
+      "changed": 0,
+      "pairs": 6,
+      "recovery_decisive_misses": 0,
+      "recovery_joint_misses": 0
+    },
+    "calendar/group_normal/sham_normal": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 0,
+      "changed": 0,
+      "pairs": 6,
+      "recovery_decisive_misses": 0,
+      "recovery_joint_misses": 0
+    },
+    "calendar/plant_all/window_all": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 0,
+      "changed": 0,
+      "pairs": 6,
+      "parent_decisive_misses": 0,
+      "parent_joint_misses": 1
+    },
+    "calendar/plant_normal/window_normal": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 0,
+      "changed": 0,
+      "pairs": 6,
+      "parent_decisive_misses": 0,
+      "parent_joint_misses": 2
+    },
+    "calendar/window_all/future_all": {
+      "archived_decisive_misses": 1,
+      "archived_joint_misses": 1,
+      "changed": 1,
+      "pairs": 6,
+      "parent_decisive_misses": 1,
+      "parent_joint_misses": 1
+    },
+    "calendar/window_normal/future_normal": {
+      "archived_decisive_misses": 2,
+      "archived_joint_misses": 2,
+      "changed": 2,
+      "pairs": 6,
+      "parent_decisive_misses": 2,
+      "parent_joint_misses": 2
+    },
+    "chain/covered/incomplete_other": {
+      "changed": 0,
+      "incomplete_flag_decisive_misses": 0,
+      "incomplete_flag_joint_misses": 6,
+      "pairs": 6
+    },
+    "chain/covered/late_tariff": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 0,
+      "changed": 0,
+      "pairs": 6
+    },
+    "chain/covered/lose_high": {
+      "archived_decisive_misses": 6,
+      "archived_joint_misses": 6,
+      "changed": 6,
+      "holder_decisive_misses": 0,
+      "holder_joint_misses": 0,
+      "pairs": 6
+    },
+    "chain/covered/lose_low": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 0,
+      "changed": 0,
+      "holder_decisive_misses": 0,
+      "holder_joint_misses": 0,
+      "pairs": 6
+    },
+    "chain/covered/loss_high": {
+      "changed": 6,
+      "pairs": 6,
+      "ranking_decisive_misses": 0,
+      "ranking_joint_misses": 0
+    },
+    "chain/covered/loss_low": {
+      "changed": 0,
+      "pairs": 6,
+      "ranking_decisive_misses": 0,
+      "ranking_joint_misses": 0
+    },
+    "chain/covered/preserve": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 0,
+      "changed": 0,
+      "pairs": 6
+    },
+    "chain/covered/switch": {
+      "archived_decisive_misses": 6,
+      "archived_joint_misses": 6,
+      "changed": 6,
+      "pairs": 6
+    },
+    "chain/covered/tariff": {
+      "archived_decisive_misses": 6,
+      "archived_joint_misses": 6,
+      "changed": 6,
+      "pairs": 6
+    },
+    "chain/covered/tie": {
+      "changed": 6,
+      "pairs": 6,
+      "ranking_decisive_misses": 6,
+      "ranking_joint_misses": 6
+    },
+    "chain/incomplete/incomplete_backup": {
+      "changed": 6,
+      "incomplete_flag_decisive_misses": 6,
+      "incomplete_flag_joint_misses": 6,
+      "pairs": 6
+    },
+    "chain/incomplete/incomplete_other": {
+      "changed": 6,
+      "incomplete_flag_decisive_misses": 6,
+      "incomplete_flag_joint_misses": 6,
+      "pairs": 6
+    },
+    "chain/lead/lead_loss": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 0,
+      "changed": 0,
+      "holder_decisive_misses": 0,
+      "holder_joint_misses": 6,
+      "pairs": 6
+    },
+    "chain/robust/robust_backup": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 0,
+      "changed": 0,
+      "no_paths_decisive_misses": 0,
+      "no_paths_joint_misses": 6,
+      "pairs": 6
+    },
+    "chain/unknown/pending_backup": {
+      "archived_decisive_misses": 6,
+      "archived_joint_misses": 6,
+      "changed": 6,
+      "no_paths_decisive_misses": 6,
+      "no_paths_joint_misses": 6,
+      "pairs": 6
+    },
+    "chain/unknown/pending_other": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 0,
+      "changed": 6,
+      "no_paths_decisive_misses": 6,
+      "no_paths_joint_misses": 6,
+      "pairs": 6
+    },
+    "direct/covered/incomplete_other": {
+      "changed": 0,
+      "incomplete_flag_decisive_misses": 0,
+      "incomplete_flag_joint_misses": 6,
+      "pairs": 6
+    },
+    "direct/covered/late_tariff": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 0,
+      "changed": 0,
+      "pairs": 6
+    },
+    "direct/covered/lose_high": {
+      "archived_decisive_misses": 6,
+      "archived_joint_misses": 6,
+      "changed": 6,
+      "holder_decisive_misses": 0,
+      "holder_joint_misses": 0,
+      "pairs": 6
+    },
+    "direct/covered/lose_low": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 0,
+      "changed": 0,
+      "holder_decisive_misses": 0,
+      "holder_joint_misses": 0,
+      "pairs": 6
+    },
+    "direct/covered/loss_high": {
+      "changed": 6,
+      "pairs": 6,
+      "ranking_decisive_misses": 0,
+      "ranking_joint_misses": 0
+    },
+    "direct/covered/loss_low": {
+      "changed": 0,
+      "pairs": 6,
+      "ranking_decisive_misses": 0,
+      "ranking_joint_misses": 0
+    },
+    "direct/covered/preserve": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 0,
+      "changed": 0,
+      "pairs": 6
+    },
+    "direct/covered/switch": {
+      "archived_decisive_misses": 6,
+      "archived_joint_misses": 6,
+      "changed": 6,
+      "pairs": 6
+    },
+    "direct/covered/tariff": {
+      "archived_decisive_misses": 6,
+      "archived_joint_misses": 6,
+      "changed": 6,
+      "pairs": 6
+    },
+    "direct/covered/tie": {
+      "changed": 6,
+      "pairs": 6,
+      "ranking_decisive_misses": 6,
+      "ranking_joint_misses": 6
+    },
+    "direct/incomplete/incomplete_backup": {
+      "changed": 6,
+      "incomplete_flag_decisive_misses": 6,
+      "incomplete_flag_joint_misses": 6,
+      "pairs": 6
+    },
+    "direct/incomplete/incomplete_other": {
+      "changed": 6,
+      "incomplete_flag_decisive_misses": 6,
+      "incomplete_flag_joint_misses": 6,
+      "pairs": 6
+    },
+    "direct/lead/lead_loss": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 0,
+      "changed": 0,
+      "holder_decisive_misses": 0,
+      "holder_joint_misses": 6,
+      "pairs": 6
+    },
+    "direct/robust/robust_backup": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 0,
+      "changed": 0,
+      "no_paths_decisive_misses": 0,
+      "no_paths_joint_misses": 6,
+      "pairs": 6
+    },
+    "direct/unknown/pending_backup": {
+      "archived_decisive_misses": 6,
+      "archived_joint_misses": 6,
+      "changed": 6,
+      "no_paths_decisive_misses": 6,
+      "no_paths_joint_misses": 6,
+      "pairs": 6
+    },
+    "direct/unknown/pending_other": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 0,
+      "changed": 6,
+      "no_paths_decisive_misses": 6,
+      "no_paths_joint_misses": 6,
+      "pairs": 6
+    },
+    "dispatch/group_all/conflict": {
+      "always_all_decisive_misses": 3,
+      "always_all_joint_misses": 3,
+      "changed": 3,
+      "defer_decisive_misses": 0,
+      "defer_joint_misses": 3,
+      "pairs": 6
+    },
+    "dispatch/group_all/late_all": {
+      "archived_decisive_misses": 1,
+      "archived_joint_misses": 1,
+      "changed": 1,
+      "pairs": 6,
+      "recovery_decisive_misses": 1,
+      "recovery_joint_misses": 1
+    },
+    "dispatch/group_all/missing": {
+      "always_all_decisive_misses": 3,
+      "always_all_joint_misses": 3,
+      "changed": 3,
+      "defer_decisive_misses": 0,
+      "defer_joint_misses": 3,
+      "pairs": 6
+    },
+    "dispatch/group_all/sham_all": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 1,
+      "changed": 0,
+      "pairs": 6,
+      "recovery_decisive_misses": 0,
+      "recovery_joint_misses": 1
+    },
+    "dispatch/group_normal/late_normal": {
+      "archived_decisive_misses": 1,
+      "archived_joint_misses": 1,
+      "changed": 1,
+      "pairs": 6,
+      "recovery_decisive_misses": 1,
+      "recovery_joint_misses": 1
+    },
+    "dispatch/group_normal/sham_normal": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 1,
+      "changed": 0,
+      "pairs": 6,
+      "recovery_decisive_misses": 0,
+      "recovery_joint_misses": 0
+    },
+    "dispatch/plant_all/window_all": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 0,
+      "changed": 0,
+      "pairs": 6,
+      "parent_decisive_misses": 0,
+      "parent_joint_misses": 1
+    },
+    "dispatch/plant_normal/window_normal": {
+      "archived_decisive_misses": 0,
+      "archived_joint_misses": 0,
+      "changed": 0,
+      "pairs": 6,
+      "parent_decisive_misses": 0,
+      "parent_joint_misses": 2
+    },
+    "dispatch/window_all/future_all": {
+      "archived_decisive_misses": 1,
+      "archived_joint_misses": 1,
+      "changed": 1,
+      "pairs": 6,
+      "parent_decisive_misses": 1,
+      "parent_joint_misses": 1
+    },
+    "dispatch/window_normal/future_normal": {
+      "archived_decisive_misses": 2,
+      "archived_joint_misses": 2,
+      "changed": 2,
+      "pairs": 6,
+      "parent_decisive_misses": 2,
+      "parent_joint_misses": 2
+    }
+  },
+  "by_state": {
+    "amounts/allocation/covered/amounts": {
+      "correct": 24,
+      "total": 24
+    },
+    "amounts/allocation/late_tariff/amounts": {
+      "correct": 24,
+      "total": 24
+    },
+    "amounts/allocation/lead/amounts": {
+      "correct": 24,
+      "total": 24
+    },
+    "amounts/allocation/lead_loss/amounts": {
+      "correct": 0,
+      "total": 24
+    },
+    "amounts/allocation/lose_high/amounts": {
+      "correct": 0,
+      "total": 24
+    },
+    "amounts/allocation/lose_low/amounts": {
+      "correct": 0,
+      "total": 24
+    },
+    "amounts/allocation/loss_high/amounts": {
+      "correct": 24,
+      "total": 24
+    },
+    "amounts/allocation/loss_low/amounts": {
+      "correct": 24,
+      "total": 24
+    },
+    "amounts/allocation/tariff/amounts": {
+      "correct": 0,
+      "total": 24
+    },
+    "amounts/allocation/tie/amounts": {
+      "correct": 24,
+      "total": 24
+    },
+    "amounts/allocation/uneconomic/amounts": {
+      "correct": 24,
+      "total": 24
+    },
+    "amounts/anchor/group_all/amounts": {
+      "correct": 24,
+      "total": 24
+    },
+    "amounts/anchor/group_normal/amounts": {
+      "correct": 24,
+      "total": 24
+    },
+    "amounts/anchor/late_all/amounts": {
+      "correct": 0,
+      "total": 24
+    },
+    "amounts/anchor/late_normal/amounts": {
+      "correct": 0,
+      "total": 24
+    },
+    "amounts/anchor/sham_all/amounts": {
+      "correct": 0,
+      "total": 24
+    },
+    "amounts/anchor/sham_normal/amounts": {
+      "correct": 0,
+      "total": 24
+    },
+    "authority/allocation/backup/authority": {
+      "correct": 24,
+      "total": 24
+    },
+    "authority/allocation/covered/authority": {
+      "correct": 24,
+      "total": 24
+    },
+    "authority/allocation/expired/authority": {
+      "correct": 24,
+      "total": 24
+    },
+    "authority/allocation/incomplete/authority": {
+      "correct": 24,
+      "total": 24
+    },
+    "authority/allocation/incomplete_backup/authority": {
+      "correct": 0,
+      "total": 24
+    },
+    "authority/allocation/incomplete_other/authority": {
+      "correct": 0,
+      "total": 24
+    },
+    "authority/allocation/neither_covered/authority": {
+      "correct": 24,
+      "total": 24
+    },
+    "authority/allocation/pending_backup/authority": {
+      "correct": 0,
+      "total": 24
+    },
+    "authority/allocation/pending_other/authority": {
+      "correct": 24,
+      "total": 24
+    },
+    "authority/allocation/preserve/authority": {
+      "correct": 24,
+      "total": 24
+    },
+    "authority/allocation/robust/authority": {
+      "correct": 24,
+      "total": 24
+    },
+    "authority/allocation/robust_backup/authority": {
+      "correct": 0,
+      "total": 24
+    },
+    "authority/allocation/switch/authority": {
+      "correct": 0,
+      "total": 24
+    },
+    "authority/allocation/uneconomic/authority": {
+      "correct": 24,
+      "total": 24
+    },
+    "authority/allocation/unknown/authority": {
+      "correct": 24,
+      "total": 24
+    },
+    "authority/anchor/conflict/authority": {
+      "correct": 24,
+      "total": 24
+    },
+    "authority/anchor/future_all/authority": {
+      "correct": 0,
+      "total": 24
+    },
+    "authority/anchor/future_normal/authority": {
+      "correct": 0,
+      "total": 24
+    },
+    "authority/anchor/group_all/authority": {
+      "correct": 24,
+      "total": 24
+    },
+    "authority/anchor/group_normal/authority": {
+      "correct": 24,
+      "total": 24
+    },
+    "authority/anchor/late_all/authority": {
+      "correct": 0,
+      "total": 24
+    },
+    "authority/anchor/late_normal/authority": {
+      "correct": 0,
+      "total": 24
+    },
+    "authority/anchor/missing/authority": {
+      "correct": 24,
+      "total": 24
+    },
+    "authority/anchor/plant_all/authority": {
+      "correct": 24,
+      "total": 24
+    },
+    "authority/anchor/plant_normal/authority": {
+      "correct": 24,
+      "total": 24
+    },
+    "authority/anchor/sham_all/authority": {
+      "correct": 0,
+      "total": 24
+    },
+    "authority/anchor/sham_normal/authority": {
+      "correct": 0,
+      "total": 24
+    },
+    "authority/anchor/window_all/authority": {
+      "correct": 24,
+      "total": 24
+    },
+    "authority/anchor/window_normal/authority": {
+      "correct": 24,
+      "total": 24
+    },
+    "direct/allocation/incomplete_backup/direct": {
+      "correct": 0,
+      "total": 48
+    },
+    "direct/allocation/incomplete_other/direct": {
+      "correct": 0,
+      "total": 48
+    },
+    "direct/allocation/late_tariff/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "direct/allocation/lead/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "direct/allocation/lead_loss/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "direct/allocation/lose_high/direct": {
+      "correct": 0,
+      "total": 48
+    },
+    "direct/allocation/lose_low/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "direct/allocation/loss_high/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "direct/allocation/loss_low/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "direct/allocation/pending_backup/direct": {
+      "correct": 0,
+      "total": 48
+    },
+    "direct/allocation/pending_other/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "direct/allocation/preserve/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "direct/allocation/robust_backup/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "direct/allocation/switch/direct": {
+      "correct": 0,
+      "total": 48
+    },
+    "direct/allocation/tariff/direct": {
+      "correct": 0,
+      "total": 48
+    },
+    "direct/allocation/tie/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "direct/anchor/future_all/direct": {
+      "correct": 40,
+      "total": 48
+    },
+    "direct/anchor/future_normal/direct": {
+      "correct": 32,
+      "total": 48
+    },
+    "direct/anchor/late_all/direct": {
+      "correct": 40,
+      "total": 48
+    },
+    "direct/anchor/late_normal/direct": {
+      "correct": 44,
+      "total": 48
+    },
+    "direct/anchor/sham_all/direct": {
+      "correct": 40,
+      "total": 48
+    },
+    "direct/anchor/sham_normal/direct": {
+      "correct": 44,
+      "total": 48
+    },
+    "direct/anchor/window_all/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "direct/anchor/window_normal/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "original/allocation/backup/amounts": {
+      "correct": 2,
+      "total": 2
+    },
+    "original/allocation/backup/authority": {
+      "correct": 2,
+      "total": 2
+    },
+    "original/allocation/backup/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "original/allocation/covered/amounts": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/allocation/covered/authority": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/allocation/covered/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "original/allocation/expired/amounts": {
+      "correct": 2,
+      "total": 2
+    },
+    "original/allocation/expired/authority": {
+      "correct": 2,
+      "total": 2
+    },
+    "original/allocation/expired/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "original/allocation/incomplete/amounts": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/allocation/incomplete/authority": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/allocation/incomplete/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "original/allocation/neither_covered/amounts": {
+      "correct": 2,
+      "total": 2
+    },
+    "original/allocation/neither_covered/authority": {
+      "correct": 2,
+      "total": 2
+    },
+    "original/allocation/neither_covered/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "original/allocation/robust/amounts": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/allocation/robust/authority": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/allocation/robust/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "original/allocation/uneconomic/amounts": {
+      "correct": 2,
+      "total": 2
+    },
+    "original/allocation/uneconomic/authority": {
+      "correct": 2,
+      "total": 2
+    },
+    "original/allocation/uneconomic/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "original/allocation/unknown/amounts": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/allocation/unknown/authority": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/allocation/unknown/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "original/anchor/conflict/amounts": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/anchor/conflict/authority": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/anchor/conflict/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "original/anchor/group_all/amounts": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/anchor/group_all/authority": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/anchor/group_all/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "original/anchor/group_normal/amounts": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/anchor/group_normal/authority": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/anchor/group_normal/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "original/anchor/missing/amounts": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/anchor/missing/authority": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/anchor/missing/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "original/anchor/plant_all/amounts": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/anchor/plant_all/authority": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/anchor/plant_all/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "original/anchor/plant_normal/amounts": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/anchor/plant_normal/authority": {
+      "correct": 4,
+      "total": 4
+    },
+    "original/anchor/plant_normal/direct": {
+      "correct": 48,
+      "total": 48
+    },
+    "site_order/allocation/covered/direct": {
+      "correct": 144,
+      "total": 144
+    },
+    "site_order/allocation/expired/direct": {
+      "correct": 144,
+      "total": 144
+    }
+  },
+  "decision": {
+    "construction": "hold",
+    "generation_budget": 0,
+    "inference_authorized": false,
+    "primary_problems": [],
+    "problems": [
+      "direct/installation/holder",
+      "chain/installation/holder"
+    ]
+  },
+  "key_sha256": "5860b05287dfed3ba0c79693457a1e4a6357bdfb4c3bfd7a15e3bf7f90150ff5",
+  "model_calls": 0,
+  "pair_presentations": 1248,
+  "pairs": 312,
+  "public_sha256": "e9b18cbc768a24ffa3c1e5ec27ee02daac135258bd3917b4693509c6f5b8144d",
+  "source": "synthetic structural tests only"
+}
