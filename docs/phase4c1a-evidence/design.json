@@ -1,0 +1,469 @@
+{
+  "components": 1104,
+  "extra_states": 288,
+  "labels_by_block_state": {
+    "calendar/conflict": {
+      "A": 2,
+      "B": 1,
+      "INSUFFICIENT": 3
+    },
+    "calendar/future_all": {
+      "A": 3,
+      "B": 3,
+      "INSUFFICIENT": 0
+    },
+    "calendar/future_normal": {
+      "A": 3,
+      "B": 3,
+      "INSUFFICIENT": 0
+    },
+    "calendar/group_all": {
+      "A": 4,
+      "B": 2,
+      "INSUFFICIENT": 0
+    },
+    "calendar/group_normal": {
+      "A": 3,
+      "B": 3,
+      "INSUFFICIENT": 0
+    },
+    "calendar/late_all": {
+      "A": 3,
+      "B": 3,
+      "INSUFFICIENT": 0
+    },
+    "calendar/late_normal": {
+      "A": 3,
+      "B": 3,
+      "INSUFFICIENT": 0
+    },
+    "calendar/missing": {
+      "A": 2,
+      "B": 1,
+      "INSUFFICIENT": 3
+    },
+    "calendar/plant_all": {
+      "A": 4,
+      "B": 2,
+      "INSUFFICIENT": 0
+    },
+    "calendar/plant_normal": {
+      "A": 3,
+      "B": 3,
+      "INSUFFICIENT": 0
+    },
+    "calendar/sham_all": {
+      "A": 4,
+      "B": 2,
+      "INSUFFICIENT": 0
+    },
+    "calendar/sham_normal": {
+      "A": 3,
+      "B": 3,
+      "INSUFFICIENT": 0
+    },
+    "calendar/window_all": {
+      "A": 4,
+      "B": 2,
+      "INSUFFICIENT": 0
+    },
+    "calendar/window_normal": {
+      "A": 3,
+      "B": 3,
+      "INSUFFICIENT": 0
+    },
+    "chain/backup": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/covered": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/expired": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/incomplete": {
+      "A": 0,
+      "B": 0,
+      "NONE": 0,
+      "REVIEW": 6
+    },
+    "chain/incomplete_backup": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/incomplete_other": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/late_tariff": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/lead": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/lead_loss": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/lose_high": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/lose_low": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/loss_high": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/loss_low": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/neither_covered": {
+      "A": 0,
+      "B": 0,
+      "NONE": 6,
+      "REVIEW": 0
+    },
+    "chain/pending_backup": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/pending_other": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/preserve": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/robust": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/robust_backup": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/switch": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/tariff": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "chain/tie": {
+      "A": 0,
+      "B": 0,
+      "NONE": 0,
+      "REVIEW": 6
+    },
+    "chain/uneconomic": {
+      "A": 0,
+      "B": 0,
+      "NONE": 6,
+      "REVIEW": 0
+    },
+    "chain/unknown": {
+      "A": 0,
+      "B": 0,
+      "NONE": 0,
+      "REVIEW": 6
+    },
+    "direct/backup": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/covered": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/expired": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/incomplete": {
+      "A": 0,
+      "B": 0,
+      "NONE": 0,
+      "REVIEW": 6
+    },
+    "direct/incomplete_backup": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/incomplete_other": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/late_tariff": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/lead": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/lead_loss": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/lose_high": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/lose_low": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/loss_high": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/loss_low": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/neither_covered": {
+      "A": 0,
+      "B": 0,
+      "NONE": 6,
+      "REVIEW": 0
+    },
+    "direct/pending_backup": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/pending_other": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/preserve": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/robust": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/robust_backup": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/switch": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/tariff": {
+      "A": 3,
+      "B": 3,
+      "NONE": 0,
+      "REVIEW": 0
+    },
+    "direct/tie": {
+      "A": 0,
+      "B": 0,
+      "NONE": 0,
+      "REVIEW": 6
+    },
+    "direct/uneconomic": {
+      "A": 0,
+      "B": 0,
+      "NONE": 6,
+      "REVIEW": 0
+    },
+    "direct/unknown": {
+      "A": 0,
+      "B": 0,
+      "NONE": 0,
+      "REVIEW": 6
+    },
+    "dispatch/conflict": {
+      "A": 1,
+      "B": 2,
+      "INSUFFICIENT": 3
+    },
+    "dispatch/future_all": {
+      "A": 3,
+      "B": 3,
+      "INSUFFICIENT": 0
+    },
+    "dispatch/future_normal": {
+      "A": 3,
+      "B": 3,
+      "INSUFFICIENT": 0
+    },
+    "dispatch/group_all": {
+      "A": 2,
+      "B": 4,
+      "INSUFFICIENT": 0
+    },
+    "dispatch/group_normal": {
+      "A": 3,
+      "B": 3,
+      "INSUFFICIENT": 0
+    },
+    "dispatch/late_all": {
+      "A": 3,
+      "B": 3,
+      "INSUFFICIENT": 0
+    },
+    "dispatch/late_normal": {
+      "A": 4,
+      "B": 2,
+      "INSUFFICIENT": 0
+    },
+    "dispatch/missing": {
+      "A": 1,
+      "B": 2,
+      "INSUFFICIENT": 3
+    },
+    "dispatch/plant_all": {
+      "A": 2,
+      "B": 4,
+      "INSUFFICIENT": 0
+    },
+    "dispatch/plant_normal": {
+      "A": 3,
+      "B": 3,
+      "INSUFFICIENT": 0
+    },
+    "dispatch/sham_all": {
+      "A": 2,
+      "B": 4,
+      "INSUFFICIENT": 0
+    },
+    "dispatch/sham_normal": {
+      "A": 3,
+      "B": 3,
+      "INSUFFICIENT": 0
+    },
+    "dispatch/window_all": {
+      "A": 2,
+      "B": 4,
+      "INSUFFICIENT": 0
+    },
+    "dispatch/window_normal": {
+      "A": 3,
+      "B": 3,
+      "INSUFFICIENT": 0
+    }
+  },
+  "order_factorials": 144,
+  "original": 816,
+  "original_states": 168,
+  "paired_component_checks": {
+    "allocation": 48,
+    "anchor": 144
+  },
+  "per_unit": {
+    "allocation/1": 146,
+    "allocation/18": 146,
+    "allocation/20": 146,
+    "allocation/22": 146,
+    "allocation/24": 146,
+    "allocation/3": 146,
+    "allocation/30": 146,
+    "allocation/32": 146,
+    "allocation/33": 146,
+    "allocation/40": 146,
+    "allocation/43": 146,
+    "allocation/46": 146,
+    "anchor/15": 78,
+    "anchor/17": 78,
+    "anchor/20": 78,
+    "anchor/21": 78,
+    "anchor/25": 78,
+    "anchor/30": 78,
+    "anchor/31": 78,
+    "anchor/33": 78,
+    "anchor/39": 78,
+    "anchor/44": 78,
+    "anchor/6": 78,
+    "anchor/7": 78
+  },
+  "shared_schedule_sha256": "e9b18cbc768a24ffa3c1e5ec27ee02daac135258bd3917b4693509c6f5b8144d",
+  "supplement": 2688
+}

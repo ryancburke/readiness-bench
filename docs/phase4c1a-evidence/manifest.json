@@ -1,0 +1,98 @@
+{
+  "evidence": {
+    "challenges.json": "4a777b84292001bff42b95e9744c677b818446fab8d8fa1c9f1731ded27bf984",
+    "independent.json": "c3fd850bffaf821f43ca08b7493e3cdcfd8e854be352b8a7756f3988a0db69c3",
+    "tokens-14b.json": "71c85edebeb562ab9c25add2765e9ce145c85f49e44dec222882548e678a628d",
+    "tokens-4b.json": "7b521964978fb116bcafad0e069195534231c7e0a8661dfbb137ba83a7b30092",
+    "tokens-9b.json": "24deb8a3c122b4446be93d19f5a0d83cf2c9849918a76ec823cfe47c7336de52",
+    "tokens-gemma.json": "62264d991725cb1f174d0a8b92c81aa501cbfa2b04b2885061c1c66ad6f595c7"
+  },
+  "files": {
+    "blind/form-1.jsonl": "6544e5ca70e568363b15378c41787f70beb14071cc79d4ff3f9cc2fa2adbf8ba",
+    "blind/form-1.md": "e53b393341d64c1e7d105c5f317e15aaafa3efe4d152441a1bb606e4697a9f31",
+    "blind/form-2.jsonl": "c1c4bed6a09061b19f3f235ee0a7234d64c5b1be07d6e8b54831c1eb261f8e6a",
+    "blind/form-2.md": "c982769e1901ebf3e76ac10c94c2403d15b687d66420f8d58a9076fe1469a00d",
+    "blind/form-3.jsonl": "20f79475ef608bd164617c49c45db8af662f9ed886bace4d6be85fcec16f000f",
+    "blind/form-3.md": "f79b509416f141555cf4722ce6fdafa971197ad5f7e9c53ce34640fe16475d68",
+    "blind/form-4.jsonl": "0b4dec8a1c6bb826463fa4a0a9ae18e45f6b805202c4a6f767b253e4af43ac16",
+    "blind/form-4.md": "ee648f449c879edd4d7b1c529e3d839eb8b1007a2aa73ecbcb44bb18ce8a400b",
+    "budget.json": "4ab796bf5d4090594f0cf05563fb5fb78509e840f011f69f471c4e2d7464f68b",
+    "design.json": "61a8d29217fde7215498c8a526c38be62e7bb9c5c8cd773991a1512b7af58ca6",
+    "private/inspect.html": "91d5b718173c668d7a9f5c50458bfeca6734bc43a2053171e99c658856c5ca9f",
+    "private/key.jsonl": "5860b05287dfed3ba0c79693457a1e4a6357bdfb4c3bfd7a15e3bf7f90150ff5",
+    "private/readers.json": "0c96f6064ddd747da44546aa3af4f07c46486bcee90dcf4db791fe6fae382188",
+    "public/prompts.jsonl": "e9b18cbc768a24ffa3c1e5ec27ee02daac135258bd3917b4693509c6f5b8144d",
+    "rehearsal.json": "2113973a94ba8babf1dd072a4e55d91c397d694a8beb571768b89b73bac0fa47"
+  },
+  "lock": "a16f78d07a9123b7fa208d256734fb5adee68f02",
+  "models": {
+    "14b": {
+      "mlx_lm": "0.28.3",
+      "model": "mlx-community/Qwen3-14B-4bit",
+      "precision": "4-bit, group 64",
+      "revision": "a4d9b2df59d2c150bef02fcbe0d91046b7ca33a4",
+      "role": "retired_primary_diagnostic",
+      "sha256": "c87fc3a74c803d07c8164df9f77feb046c89e6d62984056300ce14b67cfe2186",
+      "source": "docs/phase4b1-evidence/14b/run.json",
+      "thinking": false
+    },
+    "4b": {
+      "mlx_lm": "0.28.3",
+      "model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+      "precision": "4-bit, group 64",
+      "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+      "role": "historical_baseline",
+      "sha256": "0f486f0c4b4ccc4dc0b1f852cb7cdd9b9234fbbf64af7b3e15fd80cf0411ff53",
+      "source": "docs/phase4c0-evidence/4b/run.json",
+      "thinking": false
+    },
+    "9b": {
+      "mlx_lm": "0.32.2",
+      "model": "mlx-community/Qwen3.5-9B-4bit",
+      "precision": "4-bit, group 64",
+      "revision": "8b2b98c00a6b4d291155e4890773ca8f769aee53",
+      "role": "failed_qualification_diagnostic",
+      "sha256": "425744c31291842b62d6aacb790c29633354628cd71aefdc6da5d5b88d2d39c8",
+      "source": "docs/phase4c0-evidence/9b/run.json",
+      "thinking": false
+    },
+    "gemma": {
+      "mlx_lm": "0.28.3",
+      "model": "mlx-community/gemma-3-text-12b-it-4bit",
+      "precision": "4-bit, group 64",
+      "revision": "83eda451975103fff6f11e97bf75cd0f1c61af2c",
+      "role": "family_transfer",
+      "sha256": "848b1cf1e955c93f5b31557cf399042803320a010dd4d2d6e68e4b58f3b2f6e2",
+      "source": "docs/phase4b-evidence/gemma/run.json",
+      "thinking": false
+    }
+  },
+  "parent": "c19b872af09ec235014a6d098f705a3b58244fc4",
+  "pins": {
+    "docs/phase4c1-evidence/decision.json": "cc7b4727bdbeef2900aa1d4e68658aa471314680f4abdaf70065f208aebf6c6f",
+    "docs/phase4c1-evidence/draw.json": "7e7da7a055697b1cea0d6c31fcaa53d2df6a69d0e3f969fd773118dc7cf1e63f",
+    "docs/phase4c1-evidence/manifest.json": "5c01e058edbbd4c22cd5989c92f3832fe1e79dd995ec6f18bd991cb250019044",
+    "docs/phase4c1-review.json": "8124cf4dd50f58c53e7b73993f0de5ec388151185e769c9a7c8cbfb13da9bba3",
+    "readiness_bench/phase4c1/design.json": "6de30be500176f0942667803c9d594b2c579fa98a14a9c8f53d075e908353237",
+    "tests/phase4c1_independent.py": "90c5f388da1434fa32d049c2c45da2ea9ba525eeb67efcd920427b39de10bbe4",
+    "tests/phase4c1_review_audit.py": "44942fe2fdb354f4a03a6eb01b90e58b0244cd2694cd8fbe6ff2178afdc5055d"
+  },
+  "sources": {
+    "docs/phase4c1a-lock.md": "50084cd73e8c30d066ba3acd0441d1fceca933229e19ef6b6bd799e6436b1066",
+    "readiness_bench/phase4c1/measure.py": "0ede269e5fcb15d64db728e17cf4d72ddec2c28fdc035ac621734a75c834f4c2",
+    "readiness_bench/phase4c1a/__init__.py": "bf646a34a74a3dd17db2dd086862eb98d3fc6e270381c111220965965816cf96",
+    "readiness_bench/phase4c1a/__main__.py": "d3b5e7178dc46da824bb62db287d72324dfac3d5e68e7916df4274d8f424a2ad",
+    "readiness_bench/phase4c1a/audit.py": "4619e0d31a08a5bd634f3e78b84249a8db4d4958486dd39beff22ebbfab85e46",
+    "readiness_bench/phase4c1a/cases.py": "c8764e5b73cbd824e4d383e5a7f3ee9e8a2f3ce80ae5912363ad78a2d4a82b6a",
+    "readiness_bench/phase4c1a/contrasts.py": "eb2f30847ac5ffc0e59f77072f5c9f35a2d9178e50ee0e9efff203f0fbdf3400",
+    "readiness_bench/phase4c1a/design.json": "63ed4a6254fa0a9d61253cce4074b99510391fc87e9cdfe047f30ee9f9b05b17",
+    "readiness_bench/phase4c1a/inspect.html": "5aa878f13a7ae2616aa32389b873472dbdc04a7adda64b48815f82103cfebab6",
+    "readiness_bench/phase4c1a/inspector.py": "3ea9f52a81f8d49f471c628f0777aa5e9f281067723721543aec56226b27e6a7",
+    "readiness_bench/phase4c1a/panel.py": "c44e259055da838b8cdec20c9a1cd953dad65fc9bf02561de281259ed306658a",
+    "readiness_bench/phase4c1a/readers.py": "439728ed8f644836f39460f14bb770de1e9dd8077d8902527f098f211bc4db18",
+    "readiness_bench/phase4c1a/rehearsal.py": "172c69d03794a31aa04a94fc61829fccd779a365ce9b0a1aaf2acbcb3081f166",
+    "tests/phase4c1a_challenges.py": "e27122b8b95cab0bfb10cff641ec0a6e2b1d5da1aadff52fdbfdde931c7ae344",
+    "tests/phase4c1a_independent.py": "90f2f7b221a1d7f737b52e658e279613dc9acc45f7959923fcf866db316f004a"
+  },
+  "version": "phase4c1a-offline-v1"
+}

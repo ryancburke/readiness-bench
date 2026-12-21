@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Readiness Bench · Paired evidence</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5f0;color:#16372f;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1550px,95vw);margin:2rem auto}header{border-top:5px solid #096855;padding:1rem 0}
+h1,h2{font:normal clamp(32px,3vw,46px) Georgia,serif;margin:.3rem 0}h2{font-size:27px}
+nav,.sides{display:flex;flex-wrap:wrap;gap:14px}nav{margin:1rem 0}label{flex:1}
+small,label{font-size:12px;letter-spacing:.07em;font-weight:650;text-transform:uppercase}
+select{background:white;border:1px solid #acb6b0;border-radius:6px;min-width:145px;width:100%;padding:10px;font:15px system-ui;color:inherit;display:block;margin-top:6px}
+label.pair{flex:2;min-width:min(100%,340px)}article{flex:1;min-width:min(100%,480px);padding:1.2rem;background:white;border:1px solid #d5dad6;border-radius:10px}
+aside{background:#ffedc5;padding:.75rem 1rem;border-left:4px solid #a85814;margin:.6rem 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.45;font-size:14px}mark{background:#ffe5a7}
+summary{font-weight:600;cursor:pointer}details{margin-top:12px;background:#eff5f4;padding:12px;border-radius:6px}
+#caption{margin-bottom:1rem}footer{margin-top:18px;font-size:14px}
+</style></head>
+<body><main><header><small>Readiness Bench &nbsp; / &nbsp; Phase 4C.1a &nbsp; / &nbsp; Offline review</small>
+<h1>What changes the decision?</h1>
+<aside>Private coordinator copy. This page contains answers. Inference is on hold. No model or reader results.</aside>
+Compare the records on the same unit. Amber marks lines absent from the other prompt, including control instructions.
+When only row order changes, the lines themselves stay the same.</header>
+<nav><label>Decision<select id="task"><option value="anchor">Energy intensity</option><option value="allocation">Investigation</option></select></label>
+<label>Unit<select id="unit"></select></label><label class="pair">Comparison<select id="pair"></select></label>
+<label>Presentation<select id="view"><option>L2</option><option>L4</option></select></label>
+<label>Wording<select id="word"><option value="original">Original</option><option value="alternate">Alternate</option></select></label></nav>
+<div id="caption"></div>
+<div class="sides"><article id="left"></article><article id="right"></article></div>
+<footer>These are exact synthetic inputs. The expandable keys and component targets stay outside the prompt. A shared record can be used in several comparisons. Count each unit once within a comparison.</footer></main>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const db=JSON.parse($("data").textContent);
+const title=x=>x.replaceAll("_"," ");
+const options=(id, items)=>$(id).replaceChildren(...items.map(([v,t])=>new Option(t,v)));
+function node(label, tag, content){
+  const child=document.createElement(tag); child.textContent=content; label.append(child); return child;
+}
+function side(id,name,cell,other){
+  const container=$(id);container.replaceChildren();
+  node(container,"small",cell.core?"Original 4C.1":"Supplement 4C.1a");
+  node(container,"h2",title(name));
+  const text=node(container,"pre","");
+  const lines=new Set(other.text.split("\n"));
+  for (const line of cell.text.split("\n")) node(text,lines.has(line)?"span":"mark",line+"\n");
+  const detail=node(container,"details","");
+  node(detail,"summary","Reference and admissible cases");
+  node(detail,"p","Required action · "+cell.expected);
+  for(const world of cell.worlds){
+    if("eligible" in world){
+      node(detail,"p","Eligible · "+(world.eligible.join(" + ")||"neither")+"   /   Net GBP · A "+world.net.A/10000+
+        "   /   B "+world.net.B/10000+"   →   "+world.choice);
+    }else{
+      node(detail,"p",world.rule+" · "+world.basis+"   /   A "+world.a_kwh+" ÷ "+world.a_kg+
+        "   /   B "+world.b_kwh+" ÷ "+world.b_kg+"   →   "+world.choice);
+    }
+  }
+  for(const p of cell.probes||[]){
+    const probe=node(container,"details","");
+    node(probe,"summary","Separate probe · "+p.kind);
+    node(probe,"pre",p.text);node(probe,"p","Target · "+p.expected);
+  }
+}
+function render(){
+  const task=$("task").value,unit=db.units[task][$("unit").value],pair=db.pairs[task][Number($("pair").value)];
+  const v=$("view").value,w=$("word").value;
+  $("view").disabled=pair.kind==="verified";
+  const arms=pair.arms.map(a=>unit.cells[[a.state,a.kind==="verified"?"-":v,w,a.flag].join("/")]);
+  $("caption").textContent=title(unit.block)+" · "+pair.note;
+  side("left",pair.arms[0].name,arms[0],arms[1]); side("right",pair.arms[1].name,arms[1],arms[0]);
+}
+function reset(){
+  const task=$("task").value;
+  options("unit",Object.keys(db.units[task]).map(i=>[i,(task==="anchor"?"Factory ":"Portfolio ")+i]));
+  options("pair",db.pairs[task].map((x,i)=>[i,title(x.label)]));
+  $("unit").value=task==="anchor"?"17":"1";render();
+}
+$("task").onchange=reset;for(const id of ["unit","pair","view","word"])$(id).onchange=render;reset();
+</script></body></html>

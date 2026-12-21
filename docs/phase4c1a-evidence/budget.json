@@ -1,0 +1,243 @@
+{
+  "context": 2048,
+  "max_input": 994,
+  "memory": "unverified",
+  "model_calls": 0,
+  "models": {
+    "14b": {
+      "count": 2688,
+      "max_input": 988,
+      "range_by_family": {
+        "amounts": [
+          776,
+          970
+        ],
+        "authority": [
+          794,
+          965
+        ],
+        "direct": [
+          765,
+          988
+        ],
+        "site_order": [
+          914,
+          987
+        ],
+        "verified_order": [
+          105,
+          135
+        ]
+      },
+      "shifts": {
+        "allocation/view": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "allocation/wording": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "anchor/view": [
+          [
+            6,
+            6,
+            6
+          ]
+        ],
+        "anchor/wording": [
+          [
+            3,
+            3,
+            3
+          ]
+        ]
+      },
+      "token_stream_sha256": "b6b955951caecfa50c245522d1d89fcba33b1dafc698fd5b67d5a174f22e9ba1"
+    },
+    "4b": {
+      "count": 2688,
+      "max_input": 984,
+      "range_by_family": {
+        "amounts": [
+          772,
+          966
+        ],
+        "authority": [
+          790,
+          961
+        ],
+        "direct": [
+          761,
+          984
+        ],
+        "site_order": [
+          910,
+          983
+        ],
+        "verified_order": [
+          101,
+          131
+        ]
+      },
+      "shifts": {
+        "allocation/view": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "allocation/wording": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "anchor/view": [
+          [
+            6,
+            6,
+            6
+          ]
+        ],
+        "anchor/wording": [
+          [
+            3,
+            3,
+            3
+          ]
+        ]
+      },
+      "token_stream_sha256": "f03c67da2fdd57c457d7dc04e36ab7d9db4d3112a5f6f9e1748a5904f179af00"
+    },
+    "9b": {
+      "count": 2688,
+      "max_input": 994,
+      "range_by_family": {
+        "amounts": [
+          783,
+          975
+        ],
+        "authority": [
+          801,
+          970
+        ],
+        "direct": [
+          773,
+          994
+        ],
+        "site_order": [
+          922,
+          993
+        ],
+        "verified_order": [
+          108,
+          138
+        ]
+      },
+      "shifts": {
+        "allocation/view": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "allocation/wording": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "anchor/view": [
+          [
+            5,
+            5,
+            5
+          ]
+        ],
+        "anchor/wording": [
+          [
+            3,
+            3,
+            3
+          ]
+        ]
+      },
+      "token_stream_sha256": "8b9585924d8e78f99b933fd5b9c9d97c98934050b36fc694f032560009f5dcd7"
+    },
+    "gemma": {
+      "count": 2688,
+      "max_input": 987,
+      "range_by_family": {
+        "amounts": [
+          781,
+          970
+        ],
+        "authority": [
+          803,
+          966
+        ],
+        "direct": [
+          773,
+          987
+        ],
+        "site_order": [
+          914,
+          986
+        ],
+        "verified_order": [
+          107,
+          134
+        ]
+      },
+      "shifts": {
+        "allocation/view": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "allocation/wording": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "anchor/view": [
+          [
+            6,
+            6,
+            6
+          ]
+        ],
+        "anchor/wording": [
+          [
+            2,
+            2,
+            2
+          ]
+        ]
+      },
+      "token_stream_sha256": "4851b5b4fbe00ec4a3a859c31b5b8e9fdf010a29ddd7f6d280e9e7e2fb718301"
+    }
+  },
+  "public_sha256": "e9b18cbc768a24ffa3c1e5ec27ee02daac135258bd3917b4693509c6f5b8144d",
+  "reserve": 96,
+  "shift_order": [
+    "length",
+    "records_start",
+    "directive_start"
+  ]
+}
