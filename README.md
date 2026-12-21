@@ -12,6 +12,22 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 4C.1a · Offline controls and stopping rule
+
+**[Stopped for independent review](docs/phase4c1a-review.md). Inference remains on hold.**
+The original 24 development units, four configurations and 816 prompts per
+configuration remain intact. A separate supplement adds 312 paired checks,
+isolated component questions and independent changes of candidate and option order.
+The incomplete procedure that solved all 768 original records questions gets
+816/1,152 new direct actions right. A second shortcut fails when the leader
+loses the shared asset and stays ahead. It passes every case where losing that
+asset changes the winner. These are synthetic
+checks. No new model or reader results were collected.
+
+[Frozen rule](docs/phase4c1a-lock.md) · [Analysis](docs/phase4c1a-analysis.md) ·
+[Offline replay and blinded review](docs/phase4c1a-replay.md) ·
+[Decision record](docs/phase4c1a-evidence/decision.json)
+
 ## Phase 4C.1 · Offline amendment for review
 
 **[Critical review of all 24 units](docs/phase4c1-critical-review.md) · Hold inference.**
