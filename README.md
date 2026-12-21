@@ -14,6 +14,14 @@ the proposed path from coded fields to knowledge graphs.
 
 ## Phase 4C.1a · Offline controls and stopping rule
 
+**[Critical review and inference decision](docs/phase4c1a-critical-review.md).**
+Only three factories switch decisions when publication is delayed. A program
+using revision order, one publication check and counts of live links, with
+the other calculations done correctly, reproduces all 3,312 records answers.
+These synthetic checks limit what we can infer about reasoning. The review
+compares the 14,016-call budget with a smaller exploratory option.
+Neither schedule is authorised.
+
 **[Stopped for independent review](docs/phase4c1a-review.md). Inference remains on hold.**
 The original 24 development units, four configurations and 816 prompts per
 configuration remain intact. A separate supplement adds 312 paired checks,
