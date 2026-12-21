@@ -14,6 +14,12 @@ the proposed path from coded fields to knowledge graphs.
 
 ## Phase 4C.1 · Offline amendment for review
 
+**[Critical review of all 24 units](docs/phase4c1-critical-review.md) · Hold inference.**
+A deliberately incomplete procedure recovered all 672 direct decisions
+and 96 component answers without reading installation links, tariff dates
+or current revision history. Earlier counterexamples defeat it. These
+are synthetic checks only. Keep the draw and review the proposed controls.
+
 **No inference authorised.** The [proposed design](docs/phase4c1-design.md)
 retains all four previously screened local configurations for a descriptive
 comparison. One fixed draw supplies 12 factories and 12 portfolios.
