@@ -13,6 +13,10 @@ The offline path uses Python and SQLite. Historical inference and token-counting
 
 ## Reuse
 
-No open-source licence has been selected for this snapshot. Review rights to the project code, documentation and archived outputs separately before redistribution. Model access and the terms of third-party tools remain separate decisions.
+The [MIT licence](LICENSE) applies only to the original Python source and tests in `readiness_bench/`, `tests/`, `benchmark.py` and `test_benchmark.py`.
+
+Documentation, illustrations, datasets, answer keys, archived model replies and other research records are outside this grant. Third-party materials retain their own terms.
+
+Model access and the terms of third-party tools remain separate decisions.
 
 [Return to Readiness Bench](README.md)

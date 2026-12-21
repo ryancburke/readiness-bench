@@ -58,3 +58,7 @@ Two deliberately flawed procedures could solve the latest matched tasks while ig
 - [Explore the research archive](RESEARCH.md) for prior methods, mock controls, recordings and negative results. Treat the examples and reference answers here as exposed development material. Reserve independent factories and unseen templates for confirmation.
 
 [Data, dependencies and reuse](SCOPE.md)
+
+## Licence
+
+[MIT](LICENSE) covers original code only. Documentation, illustrations, datasets, answer keys, archived model replies and other research records are outside this grant. Third-party materials retain their own terms. See the [full scope](SCOPE.md#reuse).
