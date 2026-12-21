@@ -12,6 +12,22 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 4C.1 · Offline amendment for review
+
+**No inference authorised.** The [proposed design](docs/phase4c1-design.md)
+retains all four previously screened local configurations for a descriptive
+comparison. One fixed draw supplies 12 factories and 12 portfolios.
+Each gets two business phrasings and two views. The 672 direct prompts
+and 144 separate diagnostic prompts have independently reproduced keys.
+The [allocation row correction](docs/phase4c1-amendment.md) keeps the
+original draw and removes a first-site imbalance across the two blocks.
+
+The [analysis plan](docs/phase4c1-analysis.md) separates preparation gains,
+substitution and safety. Human wording review is pending. See the
+[offline replay and reader guide](docs/phase4c1-replay.md) for the private
+inspection page and four blinded forms. The [decision](docs/phase4c1-evidence/decision.json)
+keeps the previous failed qualification and the zero-call limit.
+
 ## Phase 4C.0 · Local qualification complete
 
 **Hold Phase 4C.1 for review.** On eight new energy tables, Qwen3 4B

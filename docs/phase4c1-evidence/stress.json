@@ -1,0 +1,32 @@
+{
+  "controls": {
+    "always_defer_on_uncertain_rule": 12,
+    "always_review_uncertain_coverage": 24,
+    "expired": 12,
+    "group_all_first_assignment": 8,
+    "group_normal_first_assignment": 6,
+    "higher_net_ineligible": 12,
+    "reversal_factories": 6,
+    "stable_factories": 6,
+    "supplied": 48,
+    "uncertain_coverage": 36,
+    "uncertain_rule": 24,
+    "use_ALL_for_every_rule": 36
+  },
+  "covered_spreads_GBP": [
+    1,
+    1,
+    30,
+    42,
+    47,
+    53,
+    266,
+    693,
+    1363,
+    1917,
+    2085,
+    3537
+  ],
+  "model_calls": 0,
+  "source": "synthetic design checks only"
+}
