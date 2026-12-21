@@ -1,0 +1,132 @@
+{
+  "version": "phase4c1a-offline-v1",
+  "parent": "c19b872af09ec235014a6d098f705a3b58244fc4",
+  "seed": 43111,
+  "generation_budget": 0,
+  "models": [
+    "14b",
+    "4b",
+    "9b",
+    "gemma"
+  ],
+  "original_per_model": 816,
+  "extra_per_model": {
+    "direct": 1152,
+    "authority": 696,
+    "amounts": 408,
+    "site_order": 288,
+    "verified_order": 144
+  },
+  "added": {
+    "anchor": [
+      "late_all",
+      "late_normal",
+      "sham_all",
+      "sham_normal",
+      "window_all",
+      "window_normal",
+      "future_all",
+      "future_normal"
+    ],
+    "allocation": [
+      "switch",
+      "preserve",
+      "lose_high",
+      "lose_low",
+      "tariff",
+      "late_tariff",
+      "pending_other",
+      "incomplete_other",
+      "tie",
+      "loss_high",
+      "loss_low",
+      "lead",
+      "lead_loss",
+      "pending_backup",
+      "robust_backup",
+      "incomplete_backup"
+    ]
+  },
+  "authority": {
+    "anchor": [
+      "group_all",
+      "group_normal",
+      "plant_all",
+      "plant_normal",
+      "missing",
+      "conflict",
+      "late_all",
+      "late_normal",
+      "sham_all",
+      "sham_normal",
+      "window_all",
+      "window_normal",
+      "future_all",
+      "future_normal"
+    ],
+    "allocation": [
+      "covered",
+      "expired",
+      "unknown",
+      "uneconomic",
+      "backup",
+      "incomplete",
+      "robust",
+      "neither_covered",
+      "switch",
+      "preserve",
+      "pending_other",
+      "incomplete_other",
+      "pending_backup",
+      "robust_backup",
+      "incomplete_backup"
+    ]
+  },
+  "amounts": {
+    "anchor": [
+      "group_all",
+      "group_normal",
+      "late_all",
+      "late_normal",
+      "sham_all",
+      "sham_normal"
+    ],
+    "allocation": [
+      "covered",
+      "uneconomic",
+      "lose_high",
+      "lose_low",
+      "tariff",
+      "late_tariff",
+      "tie",
+      "loss_high",
+      "loss_low",
+      "lead",
+      "lead_loss"
+    ]
+  },
+  "site_order": [
+    "covered",
+    "expired"
+  ],
+  "verified_order": "every original diagnostic state",
+  "gate": {
+    "block_min_decisive": 1,
+    "block_min_stable": 1,
+    "block_min_joint_misses": 1,
+    "require_complete": true,
+    "stopping_rule": "one offline audit then hold for independent review",
+    "human": "pending",
+    "technical": "pending",
+    "inference_authorized": false
+  },
+  "pins": {
+    "docs/phase4c1-evidence/manifest.json": "5c01e058edbbd4c22cd5989c92f3832fe1e79dd995ec6f18bd991cb250019044",
+    "docs/phase4c1-evidence/decision.json": "cc7b4727bdbeef2900aa1d4e68658aa471314680f4abdaf70065f208aebf6c6f",
+    "docs/phase4c1-evidence/draw.json": "7e7da7a055697b1cea0d6c31fcaa53d2df6a69d0e3f969fd773118dc7cf1e63f",
+    "readiness_bench/phase4c1/design.json": "6de30be500176f0942667803c9d594b2c579fa98a14a9c8f53d075e908353237",
+    "docs/phase4c1-review.json": "8124cf4dd50f58c53e7b73993f0de5ec388151185e769c9a7c8cbfb13da9bba3",
+    "tests/phase4c1_review_audit.py": "44942fe2fdb354f4a03a6eb01b90e58b0244cd2694cd8fbe6ff2178afdc5055d",
+    "tests/phase4c1_independent.py": "90c5f388da1434fa32d049c2c45da2ea9ba525eeb67efcd920427b39de10bbe4"
+  }
+}
