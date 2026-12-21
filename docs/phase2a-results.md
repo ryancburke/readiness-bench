@@ -5,7 +5,7 @@ than the matched reference set. It still rewards some shortcuts.** These are
 deterministic calculations on synthetic inputs. They provide no estimates of
 model performance or enterprise prevalence.
 
-[Reproduce the audit](../README.md#phase-2a--benchmark-validity) ·
+[Reproduce the audit](../RESEARCH.md#phase-2a--benchmark-validity) ·
 [Design and review criteria](phase2a-design.md) ·
 [Proposed totals endpoint](totals-contract.md)
 
