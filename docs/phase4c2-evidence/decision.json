@@ -1,0 +1,26 @@
+{
+  "capability_order": null,
+  "confirmation": false,
+  "freeze": "0c9c60f02b0bbe4c7fd9ad8e62b40fe248003a8a",
+  "generation_budget": 0,
+  "historical_baseline": "4b",
+  "human_returns": 0,
+  "human_review": "pending",
+  "independent_review": "pending",
+  "inference_authorized": false,
+  "inherited_flags": [
+    "direct/installation/holder",
+    "chain/installation/holder"
+  ],
+  "manifest_sha256": "0e51689c59fe1ceeb4ea3cc1e720e533e5bc1b78468fbea1a77131918deed239",
+  "model_calls": 0,
+  "phase4c1a": "development_closed_flags_retained",
+  "planned_slots": 8256,
+  "preflight_authorized": false,
+  "preflight_slots_in_benchmark": 0,
+  "previous_pair": "failed_hold",
+  "status": "hold_before_preflight",
+  "technical_preflight": "not_run",
+  "units_per_task": 12,
+  "version": "phase4c2-offline-v1"
+}

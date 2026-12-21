@@ -1,0 +1,45 @@
+{
+  "ids_sha256": "ed53899a3e03675a1ae50469256732e97929b09e1c5ca0ea5e84b0d25208a21f",
+  "input_tokens": 6721256,
+  "model_calls": 0,
+  "models": {
+    "14b": {
+      "max_input": 992,
+      "max_reserved": 1088,
+      "min_input": 105,
+      "total_input": 1677500
+    },
+    "4b": {
+      "max_input": 988,
+      "max_reserved": 1084,
+      "min_input": 101,
+      "total_input": 1669244
+    },
+    "9b": {
+      "max_input": 998,
+      "max_reserved": 1094,
+      "min_input": 108,
+      "total_input": 1691156
+    },
+    "gemma": {
+      "max_input": 993,
+      "max_reserved": 1089,
+      "min_input": 107,
+      "total_input": 1683356
+    }
+  },
+  "native_worker_verified": false,
+  "original_order_retained": true,
+  "per_model": {
+    "certification": 480,
+    "installation": 336,
+    "original": 816,
+    "site_order": 288,
+    "verified_order": 144
+  },
+  "planned_slots": 8256,
+  "prompts": 2064,
+  "schedule_sha256": "fe575b061948aaa23051edc57cf12cf3789b547fef2bec868a8aeb9180c166fa",
+  "supplement_relative_order_retained": true,
+  "units": 24
+}

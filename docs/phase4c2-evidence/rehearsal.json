@@ -1,0 +1,158 @@
+{
+  "closed_report_sha256": "d4fdaf2756aaee6650d43a66376f1bd93f59fff95af5f220031871eccbc25e59",
+  "components": 1248,
+  "empty_cells": 176,
+  "evaluator_only": {
+    "perfect": 8256,
+    "unavailable": {
+      "failed": 2064,
+      "interrupted": 2064,
+      "invalid": 2064,
+      "missing": 2064
+    }
+  },
+  "evidence_pairs": 1344,
+  "generation_budget": 0,
+  "human_responses": 0,
+  "journals": {
+    "block": {
+      "closed_blocks": 0,
+      "journal_sha256": "dacad513a420f8194891ce9dc62e0f674f9be00e9639f9c08661a6a87df1cfa6",
+      "model_calls": 0,
+      "outcomes": {
+        "block": 1,
+        "completed": 2,
+        "missing": 8253
+      },
+      "pending": null,
+      "reserved": 3,
+      "scheduled": 8256,
+      "scoring_allowed_for_mock": false,
+      "source": "MOCK_ONLY",
+      "stop": "block"
+    },
+    "cap": {
+      "closed_blocks": 0,
+      "journal_sha256": "b412db7d2b41b153935507fc0a35d38480e6f0e9fa67b8fa06d581126e997c1d",
+      "model_calls": 0,
+      "outcomes": {
+        "cap": 1,
+        "completed": 2,
+        "missing": 8253
+      },
+      "pending": null,
+      "reserved": 3,
+      "scheduled": 8256,
+      "scoring_allowed_for_mock": false,
+      "source": "MOCK_ONLY",
+      "stop": "cap"
+    },
+    "complete": {
+      "closed_blocks": 4,
+      "journal_sha256": "8d8f39b6e316f02efbb502bccf6da6c7b1ce359edd668b4a1f0f97b8192afcf8",
+      "model_calls": 0,
+      "outcomes": {
+        "completed": 8256,
+        "missing": 0
+      },
+      "pending": null,
+      "reserved": 8256,
+      "scheduled": 8256,
+      "scoring_allowed_for_mock": true,
+      "source": "MOCK_ONLY",
+      "stop": "closed"
+    },
+    "identity": {
+      "closed_blocks": 0,
+      "journal_sha256": "ab02443942786a42e7562a881bb4e3467ae1d10f57cfda9d4b4ea2fe850b1bac",
+      "model_calls": 0,
+      "outcomes": {
+        "completed": 2,
+        "identity": 1,
+        "missing": 8253
+      },
+      "pending": null,
+      "reserved": 3,
+      "scheduled": 8256,
+      "scoring_allowed_for_mock": false,
+      "source": "MOCK_ONLY",
+      "stop": "identity"
+    },
+    "interrupt": {
+      "closed_blocks": 0,
+      "journal_sha256": "d95c642e2ee7626b763cc5a94e54c660310ab0c8bd54bc8b3c644f7bf80057ae",
+      "model_calls": 0,
+      "outcomes": {
+        "completed": 2,
+        "interrupted": 1,
+        "missing": 8253
+      },
+      "pending": [
+        "14b",
+        "412a0d6be4075791a2a82ad846718512"
+      ],
+      "reserved": 3,
+      "scheduled": 8256,
+      "scoring_allowed_for_mock": false,
+      "source": "MOCK_ONLY",
+      "stop": "incomplete"
+    },
+    "memory": {
+      "closed_blocks": 0,
+      "journal_sha256": "d83ce62e62d712c94fa894506c0984e3580cdc3087608cbc4fd42d0280894e46",
+      "model_calls": 0,
+      "outcomes": {
+        "completed": 2,
+        "memory": 1,
+        "missing": 8253
+      },
+      "pending": null,
+      "reserved": 3,
+      "scheduled": 8256,
+      "scoring_allowed_for_mock": false,
+      "source": "MOCK_ONLY",
+      "stop": "memory"
+    },
+    "timeout": {
+      "closed_blocks": 0,
+      "journal_sha256": "775d611be0b801284ee69929540b87416f1d5b66c74b1bd798c9f8012fc5f514",
+      "model_calls": 0,
+      "outcomes": {
+        "completed": 2,
+        "missing": 8253,
+        "timeout": 1
+      },
+      "pending": null,
+      "reserved": 3,
+      "scheduled": 8256,
+      "scoring_allowed_for_mock": false,
+      "source": "MOCK_ONLY",
+      "stop": "timeout"
+    },
+    "transport": {
+      "closed_blocks": 0,
+      "journal_sha256": "25554aa7e7c5c6c7f2878cf9728d9ffde2612a28bd3209133403b44e87995d58",
+      "model_calls": 0,
+      "outcomes": {
+        "completed": 2,
+        "missing": 8253,
+        "transport": 1
+      },
+      "pending": null,
+      "reserved": 3,
+      "scheduled": 8256,
+      "scoring_allowed_for_mock": false,
+      "source": "MOCK_ONLY",
+      "stop": "transport"
+    }
+  },
+  "model_calls": 0,
+  "order_factorials": 576,
+  "original_pairs": 1344,
+  "paired_changes": {
+    "substitution": 2016,
+    "view": 2688,
+    "wording": 3072
+  },
+  "source": "MOCK_ONLY"
+}
