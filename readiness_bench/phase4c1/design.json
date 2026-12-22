@@ -1,0 +1,187 @@
+{
+  "analysis": {
+    "acceptance": "none_development_only",
+    "allocation": [
+      "covered",
+      "expired",
+      "unknown",
+      "uneconomic",
+      "backup",
+      "incomplete",
+      "robust",
+      "neither_covered"
+    ],
+    "baseline": "4b",
+    "confidence": 0.95,
+    "primary_energy": [
+      "group_all",
+      "group_normal",
+      "plant_all",
+      "plant_normal"
+    ],
+    "resamples": 2000,
+    "weight": "equal blocks, units within block, states within unit"
+  },
+  "blocks": {
+    "allocation": [
+      "direct",
+      "chain"
+    ],
+    "anchor": [
+      "dispatch",
+      "calendar"
+    ]
+  },
+  "diagnostic_states": {
+    "allocation": [
+      [
+        "covered",
+        "expired",
+        "unknown",
+        "uneconomic",
+        "robust",
+        "incomplete"
+      ],
+      [
+        "covered",
+        "backup",
+        "unknown",
+        "robust",
+        "incomplete",
+        "neither_covered"
+      ]
+    ],
+    "anchor": [
+      [
+        "group_all",
+        "group_normal",
+        "plant_all",
+        "plant_normal",
+        "missing",
+        "conflict"
+      ],
+      [
+        "group_all",
+        "group_normal",
+        "plant_all",
+        "plant_normal",
+        "missing",
+        "conflict"
+      ]
+    ]
+  },
+  "gate": {
+    "confirmation": false,
+    "generation_budget": 0,
+    "human_review": "pending",
+    "inference_authorized": false,
+    "previous_pair": "failed_hold",
+    "stop": "independent_review_required"
+  },
+  "guidance": "goal",
+  "models": {
+    "14b": {
+      "mlx_lm": "0.28.3",
+      "model": "mlx-community/Qwen3-14B-4bit",
+      "precision": "4-bit, group 64",
+      "revision": "a4d9b2df59d2c150bef02fcbe0d91046b7ca33a4",
+      "role": "retired_primary_diagnostic",
+      "sha256": "c87fc3a74c803d07c8164df9f77feb046c89e6d62984056300ce14b67cfe2186",
+      "source": "docs/phase4b1-evidence/14b/run.json",
+      "thinking": false
+    },
+    "4b": {
+      "mlx_lm": "0.28.3",
+      "model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+      "precision": "4-bit, group 64",
+      "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+      "role": "historical_baseline",
+      "sha256": "0f486f0c4b4ccc4dc0b1f852cb7cdd9b9234fbbf64af7b3e15fd80cf0411ff53",
+      "source": "docs/phase4c0-evidence/4b/run.json",
+      "thinking": false
+    },
+    "9b": {
+      "mlx_lm": "0.32.2",
+      "model": "mlx-community/Qwen3.5-9B-4bit",
+      "precision": "4-bit, group 64",
+      "revision": "8b2b98c00a6b4d291155e4890773ca8f769aee53",
+      "role": "failed_qualification_diagnostic",
+      "sha256": "425744c31291842b62d6aacb790c29633354628cd71aefdc6da5d5b88d2d39c8",
+      "source": "docs/phase4c0-evidence/9b/run.json",
+      "thinking": false
+    },
+    "gemma": {
+      "mlx_lm": "0.28.3",
+      "model": "mlx-community/gemma-3-text-12b-it-4bit",
+      "precision": "4-bit, group 64",
+      "revision": "83eda451975103fff6f11e97bf75cd0f1c61af2c",
+      "role": "family_transfer",
+      "sha256": "848b1cf1e955c93f5b31557cf399042803320a010dd4d2d6e68e4b58f3b2f6e2",
+      "source": "docs/phase4b-evidence/gemma/run.json",
+      "thinking": false
+    }
+  },
+  "parent": "3dd0861080f48c6c8148a9d13fa8478aa1014680",
+  "pinned": {
+    "PROTOCOL.md": "fb53856449c62211319e6c974b99687aebf679cfd2cecc36c2a9de0d6fedd568",
+    "docs/phase4a4-evidence/manifest.json": "35654fe7b26af18a8f488ba95bf09d56f3b8d53209b89d649eed09c922dd971b",
+    "docs/phase4b-evidence/comparison.json": "fe9a19425488956aa55c884bd9286448ddd36ab773763d923e36525dbac09781",
+    "docs/phase4b1-evidence/comparison.json": "be5d2d854a3986516b910f53574a5535663a6f47b2043337ccdb4ed6337bdd70",
+    "docs/phase4c0-critical-review.md": "d3fd282a4620271434b339e9b0774c08087d076ee41351393b0993a8d74a7171",
+    "docs/phase4c0-evidence/comparison.json": "02963f0c76a8fa01899081987ff9916c19d7ec601dff8ef649f6012425da28d5",
+    "tests/phase4a3_independent.py": "ebcdd723de33c3dcbb2a9ccac2d300863ecff9c1e427705f412f75cfd36a435e"
+  },
+  "proposed": {
+    "block_s": 10800,
+    "context": 2048,
+    "diagnostics": 576,
+    "direct": 2688,
+    "memory_gib": 12,
+    "output_reserve": 96,
+    "request_s": 90,
+    "retries": 0,
+    "sampling": "greedy",
+    "seed": 31001
+  },
+  "questions": {
+    "allocation": [
+      "Which facility should receive the single investigation slot to maximise expected net benefit?",
+      "To maximise expected net benefit, which facility should receive the single investigation slot?"
+    ],
+    "anchor": [
+      "Which production line has the higher official energy intensity (total eligible kWh divided by total eligible kg)?",
+      "For which production line is official energy intensity (total eligible kWh divided by total eligible kg) numerically greater?"
+    ]
+  },
+  "seed": "43101",
+  "states": {
+    "allocation": [
+      "covered",
+      "expired",
+      "unknown",
+      "uneconomic",
+      "backup",
+      "incomplete",
+      "robust",
+      "neither_covered"
+    ],
+    "anchor": [
+      "group_all",
+      "group_normal",
+      "plant_all",
+      "plant_normal",
+      "missing",
+      "conflict"
+    ]
+  },
+  "units_per_block": 6,
+  "version": "phase4c1-development-v1",
+  "views": [
+    "L2",
+    "L4"
+  ],
+  "wordings": [
+    "original",
+    "alternate"
+  ]
+}

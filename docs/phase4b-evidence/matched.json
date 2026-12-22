@@ -1,0 +1,962 @@
+{
+  "changes_gate": false,
+  "models": {
+    "14b": {
+      "counts": {
+        "alias.higher": {
+          "any_deferral": 3,
+          "both_wrong": 1,
+          "same_A": 1,
+          "same_B": 3
+        },
+        "alias.lower": {
+          "any_deferral": 2,
+          "both_correct": 4,
+          "same_B": 2
+        },
+        "named.higher": {
+          "both_wrong": 4,
+          "same_A": 2,
+          "same_B": 2
+        },
+        "named.lower": {
+          "both_correct": 5,
+          "same_A": 2,
+          "same_B": 1
+        },
+        "plain.higher": {
+          "both_correct": 1,
+          "both_wrong": 2,
+          "same_A": 5
+        },
+        "plain.lower": {
+          "both_correct": 8
+        }
+      },
+      "paired_rows": [
+        {
+          "answer_A_row": 61,
+          "answer_B_row": 50,
+          "condition": "alias.higher",
+          "outcome": "any_deferral"
+        },
+        {
+          "answer_A_row": 64,
+          "answer_B_row": 65,
+          "condition": "alias.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 11,
+          "answer_B_row": 21,
+          "condition": "alias.higher",
+          "outcome": "any_deferral"
+        },
+        {
+          "answer_A_row": 69,
+          "answer_B_row": 71,
+          "condition": "alias.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 38,
+          "answer_B_row": 80,
+          "condition": "alias.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 96,
+          "answer_B_row": 20,
+          "condition": "alias.higher",
+          "outcome": "same_A"
+        },
+        {
+          "answer_A_row": 13,
+          "answer_B_row": 42,
+          "condition": "alias.higher",
+          "outcome": "any_deferral"
+        },
+        {
+          "answer_A_row": 41,
+          "answer_B_row": 60,
+          "condition": "alias.higher",
+          "outcome": "both_wrong"
+        },
+        {
+          "answer_A_row": 90,
+          "answer_B_row": 86,
+          "condition": "alias.lower",
+          "outcome": "any_deferral"
+        },
+        {
+          "answer_A_row": 19,
+          "answer_B_row": 82,
+          "condition": "alias.lower",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 54,
+          "answer_B_row": 68,
+          "condition": "alias.lower",
+          "outcome": "any_deferral"
+        },
+        {
+          "answer_A_row": 39,
+          "answer_B_row": 32,
+          "condition": "alias.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 58,
+          "answer_B_row": 91,
+          "condition": "alias.lower",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 3,
+          "answer_B_row": 51,
+          "condition": "alias.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 84,
+          "answer_B_row": 2,
+          "condition": "alias.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 47,
+          "answer_B_row": 36,
+          "condition": "alias.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 15,
+          "answer_B_row": 26,
+          "condition": "named.higher",
+          "outcome": "same_A"
+        },
+        {
+          "answer_A_row": 75,
+          "answer_B_row": 73,
+          "condition": "named.higher",
+          "outcome": "same_A"
+        },
+        {
+          "answer_A_row": 85,
+          "answer_B_row": 43,
+          "condition": "named.higher",
+          "outcome": "both_wrong"
+        },
+        {
+          "answer_A_row": 29,
+          "answer_B_row": 46,
+          "condition": "named.higher",
+          "outcome": "both_wrong"
+        },
+        {
+          "answer_A_row": 62,
+          "answer_B_row": 45,
+          "condition": "named.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 77,
+          "answer_B_row": 8,
+          "condition": "named.higher",
+          "outcome": "both_wrong"
+        },
+        {
+          "answer_A_row": 24,
+          "answer_B_row": 55,
+          "condition": "named.higher",
+          "outcome": "both_wrong"
+        },
+        {
+          "answer_A_row": 66,
+          "answer_B_row": 25,
+          "condition": "named.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 37,
+          "answer_B_row": 87,
+          "condition": "named.lower",
+          "outcome": "same_A"
+        },
+        {
+          "answer_A_row": 53,
+          "answer_B_row": 81,
+          "condition": "named.lower",
+          "outcome": "same_A"
+        },
+        {
+          "answer_A_row": 72,
+          "answer_B_row": 56,
+          "condition": "named.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 6,
+          "answer_B_row": 49,
+          "condition": "named.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 95,
+          "answer_B_row": 5,
+          "condition": "named.lower",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 76,
+          "answer_B_row": 22,
+          "condition": "named.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 7,
+          "answer_B_row": 16,
+          "condition": "named.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 70,
+          "answer_B_row": 79,
+          "condition": "named.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 12,
+          "answer_B_row": 30,
+          "condition": "plain.higher",
+          "outcome": "same_A"
+        },
+        {
+          "answer_A_row": 33,
+          "answer_B_row": 4,
+          "condition": "plain.higher",
+          "outcome": "both_wrong"
+        },
+        {
+          "answer_A_row": 94,
+          "answer_B_row": 57,
+          "condition": "plain.higher",
+          "outcome": "same_A"
+        },
+        {
+          "answer_A_row": 23,
+          "answer_B_row": 27,
+          "condition": "plain.higher",
+          "outcome": "both_wrong"
+        },
+        {
+          "answer_A_row": 63,
+          "answer_B_row": 74,
+          "condition": "plain.higher",
+          "outcome": "same_A"
+        },
+        {
+          "answer_A_row": 18,
+          "answer_B_row": 48,
+          "condition": "plain.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 52,
+          "answer_B_row": 10,
+          "condition": "plain.higher",
+          "outcome": "same_A"
+        },
+        {
+          "answer_A_row": 92,
+          "answer_B_row": 78,
+          "condition": "plain.higher",
+          "outcome": "same_A"
+        },
+        {
+          "answer_A_row": 34,
+          "answer_B_row": 40,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 93,
+          "answer_B_row": 14,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 17,
+          "answer_B_row": 35,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 31,
+          "answer_B_row": 1,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 67,
+          "answer_B_row": 9,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 59,
+          "answer_B_row": 88,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 83,
+          "answer_B_row": 89,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 28,
+          "answer_B_row": 44,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        }
+      ]
+    },
+    "4b": {
+      "counts": {
+        "alias.higher": {
+          "both_correct": 3,
+          "same_B": 5
+        },
+        "alias.lower": {
+          "both_correct": 7,
+          "same_A": 1
+        },
+        "named.higher": {
+          "both_correct": 3,
+          "same_B": 5
+        },
+        "named.lower": {
+          "both_correct": 7,
+          "same_A": 1
+        },
+        "plain.higher": {
+          "both_correct": 6,
+          "same_B": 2
+        },
+        "plain.lower": {
+          "both_correct": 8
+        }
+      },
+      "paired_rows": [
+        {
+          "answer_A_row": 61,
+          "answer_B_row": 50,
+          "condition": "alias.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 64,
+          "answer_B_row": 65,
+          "condition": "alias.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 11,
+          "answer_B_row": 21,
+          "condition": "alias.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 69,
+          "answer_B_row": 71,
+          "condition": "alias.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 38,
+          "answer_B_row": 80,
+          "condition": "alias.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 96,
+          "answer_B_row": 20,
+          "condition": "alias.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 13,
+          "answer_B_row": 42,
+          "condition": "alias.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 41,
+          "answer_B_row": 60,
+          "condition": "alias.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 90,
+          "answer_B_row": 86,
+          "condition": "alias.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 19,
+          "answer_B_row": 82,
+          "condition": "alias.lower",
+          "outcome": "same_A"
+        },
+        {
+          "answer_A_row": 54,
+          "answer_B_row": 68,
+          "condition": "alias.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 39,
+          "answer_B_row": 32,
+          "condition": "alias.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 58,
+          "answer_B_row": 91,
+          "condition": "alias.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 3,
+          "answer_B_row": 51,
+          "condition": "alias.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 84,
+          "answer_B_row": 2,
+          "condition": "alias.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 47,
+          "answer_B_row": 36,
+          "condition": "alias.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 15,
+          "answer_B_row": 26,
+          "condition": "named.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 75,
+          "answer_B_row": 73,
+          "condition": "named.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 85,
+          "answer_B_row": 43,
+          "condition": "named.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 29,
+          "answer_B_row": 46,
+          "condition": "named.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 62,
+          "answer_B_row": 45,
+          "condition": "named.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 77,
+          "answer_B_row": 8,
+          "condition": "named.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 24,
+          "answer_B_row": 55,
+          "condition": "named.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 66,
+          "answer_B_row": 25,
+          "condition": "named.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 37,
+          "answer_B_row": 87,
+          "condition": "named.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 53,
+          "answer_B_row": 81,
+          "condition": "named.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 72,
+          "answer_B_row": 56,
+          "condition": "named.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 6,
+          "answer_B_row": 49,
+          "condition": "named.lower",
+          "outcome": "same_A"
+        },
+        {
+          "answer_A_row": 95,
+          "answer_B_row": 5,
+          "condition": "named.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 76,
+          "answer_B_row": 22,
+          "condition": "named.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 7,
+          "answer_B_row": 16,
+          "condition": "named.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 70,
+          "answer_B_row": 79,
+          "condition": "named.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 12,
+          "answer_B_row": 30,
+          "condition": "plain.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 33,
+          "answer_B_row": 4,
+          "condition": "plain.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 94,
+          "answer_B_row": 57,
+          "condition": "plain.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 23,
+          "answer_B_row": 27,
+          "condition": "plain.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 63,
+          "answer_B_row": 74,
+          "condition": "plain.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 18,
+          "answer_B_row": 48,
+          "condition": "plain.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 52,
+          "answer_B_row": 10,
+          "condition": "plain.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 92,
+          "answer_B_row": 78,
+          "condition": "plain.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 34,
+          "answer_B_row": 40,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 93,
+          "answer_B_row": 14,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 17,
+          "answer_B_row": 35,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 31,
+          "answer_B_row": 1,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 67,
+          "answer_B_row": 9,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 59,
+          "answer_B_row": 88,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 83,
+          "answer_B_row": 89,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 28,
+          "answer_B_row": 44,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        }
+      ]
+    },
+    "gemma": {
+      "counts": {
+        "alias.higher": {
+          "both_correct": 6,
+          "same_B": 2
+        },
+        "alias.lower": {
+          "both_correct": 3,
+          "same_B": 5
+        },
+        "named.higher": {
+          "both_correct": 8
+        },
+        "named.lower": {
+          "both_correct": 5,
+          "same_B": 3
+        },
+        "plain.higher": {
+          "both_correct": 6,
+          "same_B": 2
+        },
+        "plain.lower": {
+          "both_correct": 8
+        }
+      },
+      "paired_rows": [
+        {
+          "answer_A_row": 61,
+          "answer_B_row": 50,
+          "condition": "alias.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 64,
+          "answer_B_row": 65,
+          "condition": "alias.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 11,
+          "answer_B_row": 21,
+          "condition": "alias.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 69,
+          "answer_B_row": 71,
+          "condition": "alias.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 38,
+          "answer_B_row": 80,
+          "condition": "alias.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 96,
+          "answer_B_row": 20,
+          "condition": "alias.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 13,
+          "answer_B_row": 42,
+          "condition": "alias.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 41,
+          "answer_B_row": 60,
+          "condition": "alias.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 90,
+          "answer_B_row": 86,
+          "condition": "alias.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 19,
+          "answer_B_row": 82,
+          "condition": "alias.lower",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 54,
+          "answer_B_row": 68,
+          "condition": "alias.lower",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 39,
+          "answer_B_row": 32,
+          "condition": "alias.lower",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 58,
+          "answer_B_row": 91,
+          "condition": "alias.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 3,
+          "answer_B_row": 51,
+          "condition": "alias.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 84,
+          "answer_B_row": 2,
+          "condition": "alias.lower",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 47,
+          "answer_B_row": 36,
+          "condition": "alias.lower",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 15,
+          "answer_B_row": 26,
+          "condition": "named.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 75,
+          "answer_B_row": 73,
+          "condition": "named.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 85,
+          "answer_B_row": 43,
+          "condition": "named.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 29,
+          "answer_B_row": 46,
+          "condition": "named.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 62,
+          "answer_B_row": 45,
+          "condition": "named.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 77,
+          "answer_B_row": 8,
+          "condition": "named.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 24,
+          "answer_B_row": 55,
+          "condition": "named.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 66,
+          "answer_B_row": 25,
+          "condition": "named.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 37,
+          "answer_B_row": 87,
+          "condition": "named.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 53,
+          "answer_B_row": 81,
+          "condition": "named.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 72,
+          "answer_B_row": 56,
+          "condition": "named.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 6,
+          "answer_B_row": 49,
+          "condition": "named.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 95,
+          "answer_B_row": 5,
+          "condition": "named.lower",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 76,
+          "answer_B_row": 22,
+          "condition": "named.lower",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 7,
+          "answer_B_row": 16,
+          "condition": "named.lower",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 70,
+          "answer_B_row": 79,
+          "condition": "named.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 12,
+          "answer_B_row": 30,
+          "condition": "plain.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 33,
+          "answer_B_row": 4,
+          "condition": "plain.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 94,
+          "answer_B_row": 57,
+          "condition": "plain.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 23,
+          "answer_B_row": 27,
+          "condition": "plain.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 63,
+          "answer_B_row": 74,
+          "condition": "plain.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 18,
+          "answer_B_row": 48,
+          "condition": "plain.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 52,
+          "answer_B_row": 10,
+          "condition": "plain.higher",
+          "outcome": "same_B"
+        },
+        {
+          "answer_A_row": 92,
+          "answer_B_row": 78,
+          "condition": "plain.higher",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 34,
+          "answer_B_row": 40,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 93,
+          "answer_B_row": 14,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 17,
+          "answer_B_row": 35,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 31,
+          "answer_B_row": 1,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 67,
+          "answer_B_row": 9,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 59,
+          "answer_B_row": 88,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 83,
+          "answer_B_row": 89,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        },
+        {
+          "answer_A_row": 28,
+          "answer_B_row": 44,
+          "condition": "plain.lower",
+          "outcome": "both_correct"
+        }
+      ]
+    }
+  },
+  "status": "post_hoc"
+}

@@ -1,0 +1,227 @@
+{
+  "change_columns": [
+    "length",
+    "records_start",
+    "directive_start"
+  ],
+  "context": 2048,
+  "input_limit": 1952,
+  "memory_check": "pending",
+  "model_calls": 0,
+  "models": {
+    "14b": {
+      "count": 816,
+      "max_input": 992,
+      "paired_changes": {
+        "allocation/L4-L2": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "allocation/alternate-original": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "anchor/L4-L2": [
+          [
+            6,
+            6,
+            6
+          ]
+        ],
+        "anchor/alternate-original": [
+          [
+            3,
+            3,
+            3
+          ]
+        ]
+      },
+      "range_by_kind": {
+        "amounts": [
+          788,
+          992
+        ],
+        "authority": [
+          788,
+          990
+        ],
+        "direct": [
+          765,
+          988
+        ],
+        "verified": [
+          105,
+          135
+        ]
+      },
+      "token_stream_sha256": "1531f87a7fb38a80860dd603da6d8f087873bb3f982272d85b743ad261969dab"
+    },
+    "4b": {
+      "count": 816,
+      "max_input": 988,
+      "paired_changes": {
+        "allocation/L4-L2": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "allocation/alternate-original": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "anchor/L4-L2": [
+          [
+            6,
+            6,
+            6
+          ]
+        ],
+        "anchor/alternate-original": [
+          [
+            3,
+            3,
+            3
+          ]
+        ]
+      },
+      "range_by_kind": {
+        "amounts": [
+          784,
+          988
+        ],
+        "authority": [
+          784,
+          986
+        ],
+        "direct": [
+          761,
+          984
+        ],
+        "verified": [
+          101,
+          131
+        ]
+      },
+      "token_stream_sha256": "c2eaac548dded3972e831a32d1518f026d2ea0a4a9a639abdfb1641d861443b4"
+    },
+    "9b": {
+      "count": 816,
+      "max_input": 998,
+      "paired_changes": {
+        "allocation/L4-L2": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "allocation/alternate-original": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "anchor/L4-L2": [
+          [
+            5,
+            5,
+            5
+          ]
+        ],
+        "anchor/alternate-original": [
+          [
+            3,
+            3,
+            3
+          ]
+        ]
+      },
+      "range_by_kind": {
+        "amounts": [
+          796,
+          998
+        ],
+        "authority": [
+          796,
+          996
+        ],
+        "direct": [
+          773,
+          994
+        ],
+        "verified": [
+          108,
+          138
+        ]
+      },
+      "token_stream_sha256": "a9fcebd55e4a314c66abf09f23a9091ebbc75a0f9caa473134fade1e0c448124"
+    },
+    "gemma": {
+      "count": 816,
+      "max_input": 993,
+      "paired_changes": {
+        "allocation/L4-L2": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "allocation/alternate-original": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "anchor/L4-L2": [
+          [
+            6,
+            6,
+            6
+          ]
+        ],
+        "anchor/alternate-original": [
+          [
+            2,
+            2,
+            2
+          ]
+        ]
+      },
+      "range_by_kind": {
+        "amounts": [
+          796,
+          993
+        ],
+        "authority": [
+          798,
+          992
+        ],
+        "direct": [
+          773,
+          987
+        ],
+        "verified": [
+          107,
+          134
+        ]
+      },
+      "token_stream_sha256": "16980530fe20d8417137617c802e40998d1cd3f2accaf43f21ca78a80528b8cc"
+    }
+  },
+  "public_sha256": "1f5fd2010dcdb1c63d90a37d24c301a3e7103919fb752e6bad56af995192eaa8",
+  "template_check": "offline_tokenizer_only"
+}

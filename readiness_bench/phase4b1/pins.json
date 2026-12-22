@@ -1,0 +1,25 @@
+{
+  "inputs": {
+    "14b": "ce80b92b3bc1db3389968d9bb551c1e775583353ac8fe4280ae6eef97e29d4a9",
+    "4b": "c1c3fa3c3d9b985be962c0482c019a466fd1999b0869c5332f4d3432d1777da6"
+  },
+  "panel": {
+    "private/key.jsonl": "cbc0d61762a8a0572a5feb2f952a8a8e10b42816628e6528eae7a9bba70089b2",
+    "prompts.jsonl": "951c0e76df69f73e2d6f6a48cbe67af42500d039d4a39735303d3651a0037842"
+  },
+  "phase4b": {
+    "comparison.json": "fe9a19425488956aa55c884bd9286448ddd36ab773763d923e36525dbac09781",
+    "independent.json": "abbcb61eb53b8807531e2f2c54d2cd4eb7a0809f2143c44589a4677ec828ad2b",
+    "matched.json": "b14efc49e35e8fbe6d72820cbdd9b48d449879ebff434ab51fbebf748186eef2"
+  },
+  "required": 7,
+  "tokens": {
+    "14b": 100,
+    "4b": 96
+  },
+  "version": "phase4b1-v1",
+  "worker": {
+    "14b": "63c28c105085fa6bc646baba4f938b0b4fd81e1f46de5bc41ee9c56b65d162dd",
+    "4b": "ac03970b4fb1768ec9e413309765ef347377f5a8e5c56be7597f39728ad80785"
+  }
+}

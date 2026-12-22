@@ -1,0 +1,22 @@
+{
+  "inputs": {
+    "14b": "0cbc2c41e5323fbff0ec017a40f8a9cac59c8e4262ac4f1b7fb8ed973905278f",
+    "4b": "f6e2325b224b9786d53bd39d9e3c317206698f01aa03fa08d56272fd9dbdcaaf",
+    "gemma": "4b694a1618c5da2676c205f02317efdcea03fa89369a0372b25395f70e51bca8"
+  },
+  "panel": {
+    "private/key.jsonl": "dc47acb175281d372dc3215141c183c81b5000fc59f689e01cb25ddc0892d751",
+    "prompts.jsonl": "f99e250621f0684696bf48d8dc4322a4254af48e521f654b0a59bf193d323202"
+  },
+  "phase4a4": {
+    "critique.json": "c6fcd75385466f4e6a3f0b7001376a6b9b39074a15d76da05795e851479c14d3",
+    "decision.json": "f6f660ef9a41fca6f900cf2f84f36b262bfbff2c27588da0a1fc3b9b93e33907",
+    "manifest.json": "35654fe7b26af18a8f488ba95bf09d56f3b8d53209b89d649eed09c922dd971b"
+  },
+  "version": "phase4b-v1",
+  "worker": {
+    "14b": "63c28c105085fa6bc646baba4f938b0b4fd81e1f46de5bc41ee9c56b65d162dd",
+    "4b": "ac03970b4fb1768ec9e413309765ef347377f5a8e5c56be7597f39728ad80785",
+    "gemma": "e5c165215b17cb7e14bd3aa79897cd8c66d22256662e4a52977200578385bbb7"
+  }
+}

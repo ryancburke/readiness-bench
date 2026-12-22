@@ -1,0 +1,40 @@
+{
+  "additional_slots": 10752,
+  "amended_units": 24,
+  "blind_items": 64,
+  "capability_order": null,
+  "confirmation": false,
+  "control_checks": {
+    "construction": "hold",
+    "generation_budget": 0,
+    "inference_authorized": false,
+    "primary_problems": [],
+    "problems": [
+      "direct/installation/holder",
+      "chain/installation/holder"
+    ]
+  },
+  "generation_budget": 0,
+  "human_returns": 0,
+  "human_review": "pending",
+  "inference_authorized": false,
+  "live_feasibility": "pending",
+  "manifest_sha256": "eb28749ffb4fcb1d81f6a7fdba7bcfb6c2b89aa5708ce10156355afac6d6e37c",
+  "max_supplement_input": 994,
+  "model_calls": 0,
+  "new_units": 0,
+  "original_per_model": 816,
+  "original_slots": 3264,
+  "planned_if_both_approved": 14016,
+  "previous_pair": "failed_hold",
+  "roles": {
+    "14b": "retired_primary_diagnostic",
+    "4b": "historical_baseline",
+    "9b": "failed_qualification_diagnostic",
+    "gemma": "family_transfer"
+  },
+  "status": "hold_for_independent_review",
+  "supplement_per_model": 2688,
+  "tokenizer_only": true,
+  "version": "phase4c1a-offline-v1"
+}

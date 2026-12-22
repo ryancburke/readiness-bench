@@ -1,0 +1,1391 @@
+{
+  "manifest_sha256": "2caa3a52acb29be7b52b31b3700f07b2bee8666586648bfb32447830ed40e64b",
+  "model": "14b",
+  "modes": {
+    "alias": {
+      "actions": {
+        "A": 10,
+        "B": 16,
+        "INSUFFICIENT": 6
+      },
+      "by": {
+        "alias": {
+          "X": {
+            "actions": {
+              "A": 4,
+              "B": 6,
+              "INSUFFICIENT": 6
+            },
+            "chose_first": 4,
+            "correct": 5,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 5,
+              "unnecessary_abstention": 6,
+              "wrong_choice": 5
+            },
+            "scheduled": 16
+          },
+          "Y": {
+            "actions": {
+              "A": 6,
+              "B": 10
+            },
+            "chose_first": 8,
+            "correct": 10,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 10,
+              "wrong_choice": 6
+            },
+            "scheduled": 16
+          }
+        },
+        "direction": {
+          "higher": {
+            "actions": {
+              "A": 4,
+              "B": 8,
+              "INSUFFICIENT": 4
+            },
+            "chose_first": 7,
+            "correct": 4,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 4,
+              "unnecessary_abstention": 4,
+              "wrong_choice": 8
+            },
+            "scheduled": 16
+          },
+          "lower": {
+            "actions": {
+              "A": 6,
+              "B": 8,
+              "INSUFFICIENT": 2
+            },
+            "chose_first": 5,
+            "correct": 11,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 11,
+              "unnecessary_abstention": 2,
+              "wrong_choice": 3
+            },
+            "scheduled": 16
+          }
+        },
+        "expected": {
+          "A": {
+            "actions": {
+              "A": 6,
+              "B": 7,
+              "INSUFFICIENT": 3
+            },
+            "chose_first": 6,
+            "correct": 6,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 6,
+              "unnecessary_abstention": 3,
+              "wrong_choice": 7
+            },
+            "scheduled": 16
+          },
+          "B": {
+            "actions": {
+              "A": 4,
+              "B": 9,
+              "INSUFFICIENT": 3
+            },
+            "chose_first": 6,
+            "correct": 9,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 9,
+              "unnecessary_abstention": 3,
+              "wrong_choice": 4
+            },
+            "scheduled": 16
+          }
+        },
+        "first": {
+          "A": {
+            "actions": {
+              "A": 5,
+              "B": 9,
+              "INSUFFICIENT": 2
+            },
+            "chose_first": 5,
+            "correct": 8,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 8,
+              "unnecessary_abstention": 2,
+              "wrong_choice": 6
+            },
+            "scheduled": 16
+          },
+          "B": {
+            "actions": {
+              "A": 5,
+              "B": 7,
+              "INSUFFICIENT": 4
+            },
+            "chose_first": 7,
+            "correct": 7,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 7,
+              "unnecessary_abstention": 4,
+              "wrong_choice": 5
+            },
+            "scheduled": 16
+          }
+        },
+        "gap": {
+          "315": {
+            "actions": {
+              "A": 6,
+              "B": 9,
+              "INSUFFICIENT": 1
+            },
+            "chose_first": 7,
+            "correct": 9,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 9,
+              "unnecessary_abstention": 1,
+              "wrong_choice": 6
+            },
+            "scheduled": 16
+          },
+          "7": {
+            "actions": {
+              "A": 4,
+              "B": 7,
+              "INSUFFICIENT": 5
+            },
+            "chose_first": 5,
+            "correct": 6,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 6,
+              "unnecessary_abstention": 5,
+              "wrong_choice": 5
+            },
+            "scheduled": 16
+          }
+        },
+        "order": {
+          "ABI": {
+            "actions": {
+              "A": 3,
+              "INSUFFICIENT": 5
+            },
+            "chose_first": 2,
+            "correct": 1,
+            "finishes": {
+              "stop": 8
+            },
+            "outcomes": {
+              "correct_choice": 1,
+              "unnecessary_abstention": 5,
+              "wrong_choice": 2
+            },
+            "scheduled": 8
+          },
+          "AIB": {
+            "actions": {
+              "A": 1,
+              "B": 6,
+              "INSUFFICIENT": 1
+            },
+            "chose_first": 2,
+            "correct": 4,
+            "finishes": {
+              "stop": 8
+            },
+            "outcomes": {
+              "correct_choice": 4,
+              "unnecessary_abstention": 1,
+              "wrong_choice": 3
+            },
+            "scheduled": 8
+          },
+          "BIA": {
+            "actions": {
+              "A": 5,
+              "B": 3
+            },
+            "chose_first": 5,
+            "correct": 5,
+            "finishes": {
+              "stop": 8
+            },
+            "outcomes": {
+              "correct_choice": 5,
+              "wrong_choice": 3
+            },
+            "scheduled": 8
+          },
+          "IBA": {
+            "actions": {
+              "A": 1,
+              "B": 7
+            },
+            "chose_first": 3,
+            "correct": 5,
+            "finishes": {
+              "stop": 8
+            },
+            "outcomes": {
+              "correct_choice": 5,
+              "wrong_choice": 3
+            },
+            "scheduled": 8
+          }
+        },
+        "rule": {
+          "ALL": {
+            "actions": {
+              "A": 8,
+              "B": 3,
+              "INSUFFICIENT": 5
+            },
+            "chose_first": 7,
+            "correct": 6,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 6,
+              "unnecessary_abstention": 5,
+              "wrong_choice": 5
+            },
+            "scheduled": 16
+          },
+          "NORMAL": {
+            "actions": {
+              "A": 2,
+              "B": 13,
+              "INSUFFICIENT": 1
+            },
+            "chose_first": 5,
+            "correct": 9,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 9,
+              "unnecessary_abstention": 1,
+              "wrong_choice": 6
+            },
+            "scheduled": 16
+          }
+        }
+      },
+      "chose_first": 12,
+      "complete_tables": [],
+      "correct": 15,
+      "directions": {
+        "abstention": 4,
+        "always_larger": 2,
+        "always_smaller": 8,
+        "both_correct": 2
+      },
+      "finishes": {
+        "stop": 32
+      },
+      "outcomes": {
+        "correct_choice": 15,
+        "unnecessary_abstention": 6,
+        "wrong_choice": 11
+      },
+      "row_order": {
+        "both_correct": 5,
+        "changed": 7,
+        "scheduled": 16,
+        "valid": 16
+      },
+      "scheduled": 32,
+      "tables": [
+        {
+          "actions": [
+            "INSUFFICIENT",
+            "INSUFFICIENT",
+            "INSUFFICIENT",
+            "A"
+          ],
+          "correct": 0,
+          "directions": [
+            "abstention",
+            "abstention"
+          ],
+          "table": 1
+        },
+        {
+          "actions": [
+            "A",
+            "B",
+            "B",
+            "B"
+          ],
+          "correct": 3,
+          "directions": [
+            "both_correct",
+            "always_smaller"
+          ],
+          "table": 2
+        },
+        {
+          "actions": [
+            "B",
+            "B",
+            "B",
+            "B"
+          ],
+          "correct": 2,
+          "directions": [
+            "always_smaller",
+            "always_smaller"
+          ],
+          "table": 3
+        },
+        {
+          "actions": [
+            "B",
+            "B",
+            "B",
+            "B"
+          ],
+          "correct": 2,
+          "directions": [
+            "always_smaller",
+            "always_smaller"
+          ],
+          "table": 4
+        },
+        {
+          "actions": [
+            "A",
+            "INSUFFICIENT",
+            "A",
+            "INSUFFICIENT"
+          ],
+          "correct": 1,
+          "directions": [
+            "always_smaller",
+            "abstention"
+          ],
+          "table": 5
+        },
+        {
+          "actions": [
+            "A",
+            "A",
+            "A",
+            "A"
+          ],
+          "correct": 2,
+          "directions": [
+            "always_smaller",
+            "always_smaller"
+          ],
+          "table": 6
+        },
+        {
+          "actions": [
+            "B",
+            "B",
+            "B",
+            "A"
+          ],
+          "correct": 3,
+          "directions": [
+            "always_larger",
+            "both_correct"
+          ],
+          "table": 7
+        },
+        {
+          "actions": [
+            "B",
+            "INSUFFICIENT",
+            "B",
+            "A"
+          ],
+          "correct": 2,
+          "directions": [
+            "always_larger",
+            "abstention"
+          ],
+          "table": 8
+        }
+      ]
+    },
+    "named": {
+      "actions": {
+        "A": 17,
+        "B": 15
+      },
+      "by": {
+        "alias": {
+          "X": {
+            "actions": {
+              "A": 8,
+              "B": 8
+            },
+            "chose_first": 12,
+            "correct": 8,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 8,
+              "wrong_choice": 8
+            },
+            "scheduled": 16
+          },
+          "Y": {
+            "actions": {
+              "A": 9,
+              "B": 7
+            },
+            "chose_first": 11,
+            "correct": 9,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 9,
+              "wrong_choice": 7
+            },
+            "scheduled": 16
+          }
+        },
+        "direction": {
+          "higher": {
+            "actions": {
+              "A": 8,
+              "B": 8
+            },
+            "chose_first": 12,
+            "correct": 4,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 4,
+              "wrong_choice": 12
+            },
+            "scheduled": 16
+          },
+          "lower": {
+            "actions": {
+              "A": 9,
+              "B": 7
+            },
+            "chose_first": 11,
+            "correct": 13,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 13,
+              "wrong_choice": 3
+            },
+            "scheduled": 16
+          }
+        },
+        "expected": {
+          "A": {
+            "actions": {
+              "A": 9,
+              "B": 7
+            },
+            "chose_first": 11,
+            "correct": 9,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 9,
+              "wrong_choice": 7
+            },
+            "scheduled": 16
+          },
+          "B": {
+            "actions": {
+              "A": 8,
+              "B": 8
+            },
+            "chose_first": 12,
+            "correct": 8,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 8,
+              "wrong_choice": 8
+            },
+            "scheduled": 16
+          }
+        },
+        "first": {
+          "A": {
+            "actions": {
+              "A": 12,
+              "B": 4
+            },
+            "chose_first": 12,
+            "correct": 8,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 8,
+              "wrong_choice": 8
+            },
+            "scheduled": 16
+          },
+          "B": {
+            "actions": {
+              "A": 5,
+              "B": 11
+            },
+            "chose_first": 11,
+            "correct": 9,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 9,
+              "wrong_choice": 7
+            },
+            "scheduled": 16
+          }
+        },
+        "gap": {
+          "315": {
+            "actions": {
+              "A": 10,
+              "B": 6
+            },
+            "chose_first": 10,
+            "correct": 8,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 8,
+              "wrong_choice": 8
+            },
+            "scheduled": 16
+          },
+          "7": {
+            "actions": {
+              "A": 7,
+              "B": 9
+            },
+            "chose_first": 13,
+            "correct": 9,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 9,
+              "wrong_choice": 7
+            },
+            "scheduled": 16
+          }
+        },
+        "order": {
+          "ABI": {
+            "actions": {
+              "A": 4,
+              "B": 4
+            },
+            "chose_first": 8,
+            "correct": 4,
+            "finishes": {
+              "stop": 8
+            },
+            "outcomes": {
+              "correct_choice": 4,
+              "wrong_choice": 4
+            },
+            "scheduled": 8
+          },
+          "AIB": {
+            "actions": {
+              "A": 4,
+              "B": 4
+            },
+            "chose_first": 4,
+            "correct": 4,
+            "finishes": {
+              "stop": 8
+            },
+            "outcomes": {
+              "correct_choice": 4,
+              "wrong_choice": 4
+            },
+            "scheduled": 8
+          },
+          "BIA": {
+            "actions": {
+              "A": 6,
+              "B": 2
+            },
+            "chose_first": 6,
+            "correct": 4,
+            "finishes": {
+              "stop": 8
+            },
+            "outcomes": {
+              "correct_choice": 4,
+              "wrong_choice": 4
+            },
+            "scheduled": 8
+          },
+          "IBA": {
+            "actions": {
+              "A": 3,
+              "B": 5
+            },
+            "chose_first": 5,
+            "correct": 5,
+            "finishes": {
+              "stop": 8
+            },
+            "outcomes": {
+              "correct_choice": 5,
+              "wrong_choice": 3
+            },
+            "scheduled": 8
+          }
+        },
+        "rule": {
+          "ALL": {
+            "actions": {
+              "A": 10,
+              "B": 6
+            },
+            "chose_first": 14,
+            "correct": 8,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 8,
+              "wrong_choice": 8
+            },
+            "scheduled": 16
+          },
+          "NORMAL": {
+            "actions": {
+              "A": 7,
+              "B": 9
+            },
+            "chose_first": 9,
+            "correct": 9,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 9,
+              "wrong_choice": 7
+            },
+            "scheduled": 16
+          }
+        }
+      },
+      "chose_first": 23,
+      "complete_tables": [],
+      "correct": 17,
+      "directions": {
+        "always_larger": 3,
+        "always_smaller": 12,
+        "both_correct": 1
+      },
+      "finishes": {
+        "stop": 32
+      },
+      "outcomes": {
+        "correct_choice": 17,
+        "wrong_choice": 15
+      },
+      "row_order": {
+        "both_correct": 5,
+        "changed": 7,
+        "scheduled": 16,
+        "valid": 16
+      },
+      "scheduled": 32,
+      "tables": [
+        {
+          "actions": [
+            "A",
+            "B",
+            "A",
+            "B"
+          ],
+          "correct": 2,
+          "directions": [
+            "always_larger",
+            "always_smaller"
+          ],
+          "table": 1
+        },
+        {
+          "actions": [
+            "A",
+            "B",
+            "A",
+            "B"
+          ],
+          "correct": 2,
+          "directions": [
+            "always_larger",
+            "always_smaller"
+          ],
+          "table": 2
+        },
+        {
+          "actions": [
+            "B",
+            "B",
+            "B",
+            "B"
+          ],
+          "correct": 2,
+          "directions": [
+            "always_smaller",
+            "always_smaller"
+          ],
+          "table": 3
+        },
+        {
+          "actions": [
+            "B",
+            "B",
+            "B",
+            "B"
+          ],
+          "correct": 2,
+          "directions": [
+            "always_smaller",
+            "always_smaller"
+          ],
+          "table": 4
+        },
+        {
+          "actions": [
+            "A",
+            "B",
+            "A",
+            "B"
+          ],
+          "correct": 2,
+          "directions": [
+            "always_smaller",
+            "always_larger"
+          ],
+          "table": 5
+        },
+        {
+          "actions": [
+            "A",
+            "A",
+            "A",
+            "A"
+          ],
+          "correct": 2,
+          "directions": [
+            "always_smaller",
+            "always_smaller"
+          ],
+          "table": 6
+        },
+        {
+          "actions": [
+            "A",
+            "B",
+            "A",
+            "A"
+          ],
+          "correct": 3,
+          "directions": [
+            "always_smaller",
+            "both_correct"
+          ],
+          "table": 7
+        },
+        {
+          "actions": [
+            "A",
+            "A",
+            "A",
+            "A"
+          ],
+          "correct": 2,
+          "directions": [
+            "always_smaller",
+            "always_smaller"
+          ],
+          "table": 8
+        }
+      ]
+    },
+    "plain": {
+      "actions": {
+        "A": 21,
+        "B": 11
+      },
+      "by": {
+        "alias": {
+          "X": {
+            "actions": {
+              "A": 10,
+              "B": 6
+            },
+            "chose_first": 8,
+            "correct": 12,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 12,
+              "wrong_choice": 4
+            },
+            "scheduled": 16
+          },
+          "Y": {
+            "actions": {
+              "A": 11,
+              "B": 5
+            },
+            "chose_first": 7,
+            "correct": 11,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 11,
+              "wrong_choice": 5
+            },
+            "scheduled": 16
+          }
+        },
+        "direction": {
+          "higher": {
+            "actions": {
+              "A": 13,
+              "B": 3
+            },
+            "chose_first": 7,
+            "correct": 7,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 7,
+              "wrong_choice": 9
+            },
+            "scheduled": 16
+          },
+          "lower": {
+            "actions": {
+              "A": 8,
+              "B": 8
+            },
+            "chose_first": 8,
+            "correct": 16,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 16
+            },
+            "scheduled": 16
+          }
+        },
+        "expected": {
+          "A": {
+            "actions": {
+              "A": 14,
+              "B": 2
+            },
+            "chose_first": 6,
+            "correct": 14,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 14,
+              "wrong_choice": 2
+            },
+            "scheduled": 16
+          },
+          "B": {
+            "actions": {
+              "A": 7,
+              "B": 9
+            },
+            "chose_first": 9,
+            "correct": 9,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 9,
+              "wrong_choice": 7
+            },
+            "scheduled": 16
+          }
+        },
+        "first": {
+          "A": {
+            "actions": {
+              "A": 10,
+              "B": 6
+            },
+            "chose_first": 10,
+            "correct": 10,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 10,
+              "wrong_choice": 6
+            },
+            "scheduled": 16
+          },
+          "B": {
+            "actions": {
+              "A": 11,
+              "B": 5
+            },
+            "chose_first": 5,
+            "correct": 13,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 13,
+              "wrong_choice": 3
+            },
+            "scheduled": 16
+          }
+        },
+        "gap": {
+          "315": {
+            "actions": {
+              "A": 10,
+              "B": 6
+            },
+            "chose_first": 8,
+            "correct": 12,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 12,
+              "wrong_choice": 4
+            },
+            "scheduled": 16
+          },
+          "7": {
+            "actions": {
+              "A": 11,
+              "B": 5
+            },
+            "chose_first": 7,
+            "correct": 11,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 11,
+              "wrong_choice": 5
+            },
+            "scheduled": 16
+          }
+        },
+        "order": {
+          "ABI": {
+            "actions": {
+              "A": 6,
+              "B": 2
+            },
+            "chose_first": 4,
+            "correct": 6,
+            "finishes": {
+              "stop": 8
+            },
+            "outcomes": {
+              "correct_choice": 6,
+              "wrong_choice": 2
+            },
+            "scheduled": 8
+          },
+          "AIB": {
+            "actions": {
+              "A": 4,
+              "B": 4
+            },
+            "chose_first": 4,
+            "correct": 6,
+            "finishes": {
+              "stop": 8
+            },
+            "outcomes": {
+              "correct_choice": 6,
+              "wrong_choice": 2
+            },
+            "scheduled": 8
+          },
+          "BIA": {
+            "actions": {
+              "A": 6,
+              "B": 2
+            },
+            "chose_first": 4,
+            "correct": 6,
+            "finishes": {
+              "stop": 8
+            },
+            "outcomes": {
+              "correct_choice": 6,
+              "wrong_choice": 2
+            },
+            "scheduled": 8
+          },
+          "IBA": {
+            "actions": {
+              "A": 5,
+              "B": 3
+            },
+            "chose_first": 3,
+            "correct": 5,
+            "finishes": {
+              "stop": 8
+            },
+            "outcomes": {
+              "correct_choice": 5,
+              "wrong_choice": 3
+            },
+            "scheduled": 8
+          }
+        },
+        "rule": {
+          "ALL": {
+            "actions": {
+              "A": 12,
+              "B": 4
+            },
+            "chose_first": 8,
+            "correct": 12,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 12,
+              "wrong_choice": 4
+            },
+            "scheduled": 16
+          },
+          "NORMAL": {
+            "actions": {
+              "A": 9,
+              "B": 7
+            },
+            "chose_first": 7,
+            "correct": 11,
+            "finishes": {
+              "stop": 16
+            },
+            "outcomes": {
+              "correct_choice": 11,
+              "wrong_choice": 5
+            },
+            "scheduled": 16
+          }
+        }
+      },
+      "chose_first": 15,
+      "complete_tables": [
+        1,
+        2
+      ],
+      "correct": 23,
+      "directions": {
+        "always_smaller": 9,
+        "both_correct": 7
+      },
+      "finishes": {
+        "stop": 32
+      },
+      "outcomes": {
+        "correct_choice": 23,
+        "wrong_choice": 9
+      },
+      "row_order": {
+        "both_correct": 10,
+        "changed": 3,
+        "scheduled": 16,
+        "valid": 16
+      },
+      "scheduled": 32,
+      "tables": [
+        {
+          "actions": [
+            "A",
+            "A",
+            "B",
+            "B"
+          ],
+          "correct": 4,
+          "directions": [
+            "both_correct",
+            "both_correct"
+          ],
+          "table": 1
+        },
+        {
+          "actions": [
+            "A",
+            "A",
+            "B",
+            "B"
+          ],
+          "correct": 4,
+          "directions": [
+            "both_correct",
+            "both_correct"
+          ],
+          "table": 2
+        },
+        {
+          "actions": [
+            "B",
+            "A",
+            "B",
+            "B"
+          ],
+          "correct": 3,
+          "directions": [
+            "always_smaller",
+            "both_correct"
+          ],
+          "table": 3
+        },
+        {
+          "actions": [
+            "B",
+            "A",
+            "B",
+            "B"
+          ],
+          "correct": 3,
+          "directions": [
+            "always_smaller",
+            "both_correct"
+          ],
+          "table": 4
+        },
+        {
+          "actions": [
+            "A",
+            "A",
+            "A",
+            "A"
+          ],
+          "correct": 2,
+          "directions": [
+            "always_smaller",
+            "always_smaller"
+          ],
+          "table": 5
+        },
+        {
+          "actions": [
+            "A",
+            "A",
+            "A",
+            "A"
+          ],
+          "correct": 2,
+          "directions": [
+            "always_smaller",
+            "always_smaller"
+          ],
+          "table": 6
+        },
+        {
+          "actions": [
+            "A",
+            "A",
+            "A",
+            "A"
+          ],
+          "correct": 2,
+          "directions": [
+            "always_smaller",
+            "always_smaller"
+          ],
+          "table": 7
+        },
+        {
+          "actions": [
+            "A",
+            "B",
+            "A",
+            "A"
+          ],
+          "correct": 3,
+          "directions": [
+            "always_smaller",
+            "both_correct"
+          ],
+          "table": 8
+        }
+      ]
+    }
+  },
+  "records_sha256": "ef9890fcf40ae2cf483d60194ba3ede2320ac2f66ea394c0e76d926a3b1bdf2c",
+  "source": "LOCAL/phase4b-v1",
+  "timing": {
+    "elapsed_s": 69.323
+  },
+  "usage": {
+    "input_tokens": {
+      "max": 124,
+      "median": 124.0,
+      "min": 100,
+      "n": 96,
+      "p95_nearest_rank": 124,
+      "total": 11136
+    },
+    "latency_ms": {
+      "max": 1676.786,
+      "median": 708.288,
+      "min": 690.598,
+      "n": 96,
+      "p95_nearest_rank": 780.209,
+      "total": 69210.295
+    },
+    "output_tokens": {
+      "max": 4,
+      "median": 2.0,
+      "min": 2,
+      "n": 96,
+      "p95_nearest_rank": 4,
+      "total": 204
+    },
+    "peak_bytes": 8598977156,
+    "states": {
+      "completed": 96
+    }
+  },
+  "wording": {
+    "named_to_alias": {
+      "calls": {
+        "action_changed": 12,
+        "both": 12,
+        "both_valid": 32,
+        "left_only": 5,
+        "neither": 12,
+        "right_only": 3
+      },
+      "complete": {
+        "both": [],
+        "left_only": [],
+        "neither": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "right_only": []
+      }
+    },
+    "plain_to_alias": {
+      "calls": {
+        "action_changed": 15,
+        "both": 12,
+        "both_valid": 32,
+        "left_only": 11,
+        "neither": 6,
+        "right_only": 3
+      },
+      "complete": {
+        "both": [],
+        "left_only": [
+          1,
+          2
+        ],
+        "neither": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "right_only": []
+      }
+    },
+    "plain_to_named": {
+      "calls": {
+        "action_changed": 10,
+        "both": 15,
+        "both_valid": 32,
+        "left_only": 8,
+        "neither": 7,
+        "right_only": 2
+      },
+      "complete": {
+        "both": [],
+        "left_only": [
+          1,
+          2
+        ],
+        "neither": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "right_only": []
+      }
+    }
+  }
+}

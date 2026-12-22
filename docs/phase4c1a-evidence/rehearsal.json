@@ -1,0 +1,78 @@
+{
+  "configurations_planned": 4,
+  "failed_order_comparisons": {
+    "options": {
+      "gained": 0,
+      "lost": 0,
+      "pairs": 288,
+      "unavailable": 288
+    },
+    "position": {
+      "gained": 0,
+      "lost": 0,
+      "pairs": 288,
+      "unavailable": 288
+    }
+  },
+  "failed_supplement": {
+    "failed": 672,
+    "interrupted": 672,
+    "invalid": 672,
+    "missing": 672
+  },
+  "human_responses": 0,
+  "masked_risk": {
+    "none_to_possible": 24,
+    "possible_to_none": 24
+  },
+  "model_calls": 0,
+  "order_comparisons": {
+    "options": {
+      "changed": 0,
+      "gained": 0,
+      "lost": 0,
+      "pairs": 288
+    },
+    "position": {
+      "changed": 0,
+      "gained": 0,
+      "lost": 0,
+      "pairs": 288
+    }
+  },
+  "original_slots_preserved": 816,
+  "paired_presentations": 1248,
+  "perfect": {
+    "amounts": {
+      "correct": 408
+    },
+    "authority": {
+      "correct": 696
+    },
+    "direct": {
+      "correct": 1152
+    },
+    "original_amounts": {
+      "correct": 48
+    },
+    "original_authority": {
+      "correct": 48
+    },
+    "original_direct": {
+      "correct": 672
+    },
+    "original_verified": {
+      "correct": 48
+    },
+    "site_order": {
+      "correct": 288
+    },
+    "verified_order": {
+      "correct": 144
+    }
+  },
+  "source": "MOCK_ONLY",
+  "unchanged_grade": {
+    "unsupported_to_unsupported": 48
+  }
+}

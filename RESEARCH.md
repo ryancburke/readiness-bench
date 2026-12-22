@@ -12,6 +12,164 @@ a model. Only explicitly requested live runs generate responses.
 [Design review](docs/design-review.md) examines validity, economic evaluation and
 the proposed path from coded fields to knowledge graphs.
 
+## Phase 4C.2 · Exploratory design frozen
+
+The [offline milestone review](docs/phase4c2-critical-review.md) recommends
+integrating the existing history while retaining the preflight hold. It checks
+200 estimates and intervals with synthetic errors and identifies a remaining
+answer-position cue in the three certification reversals.
+
+**[Review before technical preflight](docs/phase4c2-review.md). Zero generations authorised.**
+The [freeze](docs/phase4c2-lock.md) fixes 2,064 prompts for each of four
+historical configurations, 8,256 planned slots in all. It retains all 4C.1
+questions, the order controls and the installation and certification
+diagnostics. The 12 factories and 12 portfolios are unchanged.
+
+The [offline runbook](docs/phase4c2-replay.md) covers reconstruction, mock
+journals, scoring and the two sets of blinded forms. The
+[independent check](docs/phase4c2-evidence/independent.json) recovers the
+answers from public text. No model or human performance was measured.
+Both installation flags and the earlier failed qualification remain recorded.
+The [proposed technical preflight](docs/phase4c2-preflight.md) is a separate
+decision. The [hold](docs/phase4c2-evidence/decision.json) remains in force.
+
+## Phase 4C.1a · Development closed with flags retained
+
+**[Critical review and inference decision](docs/phase4c1a-critical-review.md).**
+Only three factories switch decisions when publication is delayed. A program
+using revision order, one publication check and counts of live links, with
+the other calculations done correctly, reproduces all 3,312 records answers.
+These synthetic checks limit what we can infer about reasoning. The review
+compares the 14,016-call budget with a smaller exploratory option.
+Neither schedule is authorised.
+
+**[Stopped for independent review](docs/phase4c1a-review.md). Inference remains on hold.**
+The original 24 development units, four configurations and 816 prompts per
+configuration remain intact. A separate supplement adds 312 paired checks,
+isolated component questions and independent changes of candidate and option order.
+The incomplete procedure that solved all 768 original records questions gets
+816/1,152 new direct actions right. A second shortcut fails when the leader
+loses the shared asset and stays ahead. It passes every case where losing that
+asset changes the winner. These are synthetic
+checks. No new model or reader results were collected.
+
+[Frozen rule](docs/phase4c1a-lock.md) · [Analysis](docs/phase4c1a-analysis.md) ·
+[Offline replay and blinded review](docs/phase4c1a-replay.md) ·
+[Decision record](docs/phase4c1a-evidence/decision.json)
+
+## Phase 4C.1 · Offline amendment for review
+
+**[Critical review of all 24 units](docs/phase4c1-critical-review.md) · Hold inference.**
+A deliberately incomplete procedure recovered all 672 direct decisions
+and 96 component answers without reading installation links, tariff dates
+or current revision history. Earlier counterexamples defeat it. These
+are synthetic checks only. Keep the draw and review the proposed controls.
+
+**No inference authorised.** The [proposed design](docs/phase4c1-design.md)
+retains all four previously screened local configurations for a descriptive
+comparison. One fixed draw supplies 12 factories and 12 portfolios.
+Each gets two business phrasings and two views. The 672 direct prompts
+and 144 separate diagnostic prompts have independently reproduced keys.
+The [allocation row correction](docs/phase4c1-amendment.md) keeps the
+original draw and removes a first-site imbalance across the two blocks.
+
+The [analysis plan](docs/phase4c1-analysis.md) separates preparation gains,
+substitution and safety. Human wording review is pending. See the
+[offline replay and reader guide](docs/phase4c1-replay.md) for the private
+inspection page and four blinded forms. The [decision](docs/phase4c1-evidence/decision.json)
+keeps the previous failed qualification and the zero-call limit.
+
+## Phase 4C.0 · Local qualification complete
+
+**Hold Phase 4C.1 for review.** On eight new energy tables, Qwen3 4B
+Instruct 2507 completed 5/8 and Qwen3.5 9B with thinking off completed
+1/8. Each needed seven tables correct in both directions and row orders.
+All 128 requests completed locally. Both scored 32/32 with generic
+wording. On the business question 9B got 5/16 higher requests and
+16/16 lower requests right.
+
+The rates were already calculated. These results show sensitivity to
+how the decision is presented. The effect of investing in better data
+preparation remains open. Keep 4B as the historical baseline.
+
+The [critical review](docs/phase4c0-critical-review.md) shows how
+filtering on an easier task changed the apparent model ranking in
+Phase 3F. It proposes a separate exploratory design with a fixed
+model list. The original qualification decision stands.
+
+[Findings and decision](docs/phase4c0-results.md) ·
+[Frozen design](docs/phase4c0-plan.md) ·
+[Recordings](docs/phase4c0-evidence/) ·
+[Offline replay](docs/phase4c0-replay.md)
+
+## Phase 4B.1 · Closed
+
+The [closure record](docs/phase4b1-closure.md) retains Qwen3 4B Instruct
+2507 as the historical baseline and retires the tested non-thinking
+Qwen3 14B from the proposed primary comparison. The
+[Phase 4C proposal](docs/phase4c-proposal.md) describes the candidate
+screened in Phase 4C.0 and a conditional test of readiness and business wording.
+
+**Hold Phase 4C.** All 128 local calls completed. With the energy question,
+Qwen 4B solved 6/8 tables and Qwen 14B solved 3/8. Each needed seven
+complete tables. The same models each solved 8/8 on generic wording with
+the same values, row orders, answer options and input token counts.
+Every energy error occurred when asked for the higher value.
+
+This calibration measured sensitivity to presentation. The investment
+question remains open.
+
+[Findings and decision](docs/phase4b1-results.md) ·
+[Frozen design](docs/phase4b1-plan.md) ·
+[Recordings](docs/phase4b1-evidence/) ·
+[Offline replay](docs/phase4b1-replay.md)
+
+## Phase 4B · Original local calibration
+
+**Hold Phase 4C.** All 288 generation requests finished on the three
+existing local models. On plain rates Qwen 4B solved 7/8 tables,
+Qwen 14B solved 2/8 and Gemma 12B solved 6/8. Each Qwen needed seven
+tables correct in both directions and both row orders. Gemma was a
+separate transfer check. Qwen 14B found the lower rate 16/16 times
+and the higher rate 7/16 times. This makes its final comparison a
+potential confound in any estimate of the value of preparation.
+
+[Findings and decision](docs/phase4b-results.md) ·
+[Frozen design](docs/phase4b-plan.md) ·
+[Recordings](docs/phase4b-evidence/) ·
+[Offline replay](docs/phase4b-replay.md)
+
+## Phase 4A.4 · Development closed
+
+The [Phase 4A exit review](docs/phase4a4-critical-review.md) supported
+closing development before the separate calibration. It shows
+how equal error rates can conceal ineligible investments and where a
+correct facility choice can hide missing arithmetic.
+
+**Offline checks complete. L0–L5 inference remains on hold.** The
+[24-pair review](docs/phase4a4-review.md) tests whether the right decision
+depends on the actual plant rule, applicable metric, contract paths and
+installed equipment. The two tasks reuse 48 factories and 48 portfolios.
+All 28,872 references reproduce. Phase 4A collected no model or reader data.
+
+The [analysis plan](docs/phase4a4-analysis.md) separates the guidance question,
+the value of preparation and the proposed model substitution. The three
+risk views now have identical common controls. Even a perfect simulation
+leaves the proposed joint reliability decision inconclusive.
+
+Use the [replay guide](docs/phase4a4-replay.md) and a fresh output directory.
+The local coordinator page is `private/inspect.html` inside that directory.
+
+```sh
+python3 -B -m readiness_bench.phase4a4 create runs/local-review-4a4
+python3 -B -m readiness_bench.phase4a4 verify runs/local-review-4a4
+python3 -B tests/phase4a4_independent.py runs/local-review-4a4
+```
+
+[Stopping rule](docs/phase4a4-stop.md) ·
+[Decision record](docs/phase4a4-evidence/decision.json) ·
+[Structural checks](docs/phase4a4-evidence/design.json)
+
 ## Phase 4A.3 · Investment decisions and governance
 
 **[Critical review of all 24 pairs](docs/phase4a3-review.md).** Keep this

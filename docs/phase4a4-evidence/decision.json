@@ -1,0 +1,34 @@
+{
+  "blind_forms": 8,
+  "business_recommendation": "withheld",
+  "common_controls": {
+    "L2": 504,
+    "L4": 504,
+    "L5": 504
+  },
+  "confirmation_generated": false,
+  "core": 9408,
+  "decision": "hold_for_review_before_phase4b",
+  "generation_budget": 0,
+  "human_review": "pending",
+  "illustrated_pairs": 24,
+  "independently_replayed": 28872,
+  "inference_authorized": false,
+  "manifest_sha256": "35654fe7b26af18a8f488ba95bf09d56f3b8d53209b89d649eed09c922dd971b",
+  "mock_detail": {
+    "inconclusive": 186
+  },
+  "mock_joint": "inconclusive",
+  "mock_joint_counts": {
+    "clears": 4,
+    "inconclusive": 8
+  },
+  "model_calls": 0,
+  "other": 9384,
+  "prior_preserved": "c3bbb118b448cfa28e62f1ddec9f97385cf12d17",
+  "reused_factories": 48,
+  "reused_portfolios": 48,
+  "scored_mechanisms": 10080,
+  "total": 28872,
+  "version": "phase4a4-development-v1"
+}

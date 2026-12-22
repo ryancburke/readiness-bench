@@ -1,0 +1,27 @@
+{
+  "below_target": [
+    "original/1",
+    "original/2",
+    "original/3",
+    "original/4",
+    "supplement/1",
+    "supplement/2",
+    "supplement/3",
+    "supplement/4"
+  ],
+  "complete_by_form": {
+    "original/1": 0,
+    "original/2": 0,
+    "original/3": 0,
+    "original/4": 0,
+    "supplement/1": 0,
+    "supplement/2": 0,
+    "supplement/3": 0,
+    "supplement/4": 0
+  },
+  "fingerprints": {},
+  "flags": [],
+  "inference_authorized": false,
+  "judgement": "independent_review_required",
+  "returns": 0
+}

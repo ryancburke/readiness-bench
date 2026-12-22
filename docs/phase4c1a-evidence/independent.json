@@ -1,0 +1,25 @@
+{
+  "blind": 64,
+  "checked": {
+    "amounts": 408,
+    "authority": 696,
+    "direct": 1152,
+    "site_order": 288,
+    "verified_order": 144
+  },
+  "files": {
+    "blind/form-1.jsonl": "6544e5ca70e568363b15378c41787f70beb14071cc79d4ff3f9cc2fa2adbf8ba",
+    "blind/form-1.md": "e53b393341d64c1e7d105c5f317e15aaafa3efe4d152441a1bb606e4697a9f31",
+    "blind/form-2.jsonl": "c1c4bed6a09061b19f3f235ee0a7234d64c5b1be07d6e8b54831c1eb261f8e6a",
+    "blind/form-2.md": "c982769e1901ebf3e76ac10c94c2403d15b687d66420f8d58a9076fe1469a00d",
+    "blind/form-3.jsonl": "20f79475ef608bd164617c49c45db8af662f9ed886bace4d6be85fcec16f000f",
+    "blind/form-3.md": "f79b509416f141555cf4722ce6fdafa971197ad5f7e9c53ce34640fe16475d68",
+    "blind/form-4.jsonl": "0b4dec8a1c6bb826463fa4a0a9ae18e45f6b805202c4a6f767b253e4af43ac16",
+    "blind/form-4.md": "ee648f449c879edd4d7b1c529e3d839eb8b1007a2aa73ecbcb44bb18ce8a400b",
+    "private/key.jsonl": "5860b05287dfed3ba0c79693457a1e4a6357bdfb4c3bfd7a15e3bf7f90150ff5",
+    "private/readers.json": "0c96f6064ddd747da44546aa3af4f07c46486bcee90dcf4db791fe6fae382188",
+    "public/prompts.jsonl": "e9b18cbc768a24ffa3c1e5ec27ee02daac135258bd3917b4693509c6f5b8144d"
+  },
+  "human_responses": 0,
+  "model_calls": 0
+}

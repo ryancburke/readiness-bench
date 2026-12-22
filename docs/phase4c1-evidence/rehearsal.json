@@ -1,0 +1,52 @@
+{
+  "all_scheduled": {
+    "correct": 2400,
+    "failed": 48,
+    "ineligible": 24,
+    "interrupted": 48,
+    "invalid": 48,
+    "missing": 48,
+    "unnecessary_deferral": 24,
+    "unsupported": 48
+  },
+  "approval": false,
+  "draws": 2000,
+  "masked_harm": {
+    "gains": 12,
+    "interval_pp": [
+      0.0,
+      0.0
+    ],
+    "losses": 12,
+    "mean_pp": 0.0,
+    "new_harms": {
+      "ineligible": 12,
+      "nonpositive": 0,
+      "unsupported": 0
+    },
+    "scheduled": 96
+  },
+  "model_calls": 0,
+  "perfect_direct": {
+    "correct": 2688
+  },
+  "removed_probes": 576,
+  "reversal": {
+    "alternate": {
+      "interval_pp": [
+        -100.0,
+        -100.0
+      ],
+      "mean_pp": -100.0
+    },
+    "original": {
+      "interval_pp": [
+        100.0,
+        100.0
+      ],
+      "mean_pp": 100.0
+    }
+  },
+  "source": "MOCK_ONLY",
+  "units_per_task": 12
+}

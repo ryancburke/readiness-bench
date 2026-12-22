@@ -1,0 +1,333 @@
+{
+  "both_primary_pass": false,
+  "collection_complete": {
+    "14b": true,
+    "4b": true,
+    "gemma": true
+  },
+  "controls": {
+    "always_larger": {
+      "complete": 0,
+      "correct": 16
+    },
+    "always_smaller": {
+      "complete": 0,
+      "correct": 16
+    },
+    "earlier_option": {
+      "complete": 0,
+      "correct": 16
+    },
+    "first_row": {
+      "complete": 0,
+      "correct": 16
+    },
+    "fixed_A": {
+      "complete": 0,
+      "correct": 16
+    },
+    "fixed_B": {
+      "complete": 0,
+      "correct": 16
+    },
+    "higher_A_lower_B": {
+      "complete": 4,
+      "correct": 16
+    },
+    "higher_B_lower_A": {
+      "complete": 4,
+      "correct": 16
+    },
+    "last_row": {
+      "complete": 0,
+      "correct": 16
+    },
+    "later_option": {
+      "complete": 0,
+      "correct": 16
+    }
+  },
+  "digests": {
+    "14b": "d457b2a8de58d5c01c67a7d1da264e5bb4f7fc1d1893ae1c9ddfcb21b98aa677",
+    "4b": "c155fe39f642d50b21771287fe66bceb1af9569c9ff23bf3bd39e70123c48d6b",
+    "gemma": "112083391575ec33bc61a662c10933b514121959828d7850cf667dc99e7619d3"
+  },
+  "disposition": "stop_for_review",
+  "incomplete_hold": false,
+  "paired": {
+    "14b_to_gemma": {
+      "alias": {
+        "calls": {
+          "action_changed": 17,
+          "both": 12,
+          "both_valid": 32,
+          "left_only": 3,
+          "neither": 4,
+          "right_only": 13
+        },
+        "complete": {
+          "both": [],
+          "left_only": [],
+          "neither": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "right_only": [
+            1,
+            2
+          ]
+        }
+      },
+      "named": {
+        "calls": {
+          "action_changed": 16,
+          "both": 15,
+          "both_valid": 32,
+          "left_only": 2,
+          "neither": 1,
+          "right_only": 14
+        },
+        "complete": {
+          "both": [],
+          "left_only": [],
+          "neither": [
+            5,
+            6,
+            8
+          ],
+          "right_only": [
+            1,
+            2,
+            3,
+            4,
+            7
+          ]
+        }
+      },
+      "plain": {
+        "calls": {
+          "action_changed": 11,
+          "both": 21,
+          "both_valid": 32,
+          "left_only": 2,
+          "right_only": 9
+        },
+        "complete": {
+          "both": [
+            1
+          ],
+          "left_only": [
+            2
+          ],
+          "neither": [
+            4
+          ],
+          "right_only": [
+            3,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      }
+    },
+    "4b_to_14b": {
+      "alias": {
+        "calls": {
+          "action_changed": 16,
+          "both": 13,
+          "both_valid": 32,
+          "left_only": 13,
+          "neither": 4,
+          "right_only": 2
+        },
+        "complete": {
+          "both": [],
+          "left_only": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "neither": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "right_only": []
+        }
+      },
+      "named": {
+        "calls": {
+          "action_changed": 13,
+          "both": 15,
+          "both_valid": 32,
+          "left_only": 11,
+          "neither": 4,
+          "right_only": 2
+        },
+        "complete": {
+          "both": [],
+          "left_only": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "neither": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "right_only": []
+        }
+      },
+      "plain": {
+        "calls": {
+          "action_changed": 11,
+          "both": 21,
+          "both_valid": 32,
+          "left_only": 9,
+          "right_only": 2
+        },
+        "complete": {
+          "both": [
+            1
+          ],
+          "left_only": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "neither": [],
+          "right_only": [
+            2
+          ]
+        }
+      }
+    },
+    "4b_to_gemma": {
+      "alias": {
+        "calls": {
+          "action_changed": 11,
+          "both": 20,
+          "both_valid": 32,
+          "left_only": 6,
+          "neither": 1,
+          "right_only": 5
+        },
+        "complete": {
+          "both": [],
+          "left_only": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "neither": [
+            3,
+            4
+          ],
+          "right_only": [
+            1,
+            2
+          ]
+        }
+      },
+      "named": {
+        "calls": {
+          "action_changed": 9,
+          "both": 23,
+          "both_valid": 32,
+          "left_only": 3,
+          "right_only": 6
+        },
+        "complete": {
+          "both": [
+            7
+          ],
+          "left_only": [
+            5,
+            6,
+            8
+          ],
+          "neither": [],
+          "right_only": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      },
+      "plain": {
+        "calls": {
+          "action_changed": 2,
+          "both": 29,
+          "both_valid": 32,
+          "left_only": 1,
+          "neither": 1,
+          "right_only": 1
+        },
+        "complete": {
+          "both": [
+            1,
+            3,
+            5,
+            6,
+            7,
+            8
+          ],
+          "left_only": [
+            4
+          ],
+          "neither": [
+            2
+          ],
+          "right_only": []
+        }
+      }
+    }
+  },
+  "phase4c_authorized": false,
+  "plain": {
+    "14b": [
+      1,
+      2
+    ],
+    "4b": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "gemma": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "primary_screen": {
+    "14b": false,
+    "4b": true
+  },
+  "required": 7,
+  "source": "LOCAL/phase4b-v1",
+  "transfer_only": "gemma"
+}

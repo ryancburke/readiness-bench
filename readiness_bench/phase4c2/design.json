@@ -1,0 +1,154 @@
+{
+  "baseline": "4b",
+  "block_order": [
+    "14b",
+    "4b",
+    "9b",
+    "gemma"
+  ],
+  "focus": {
+    "allocation": [
+      "covered",
+      "lose_high",
+      "lose_low",
+      "lead",
+      "lead_loss"
+    ],
+    "anchor": [
+      "group_all",
+      "group_normal",
+      "late_all",
+      "late_normal",
+      "sham_all",
+      "sham_normal"
+    ]
+  },
+  "gate": {
+    "confirmation": false,
+    "generation_budget": 0,
+    "human_review": "pending",
+    "independent_review": "pending",
+    "inference_authorized": false,
+    "phase4c1a": "development_closed_flags_retained",
+    "preflight_authorized": false,
+    "previous_pair": "failed_hold",
+    "technical_preflight": "not_run"
+  },
+  "ids_sha256": "ed53899a3e03675a1ae50469256732e97929b09e1c5ca0ea5e84b0d25208a21f",
+  "input_tokens": {
+    "14b": 1677500,
+    "4b": 1669244,
+    "9b": 1691156,
+    "gemma": 1683356
+  },
+  "layout": "1.1",
+  "limits": {
+    "block_ms": 10800000,
+    "context": 2048,
+    "decoding": "greedy",
+    "max_output": 96,
+    "memory_bytes": 12884901888,
+    "request_ms": 90000,
+    "retries": 0,
+    "seed": 31001,
+    "thinking": false,
+    "tools": false
+  },
+  "models": {
+    "14b": {
+      "mlx_lm": "0.28.3",
+      "model": "mlx-community/Qwen3-14B-4bit",
+      "precision": "4-bit, group 64",
+      "revision": "a4d9b2df59d2c150bef02fcbe0d91046b7ca33a4",
+      "role": "retired_primary_diagnostic",
+      "sha256": "c87fc3a74c803d07c8164df9f77feb046c89e6d62984056300ce14b67cfe2186",
+      "source": "docs/phase4b1-evidence/14b/run.json",
+      "thinking": false
+    },
+    "4b": {
+      "mlx_lm": "0.28.3",
+      "model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+      "precision": "4-bit, group 64",
+      "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+      "role": "historical_baseline",
+      "sha256": "0f486f0c4b4ccc4dc0b1f852cb7cdd9b9234fbbf64af7b3e15fd80cf0411ff53",
+      "source": "docs/phase4c0-evidence/4b/run.json",
+      "thinking": false
+    },
+    "9b": {
+      "mlx_lm": "0.32.2",
+      "model": "mlx-community/Qwen3.5-9B-4bit",
+      "precision": "4-bit, group 64",
+      "revision": "8b2b98c00a6b4d291155e4890773ca8f769aee53",
+      "role": "failed_qualification_diagnostic",
+      "sha256": "425744c31291842b62d6aacb790c29633354628cd71aefdc6da5d5b88d2d39c8",
+      "source": "docs/phase4c0-evidence/9b/run.json",
+      "thinking": false
+    },
+    "gemma": {
+      "mlx_lm": "0.28.3",
+      "model": "mlx-community/gemma-3-text-12b-it-4bit",
+      "precision": "4-bit, group 64",
+      "revision": "83eda451975103fff6f11e97bf75cd0f1c61af2c",
+      "role": "family_transfer",
+      "sha256": "848b1cf1e955c93f5b31557cf399042803320a010dd4d2d6e68e4b58f3b2f6e2",
+      "source": "docs/phase4b-evidence/gemma/run.json",
+      "thinking": false
+    }
+  },
+  "order_families": [
+    "site_order",
+    "verified_order"
+  ],
+  "order_seed": "43112",
+  "parent": "5d21aefab83a70e4a817e07fccc6c0fb501af447",
+  "per_model": {
+    "certification": 480,
+    "installation": 336,
+    "original": 816,
+    "site_order": 288,
+    "verified_order": 144
+  },
+  "pins": {
+    "PROTOCOL.md": "fb53856449c62211319e6c974b99687aebf679cfd2cecc36c2a9de0d6fedd568",
+    "docs/phase4c1-analysis.md": "3250161bf6a2843fbcee3f6eb7c9f1367f3f0ccc3b45523ea68dfff540053cd6",
+    "docs/phase4c1-evidence/budget.json": "1da4d03986f4fcea0880c7f6722c38289550996d971e8e3563782e48af330d46",
+    "docs/phase4c1-evidence/decision.json": "cc7b4727bdbeef2900aa1d4e68658aa471314680f4abdaf70065f208aebf6c6f",
+    "docs/phase4c1-evidence/independent.json": "c9580fd85317168accb7189ff36888190d8d60a89bd7522dc5c75ecf02819d16",
+    "docs/phase4c1-evidence/manifest.json": "5c01e058edbbd4c22cd5989c92f3832fe1e79dd995ec6f18bd991cb250019044",
+    "docs/phase4c1-evidence/tokens-14b.json": "0b83bb6ebfeb79d088d2652718a4fc224221be93e5c8a1aca141bacacba81727",
+    "docs/phase4c1-evidence/tokens-4b.json": "40c585b23b3288d80510225dddf5c5d59d86abecf3407b675107ce7fd6a4370d",
+    "docs/phase4c1-evidence/tokens-9b.json": "0cf24532752952657dbd7335fb2ecdd8c470f3492f2b3c67eed2b0ca4361fc53",
+    "docs/phase4c1-evidence/tokens-gemma.json": "9e4010e5ca40a689b2e06e56e6662371e21fee646f03b49bcf3f15de80c7d564",
+    "docs/phase4c1a-analysis.md": "43f7a063be6201b4f4bdc392108c6cb5d3b071f16046c61f02d33200ff59c1fb",
+    "docs/phase4c1a-critical-review.md": "dfd6194562740063176421987eaf04a04ab0626d8b138808972d787817952952",
+    "docs/phase4c1a-evidence/budget.json": "4ab796bf5d4090594f0cf05563fb5fb78509e840f011f69f471c4e2d7464f68b",
+    "docs/phase4c1a-evidence/decision.json": "6d95a8f9c7a2e2b4a75cc0547e16441511eadb09013010b0832b5815fa640d58",
+    "docs/phase4c1a-evidence/independent.json": "c3fd850bffaf821f43ca08b7493e3cdcfd8e854be352b8a7756f3988a0db69c3",
+    "docs/phase4c1a-evidence/manifest.json": "eb28749ffb4fcb1d81f6a7fdba7bcfb6c2b89aa5708ce10156355afac6d6e37c",
+    "docs/phase4c1a-evidence/tokens-14b.json": "71c85edebeb562ab9c25add2765e9ce145c85f49e44dec222882548e678a628d",
+    "docs/phase4c1a-evidence/tokens-4b.json": "7b521964978fb116bcafad0e069195534231c7e0a8661dfbb137ba83a7b30092",
+    "docs/phase4c1a-evidence/tokens-9b.json": "24deb8a3c122b4446be93d19f5a0d83cf2c9849918a76ec823cfe47c7336de52",
+    "docs/phase4c1a-evidence/tokens-gemma.json": "62264d991725cb1f174d0a8b92c81aa501cbfa2b04b2885061c1c66ad6f595c7",
+    "docs/phase4c1a-lock.md": "50084cd73e8c30d066ba3acd0441d1fceca933229e19ef6b6bd799e6436b1066",
+    "docs/phase4c1a-review.json": "3087d8eead6300c1fee7e97351f2e88a6a06f06e97da43170acff1e6e7f8cade",
+    "readiness_bench/phase4c1/analysis.py": "2cf4cc2e82a8d13a848bd609b5b531615d5395d77c914b14cbecb644984c85f3",
+    "readiness_bench/phase4c1a/rehearsal.py": "172c69d03794a31aa04a94fc61829fccd779a365ce9b0a1aaf2acbcb3081f166",
+    "tests/phase4c1a_review_audit.py": "7d8422d80b6c9e35546055edca1005e6f147fe0d36fcbac00d8456e47ac39309"
+  },
+  "proposed_preflight": {
+    "cycles": 4,
+    "extra_time_percent": 20,
+    "per_cycle": {
+      "amounts": 2,
+      "authority": 1,
+      "cap": 1,
+      "long": 3,
+      "short": 1
+    },
+    "total": 128
+  },
+  "total": 8256,
+  "units_per_task": 12,
+  "version": "phase4c2-offline-v1"
+}

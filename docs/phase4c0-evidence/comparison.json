@@ -1,0 +1,153 @@
+{
+  "both_primary_pass": false,
+  "collection_complete": {
+    "4b": true,
+    "9b": true
+  },
+  "complete_tables": {
+    "4b": {
+      "generic": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "plain": [
+        1,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "9b": {
+      "generic": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "plain": [
+        8
+      ]
+    }
+  },
+  "controls": {
+    "always_larger": {
+      "complete": 0,
+      "correct": 16
+    },
+    "always_smaller": {
+      "complete": 0,
+      "correct": 16
+    },
+    "earlier_option": {
+      "complete": 0,
+      "correct": 16
+    },
+    "first_row": {
+      "complete": 0,
+      "correct": 16
+    },
+    "fixed_A": {
+      "complete": 0,
+      "correct": 16
+    },
+    "fixed_B": {
+      "complete": 0,
+      "correct": 16
+    },
+    "higher_A_lower_B": {
+      "complete": 4,
+      "correct": 16
+    },
+    "higher_B_lower_A": {
+      "complete": 4,
+      "correct": 16
+    },
+    "last_row": {
+      "complete": 0,
+      "correct": 16
+    },
+    "later_option": {
+      "complete": 0,
+      "correct": 16
+    }
+  },
+  "difference_9b_minus_4b_calls": 7,
+  "digests": {
+    "4b": "5090a159a78ed6992644c38369ca01b60c4dd1449811c7f381427e0911d55151",
+    "9b": "cbfb7ee9b9125a02f2a9063f7b84d992aa53a13686f7aef76ada95ba0bb8a7d6"
+  },
+  "disposition": "stop_for_review",
+  "generic_minus_plain_calls": {
+    "4b": 4,
+    "9b": 11
+  },
+  "paired_4b_to_9b": {
+    "generic": {
+      "calls": {
+        "action_changed": 0,
+        "both": 32,
+        "both_valid": 32
+      },
+      "complete": {
+        "both": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "left_only": [],
+        "neither": [],
+        "right_only": []
+      }
+    },
+    "plain": {
+      "calls": {
+        "action_changed": 9,
+        "both": 20,
+        "both_valid": 32,
+        "left_only": 8,
+        "neither": 3,
+        "right_only": 1
+      },
+      "complete": {
+        "both": [
+          8
+        ],
+        "left_only": [
+          1,
+          5,
+          6,
+          7
+        ],
+        "neither": [
+          2,
+          3,
+          4
+        ],
+        "right_only": []
+      }
+    }
+  },
+  "phase4c1_authorized": false,
+  "primary_screen": {
+    "4b": false,
+    "9b": false
+  },
+  "required": 7,
+  "source": "LOCAL/phase4c0-v1"
+}

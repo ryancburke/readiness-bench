@@ -51,8 +51,9 @@ A successful `cmp` prints nothing and exits with status 0. This verifies the sav
 
 ## Why the larger study is on hold
 
-Two deliberately flawed procedures could solve the latest matched tasks while ignoring some of the business knowledge under test. Those are **software checks on a later design**. They do not measure model behaviour. Even a perfect score on those cases would leave the central question open.
+Two deliberately flawed procedures could solve the Phase 4A.3 matched tasks while ignoring some of the business knowledge under test. Those are **software checks on a later design**. They do not measure model behaviour. Even a perfect score on those cases would leave the central question open.
 
+- [Review the Phase 4C.2 design](docs/phase4c2-critical-review.md) and [rebuild it offline](docs/phase4c2-replay.md). The 8,256 planned requests remain on hold. The rehearsal used scripted responses.
 - [Inspect the counterexamples](docs/phase4a3-review.md) and [rebuild the 19,368 reference decisions](docs/phase4a3-replay.md).
 - [Review the original protocol](PROTOCOL.md) for the proposed lightweight versus frontier comparison. The local pilots cannot settle it or establish a return on investment.
 - [Explore the research archive](RESEARCH.md) for prior methods, mock controls, recordings and negative results. Treat the examples and reference answers here as exposed development material. Reserve independent factories and unseen templates for confirmation.

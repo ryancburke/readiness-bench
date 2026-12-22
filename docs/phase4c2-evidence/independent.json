@@ -1,0 +1,50 @@
+{
+  "files": {
+    "blind/original/form-1.jsonl": "c5f801c371214c5ffce6e5859e4fdddc19b16c83736227f520d5956d60187724",
+    "blind/original/form-1.md": "983fbe1cdcae64845f5b49bba069b44b590e2e04b272ed39b81ceddf920c8264",
+    "blind/original/form-2.jsonl": "9be132b0131dbbc49f08d46092f333e402fb4b8a9231e2c345cbee93cda3893f",
+    "blind/original/form-2.md": "7f20252e79de964fb78d9aec9069e1d1b62778c4215604f7da81b62d4c934661",
+    "blind/original/form-3.jsonl": "0710a06907d3734d624afa87173e7e27a9a5bc6d633db29efd6db39434257657",
+    "blind/original/form-3.md": "d81e9d2a1b0d7b5a0caf019b93f6d981fc1c386f71931aa5ded7e42e5b8c3238",
+    "blind/original/form-4.jsonl": "f0e4ef91663eb3d12acc3934992b219df94a18f299f84a78500c3016f099d968",
+    "blind/original/form-4.md": "5352258548a9a18b5e58328b6380ced7e88197a94dc0066defe3b62daa85c0b2",
+    "blind/supplement/form-1.jsonl": "6544e5ca70e568363b15378c41787f70beb14071cc79d4ff3f9cc2fa2adbf8ba",
+    "blind/supplement/form-1.md": "e53b393341d64c1e7d105c5f317e15aaafa3efe4d152441a1bb606e4697a9f31",
+    "blind/supplement/form-2.jsonl": "c1c4bed6a09061b19f3f235ee0a7234d64c5b1be07d6e8b54831c1eb261f8e6a",
+    "blind/supplement/form-2.md": "c982769e1901ebf3e76ac10c94c2403d15b687d66420f8d58a9076fe1469a00d",
+    "blind/supplement/form-3.jsonl": "20f79475ef608bd164617c49c45db8af662f9ed886bace4d6be85fcec16f000f",
+    "blind/supplement/form-3.md": "f79b509416f141555cf4722ce6fdafa971197ad5f7e9c53ce34640fe16475d68",
+    "blind/supplement/form-4.jsonl": "0b4dec8a1c6bb826463fa4a0a9ae18e45f6b805202c4a6f767b253e4af43ac16",
+    "blind/supplement/form-4.md": "ee648f449c879edd4d7b1c529e3d839eb8b1007a2aa73ecbcb44bb18ce8a400b",
+    "design.json": "2ca0d6aa9e5974a15193be0b495b4a709d88635edf2d6feaf240db54b732376b",
+    "mock/analysis.json": "d4fdaf2756aaee6650d43a66376f1bd93f59fff95af5f220031871eccbc25e59",
+    "mock/journal.jsonl": "8d8f39b6e316f02efbb502bccf6da6c7b1ce359edd668b4a1f0f97b8192afcf8",
+    "plan/slots.jsonl": "fe575b061948aaa23051edc57cf12cf3789b547fef2bec868a8aeb9180c166fa",
+    "plan/snapshots.json": "4da14499fda108bc1b1bc9650fe14e821a83d16e6c1f588d3a7643f6b4e4bb9c",
+    "private/key.jsonl": "00e90cb01f656a512ce5065f754a884a7054795cdc8a21147f631fadd1f67a58",
+    "private/original-readers.json": "31654ebc0b63ba7ac877398988fbae7c3dae2eac7c3ba248d74c28b88b1e748b",
+    "private/supplement-readers.json": "0c96f6064ddd747da44546aa3af4f07c46486bcee90dcf4db791fe6fae382188",
+    "public/prompts.jsonl": "2bff836d9a609ac20452b5922a36c0bd0121d591f62d75a51239f25f2f69475f",
+    "readers.json": "acbf63db6e2be50cb36f689af2ffe4072492534efaf171b07b279f0e5b667b39",
+    "rehearsal.json": "87b5078f46fe4c970ea8cea0c0d44224715bd03373a2fafc2b08e527b36aa613"
+  },
+  "human_responses": 0,
+  "keys": 2064,
+  "model_calls": 0,
+  "original": 816,
+  "scoring": {
+    "component_slots": 2112,
+    "exact_outcomes": 8256,
+    "order_factorials": 576,
+    "transitions": 7776
+  },
+  "slots": 8256,
+  "source": "synthetic projection and MOCK journal",
+  "supplement": 1248,
+  "tokens": {
+    "14b": 1677500,
+    "4b": 1669244,
+    "9b": 1691156,
+    "gemma": 1683356
+  }
+}
