@@ -14,6 +14,11 @@ the proposed path from coded fields to knowledge graphs.
 
 ## Phase 4C.2 · Exploratory design frozen
 
+The [offline milestone review](docs/phase4c2-critical-review.md) recommends
+integrating the existing history while retaining the preflight hold. It checks
+200 estimates and intervals with synthetic errors and identifies a remaining
+answer-position cue in the three certification reversals.
+
 **[Review before technical preflight](docs/phase4c2-review.md). Zero generations authorised.**
 The [freeze](docs/phase4c2-lock.md) fixes 2,064 prompts for each of four
 historical configurations, 8,256 planned slots in all. It retains all 4C.1

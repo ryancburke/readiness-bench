@@ -1,0 +1,113 @@
+{
+  "checked_estimates_and_intervals": {
+    "core_cell": 64,
+    "difference_of_gains": 24,
+    "joint_gain": 56,
+    "substitution": 24,
+    "view_gain": 32
+  },
+  "inherited_hold": "hold_before_preflight",
+  "model_calls": 0,
+  "order": {
+    "delayed_switches": [
+      {
+        "after": 2,
+        "before": 3,
+        "rule": "all",
+        "unit": 17
+      },
+      {
+        "after": 2,
+        "before": 3,
+        "rule": "normal",
+        "unit": 20
+      },
+      {
+        "after": 2,
+        "before": 1,
+        "rule": "all",
+        "unit": 31
+      }
+    ],
+    "middle_option": {
+      "stable_middle_after": 8,
+      "stable_middle_both": 8,
+      "stable_total": 21,
+      "switch_middle_after": 3,
+      "switch_middle_both": 0,
+      "switch_total": 3
+    },
+    "option_reversal_at_original_candidate_order": {
+      "site_order/allocation": {
+        "target_moves": 96,
+        "targets": 96
+      },
+      "verified_order/allocation": {
+        "target_moves": 24,
+        "targets": 24
+      },
+      "verified_order/anchor": {
+        "target_moves": 16,
+        "targets": 24
+      }
+    },
+    "paired_view_shifts": {
+      "14b/allocation": {
+        "matched": 288,
+        "tokens": 2
+      },
+      "14b/anchor": {
+        "matched": 240,
+        "tokens": 6
+      },
+      "4b/allocation": {
+        "matched": 288,
+        "tokens": 2
+      },
+      "4b/anchor": {
+        "matched": 240,
+        "tokens": 6
+      },
+      "9b/allocation": {
+        "matched": 288,
+        "tokens": 0
+      },
+      "9b/anchor": {
+        "matched": 240,
+        "tokens": 5
+      },
+      "gemma/allocation": {
+        "matched": 288,
+        "tokens": 1
+      },
+      "gemma/anchor": {
+        "matched": 240,
+        "tokens": 6
+      }
+    },
+    "unit_states": 264
+  },
+  "planning": {
+    "hypothetical_completion_percent_by_stopping_events_per_million": {
+      "1": 99.178,
+      "10": 92.076,
+      "100": 43.795,
+      "1000": 0.026
+    },
+    "maximum_mean_request_seconds_by_overhead_seconds": {
+      "0": 4.360465,
+      "300": 4.215116,
+      "600": 4.069767
+    },
+    "nonstress_calls": 112,
+    "nonstress_per_config": 28,
+    "proposed_total": 128,
+    "weights": {
+      "amounts": 312,
+      "authority": 216,
+      "direct": 1344,
+      "verified": 192
+    }
+  },
+  "source": "offline technical review and synthetic checks only"
+}
